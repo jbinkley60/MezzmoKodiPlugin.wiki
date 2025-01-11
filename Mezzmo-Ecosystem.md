@@ -29,7 +29,7 @@ For channels Movie Trailers 2 and TV Show Trailers, when running with the Mezzmo
 | Movie Trailers         | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you watch the latest [TMDB](https://www.themoviedb.org/movie) movie trailers from [www.youtube.com](http://www.youtube.com/)  |
 | ShoutCAST              | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you listen to online radio stations from [www.shoutcast.com](http://www.shoutcast.com/) |
 | Movie Trailers 2       | [Available on GitHub](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki)    |  An updated client/server version of the original [TMDB](https://www.themoviedb.org/movie) movie trailers channel  |
-| TV Show Trailers       | [Available on GitHub](https://github.com/jbinkley60/TVTrailer/wiki)       | A client/server channel for watching the latest [TMDB](https://www.themoviedb.org/tv) TV Show Trailers |
+| TV Show Trailers       | [Available on GitHub](https://github.com/jbinkley60/MezzmoTVTrailer/wiki)       | A client/server channel for watching the latest [TMDB](https://www.themoviedb.org/tv) TV Show Trailers |
 
 <br>
 
