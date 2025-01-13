@@ -1,4 +1,4 @@
-**Last updated January 11, 2025**
+**Last updated January 13, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -7,7 +7,7 @@ Mezzmo offers a variety of ways to extend functionality for things like managing
 
 ### Mezzmo Channels
 
-[Mezzmo channels](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) are server side plugins which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients. These include Kodi, Roku, Android and other Mezzmo clients.  For Kodi users these are similar to addons but because they run on your Mezzmo server they can be centrally managed, support Kodi / non-Kodi clients, remain unaffected by Kodi upgrades and allow your Kodi installations to be cleaner.  
+[Mezzmo channels](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels) are server side plugins which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients. These include Kodi, Roku, Android and other Mezzmo clients.  For Kodi users these are similar to addons but because they run on your Mezzmo server they can be centrally managed, support Kodi / non-Kodi clients, remain unaffected by Kodi upgrades and allow your Kodi installations to be cleaner.  
 
 Channels are written in Python and geared towards providing additional content for clients.  Like Kodi addons, some Mezzmo channels come with Mezzmo itself and others are provided by the user community.  If there is interest, certain Kodi addons can be ported to a Mezzmo channel.  Because channels run on your Mezzmo server they may not have all of the capabilities of a Kodi addon but via the [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki) integration they can come pretty close or equivalent.
 
