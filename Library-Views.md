@@ -58,7 +58,7 @@ Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completel
 ![pictures4](https://github.com/user-attachments/assets/cd1ee252-b430-4c2d-ae62-d7568aac77d2)
 
 
-**Slideshow** - Manual slideshow with full set of controls including Next, Previous, Forward + 10, Back -10, Forward +25, Back -25, [Information](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) and Exit <br>
+**Slideshow** - Manual slideshow with full set of controls including Next, Previous, Forward + 10, Back -10, Forward +25, Back -25, [Information](https://github.com/user-attachments/assets/58715576-dfa0-467c-8e59-8edf99777a5c) and Exit <br>
 **Timed Slideshow** - Similar to the manual slideshow except pictures are advanced  based upon the [Picture Slideshow Pause setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) (2-20 seconds).  The timed slideshow has the same controls as the manual slideshow with the addition of Pause and Resume.  
 **Slideshow - Continuous** - Same as Timed Slideshow except continuous playback in a loop until stopped  <br>
 **Pictures Normal Delay** - Displays individual pictures for length of time in the [Picture Slideshow Pause setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) <br>
@@ -71,7 +71,7 @@ Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completel
 * The slideshow menu can be made automation by enabling the [automatic slideshow viewer](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) setting. 
 * Cancelling out allows individually selection of pictures to display with no timers or slideshows.
 * Slideshows can handle up to 1,000 pictures
-* All three slideshow options have a feature rich [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) which displays the image details such as resolution, date taken, Exif information and description in Mezzmo.
+* All three slideshow options have a feature rich [information screen](https://github.com/user-attachments/assets/58715576-dfa0-467c-8e59-8edf99777a5c) which displays the image details such as resolution, date taken, Exif information and description in Mezzmo.
 * All slideshow movement controls can be triggered from either a keyboard or a remote control.
 * The description section on the information screen is limited to 8 lines.  Additional lines will be truncated on the display and three dots will replace the remaining description.
 
