@@ -19,7 +19,7 @@ The next question is whether your PVR writes to the Kodi DB.  You'll want to dou
 
 ### Live Streaming
 
-Mezzmo has the ability to Live stream URLs including OTA streams.  You simply check the Live Stream box when adding streams to your Mezzmo library.  Once they are in your Mezzmo library they will be immediately available to the Mezzmo Kodi Addon when you browse their library location. In this example direct links to OTA tuners of specific channels have been added to Mezzmo.  So for live viewing of a TV stream you don't leave to leave the addon and use the PVR live viewing function.  Additional information for live stream URL captures in Mezzmo can be found [here](http://www.mezzmo.com/wiki/doku.php?id=add_url).
+Mezzmo has the ability to Live stream URLs including OTA streams.  You simply check the Live Stream box when adding streams to your Mezzmo library.  Once they are in your Mezzmo library they will be immediately available to the Mezzmo Kodi Addon when you browse their library location. In this example direct links to OTA tuners of specific channels have been added to Mezzmo.  So for live viewing of a TV stream you don't leave to leave the addon and use the PVR live viewing function.  Additional information for live stream URL captures in Mezzmo can be found [here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#add-urls).
 
 
 
