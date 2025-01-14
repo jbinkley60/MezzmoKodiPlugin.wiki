@@ -1,6 +1,5 @@
 <br>Last updated January 14, 2025
 
-**Please check back often for updates.  This page is new and still being updated.**
 
 Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  Like your media, metadata and similar Mezzmo manages artwork centrally and serves it to Kodi via the Mezzmo Kodi addon.  This combination means that you can easily manage your artwork in one location with a powerful set of tools and avoid some of the labor intensive and complexities of managing artwork natively within Kodi.  
  
