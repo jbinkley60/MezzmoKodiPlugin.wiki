@@ -54,7 +54,7 @@ And where is the new proposed feature showing some of the new artwork types:
  
 ![proposal12](https://github.com/user-attachments/assets/c1d50751-3c27-497d-afa0-a3eb6e7aeca2)
 
-This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  There is the potential to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future. If this proposal is enacted an additional section will be added to the Wiki to detail out how to fully manage your library artwork. 
+This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 ([available here](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/msp_6_0_7_25)) is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  There is the potential to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future. If this proposal is enacted an additional section will be added to the Wiki to detail out how to fully manage your library artwork. 
 
 <br>
 
@@ -162,7 +162,8 @@ Updated April 30, 2023 - **New feature [Mezzmo Movie Previews](https://github.co
 
 Mezzmo movie previews is a feature which would give you a movie theater like experience where you can play up to a selected number of movie previews / trailers before playing the main movie.  It would leverage the Mezzmo Kodi Addon [Local Movie Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) feature, be launched by the context menu and have a few option settings.
   
-![movie_previews1](https://user-images.githubusercontent.com/63779136/230713576-e024c083-d9cb-41d7-acdb-1db5fedfa786.jpg)
+![movie_previews1](https://github.com/user-attachments/assets/70fcd29c-34b8-4563-af61-4aaba1291f48)
+
 
 **Potential settings options:**
 * Number of previews to play (1-6)
@@ -195,31 +196,36 @@ Here's an example of how the Quick Play feature might look like with a few movie
 
 When you open the context menu the Mezzmo menu item is there as it is already.
 
-![qplay1](https://user-images.githubusercontent.com/63779136/182798627-84034325-4d77-4465-95d6-10dc052656cf.jpg)
+
+![qplay1](https://github.com/user-attachments/assets/dd6be87e-31ea-41fe-8017-dffa65360c1c)
 
 
 Next in the context menu you will see a new menu item called Mezzmo Quick Play.  It could be anywhere in the menu.  In this case I just put it at the bottom for this quick mock up.  
 
-![qplay2](https://user-images.githubusercontent.com/63779136/182799713-535282a5-9d00-41aa-b34a-a2d44457ea99.jpg)
+
+![qplay2](https://github.com/user-attachments/assets/24721f55-0227-4302-b0b2-c8296cc75c89)
 
 
 Clicking on the Mezzmo quick Play menu item will provide a listing of different Quick Play groups, in this case My Favs 1 and My Favs 2.  The Mezzmo Kodi addon would strip QPLAY from name.  QPLAY or similar is needed to differentiate Quick Play tags from normal movie tags which get added to Kodi's tags.  Otherwise all tags would show up as a Quick Play group.  With Quick Play we are only wanting your favorites.
 
-![qplay3](https://user-images.githubusercontent.com/63779136/182800360-51f4c93a-c938-4ab4-8129-5749fd74c23a.jpg)
+
+![qplay3](https://github.com/user-attachments/assets/37327312-d41c-4d76-b571-3e9cde68527a)
 
 
 Lastly, when you click on a group you will see all the movies you have tagged as Quick Play (i.e. your favorites).  There are two possible options at this point, a simple list or a standard Kodi video listing with all the metadata.  The simple list is much easier to code vs. the full Kodi listing and I am wondering since these are your most favorite movies, is all of the metadata really necessary.  I am open to suggestions here but I am thinking most people know their favorites pretty well already.
 
 **Simple list option**
 
-![qplay4](https://user-images.githubusercontent.com/63779136/182801103-6a1590a4-95b3-456b-b537-426c98268684.jpg)
+
+![qplay4](https://github.com/user-attachments/assets/879336e7-d228-4982-9507-850db8d0e13d)
 
 
 
 **Full Kodi List option**
 
+![qplay5](https://github.com/user-attachments/assets/b3fa8758-0ca2-4538-93e9-154b2f6164c9)
 
-![qplay5](https://user-images.githubusercontent.com/63779136/182801114-89075d94-bd00-4db7-9038-38b860b3dddd.jpg)
+
 
 <br>
 
@@ -234,15 +240,18 @@ This movie set proposal adds a content menu item for movie sets (if the current 
 
 **Current native mode context menu**
 
-![proposal1](https://user-images.githubusercontent.com/63779136/187071010-92188556-78c4-41f9-abb9-3957895cb411.jpg)
+![proposal1](https://github.com/user-attachments/assets/2553d8fb-308b-4169-91cb-155b22653111)
+
 
 **Proposed native mode context menu**
 
-![proposal2](https://user-images.githubusercontent.com/63779136/187071015-819cf63b-c066-4271-bbf6-2e0c38f4360a.jpg)
+![proposal2](https://github.com/user-attachments/assets/2be9c094-6660-405d-bc6a-ede9a4775145)
+
 
 **Movie set displayed (in this case in order of release date in ascending order)**
 
-![proposal3](https://user-images.githubusercontent.com/63779136/187071017-2dea75c4-8269-4b87-8cfb-6b7f3161deb0.jpg)
+![proposal3](https://github.com/user-attachments/assets/78382205-7d10-4ec0-a45e-92fe4a9022e7)
+
 
 <br>
 
@@ -254,12 +263,13 @@ Updated January 29, 2023 - **New feature [Mezzmo Movie Collection](https://githu
 Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other UPnP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
 
 
-![proposal5](https://user-images.githubusercontent.com/63779136/187082738-20810e95-2ac6-4101-9522-735100e69452.jpg)
+![proposal5](https://github.com/user-attachments/assets/83b94cf9-d2dc-4d08-8217-4cc5a64dc9a4)
 
 
 **Example versions with different format**
 
-![proposal4](https://user-images.githubusercontent.com/63779136/187071642-3fc25b8f-e416-4501-a508-f33b9a968718.jpg)
+![proposal4](https://github.com/user-attachments/assets/b3d8ccef-63b1-4661-b615-4035e9405397)
+
 
     
 ### Immediate Full Sync
@@ -272,7 +282,8 @@ This Immediate Full Sync proposal would modify the Kodi DB clear Mezzmo data on 
 
 The downside of this option is that while the progress bar is up you wouldn't be able to use Kodi to play media.  However, if you hit cancel the sync process would stop wherever it is at and the normal hourly sync process would finish synchronization between Mezzo and Kodi in the background.  
 
-![proposal6](https://user-images.githubusercontent.com/63779136/187233133-7abfdfea-6b99-4288-a0f2-ae0dbb30480e.jpg)
+
+![proposal6](https://github.com/user-attachments/assets/a3770c6b-c223-4126-a958-3faa905dada5)
 
 
 ### Kodi Selective Sync
