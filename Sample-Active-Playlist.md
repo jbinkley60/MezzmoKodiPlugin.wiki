@@ -1,28 +1,35 @@
+Last Updated January 15, 2025
+
 Mezzmo active playlist configuration
 
-![active_rock1](https://user-images.githubusercontent.com/63779136/229530659-b304f044-c739-48d3-beee-54f83fd59327.jpg)
+
+![active_rock1](https://github.com/user-attachments/assets/30f68dfa-f566-4624-98c8-4b9b7eb6fc26)
 
 
 Rock Albums View by Artist
 
-![active_rock2](https://user-images.githubusercontent.com/63779136/229530682-e015d13a-9631-428b-ad15-2c44e778dd17.jpg)
+![active_rock2](https://github.com/user-attachments/assets/3a719f1f-7a3b-4927-a39e-978852510f26)
 
 
 Artist view
 
-![active_rock3](https://user-images.githubusercontent.com/63779136/229529009-fb238969-dc53-4fc5-963b-29cdc29a2b28.jpg)
+![active_rock3](https://github.com/user-attachments/assets/c9d48649-58e2-4223-953c-1dc487b8c101)
+
 
 Album view
 
-![active_rock5](https://user-images.githubusercontent.com/63779136/229529012-139c3739-064f-4d1e-98cc-bf2bcc7ec11c.jpg)
+![active_rock4](https://github.com/user-attachments/assets/fbe3d543-654d-4983-8417-b9f0e73a7b18)
+
 
 Track view
 
-![active_rock6](https://user-images.githubusercontent.com/63779136/229529913-6b275901-ff70-427d-a8e9-f06e8de66cf6.jpg)
+![active_rock6](https://github.com/user-attachments/assets/456891b3-9a75-4be3-b5f8-debece0f54c4)
 
-Mezzmo inserting track numbers with Display Title feature
 
-![active_rock7](https://user-images.githubusercontent.com/63779136/229539796-e55b2b03-6acf-4ce9-82e1-b366c22219f0.jpg)
+Mezzmo inserting track numbers with [Display Title](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) feature
 
+
+
+![active_rock7](https://github.com/user-attachments/assets/ae5127ca-8fd6-424d-9f45-eb256912d102)
 
 
