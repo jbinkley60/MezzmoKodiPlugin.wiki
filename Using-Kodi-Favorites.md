@@ -5,14 +5,14 @@ The Mezzmo Kodi addon can be started on any playlist from a Kodi favorite.  Any 
 
 In this example I created favorites for 2 playlists
 
-![favorite1](https://user-images.githubusercontent.com/63779136/165362018-0cf4b0f6-dded-494e-a9c0-e1760d6b141a.jpg)
+![favorite1](https://github.com/user-attachments/assets/301f3eb4-c22e-4f68-a86b-30b48ddf964e)
 
-![favorite2](https://user-images.githubusercontent.com/63779136/165362026-f6f0705a-ae83-414d-aeae-ca6d1f470d51.jpg)
-
+![favorite2](https://github.com/user-attachments/assets/68806694-34ad-491d-aff2-658865c549c4)
 
 Here is what it looks in Kodi.  Clicking on either icon will launch the addon straight into the respective playlist.
 
-![favorite3](https://user-images.githubusercontent.com/63779136/165362032-b65615da-bdae-4d89-88d9-8a510c0bee5b.jpg)
+![favorite3](https://github.com/user-attachments/assets/a18c7961-71e7-4425-882b-9f6ca7f125a0)
+
 
 <br>
 <br>
