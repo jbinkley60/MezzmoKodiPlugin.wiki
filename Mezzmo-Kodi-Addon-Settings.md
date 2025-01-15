@@ -1,13 +1,12 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated January 15, 2025
+Last updated January 5, 2025
 
-<br>
+
 
 ### Timers & Servers
 
-![addon_settings34](https://github.com/user-attachments/assets/c9106af2-3e5c-498f-b0dc-867f4e2a3093)
-
+![addon_settings34](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/de660dcb-5512-487d-8052-075bdae6f7fc)
 
 <br>
 
@@ -24,7 +23,7 @@ Last updated January 15, 2025
 <br>
 ### Content Control
 
-![addon_settings28](https://github.com/user-attachments/assets/c1e3e026-049c-4f32-97d1-a959e40c72d7)
+![addon_settings28](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e3a80e0c-6fd7-42f3-864e-3bf0479dd452)
 
 <br> 
 
@@ -52,7 +51,7 @@ Last updated January 15, 2025
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-![addon_settings20](https://github.com/user-attachments/assets/8cb12683-8c82-4ba5-9ad2-0ee7e2f82527)
+![addon_settings20](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1c4a5177-48f9-4cae-b072-512dde9d43fa)
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
@@ -78,9 +77,10 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings40](https://github.com/user-attachments/assets/49710c99-7889-41d5-a0ff-30282733b8c6)
+![addon_settings40](https://github.com/user-attachments/assets/59f8aa33-1e7e-45aa-9ef3-944bf40eb548)
 
-![addon_settings27](https://github.com/user-attachments/assets/33e99069-6fb2-4e03-b659-682ef94d4f54)
+
+![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
 
 **Last Played** - Enables the [Last Played Media](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Last-Played-Media) feature.  0 disables the feature. The default is 10 and 30 is the maximum. <br>
@@ -95,8 +95,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with [Mezzmo Movie Previews](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  
 
-
-![addon_settings32](https://github.com/user-attachments/assets/f3258f25-0a08-4298-a9c5-76f8e89ebf55)
+![addon_settings32](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f596bee4-2051-421a-8bed-9bd77c9272c5)
 
 
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
@@ -119,7 +118,7 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 
 Mezzmo offers a wide range of search capabilities from the Kodi addon.  These settings help you customize your searches.  
 
-![addon_settings39](https://github.com/user-attachments/assets/82249621-708a-418f-8396-fcf335c26744)
+![addon_settings39](https://github.com/user-attachments/assets/3d11eb82-4b55-4eda-bc62-70feb45abfad)
 
 
 **Maximum Mezzmo Search Results 25-500** - Limits the number of search results from Mezzmo to 25-500. Default is 100. <br>
@@ -135,8 +134,7 @@ Searches can be initiated from the [context menu](https://github.com/jbinkley60/
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings42](https://github.com/user-attachments/assets/5137c937-e4f9-4691-b7fa-f4a3a7895d8a)
-
+![addon_settings42](https://github.com/user-attachments/assets/006e4aae-f772-4323-8ffe-649d4bbf088c)
 
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
