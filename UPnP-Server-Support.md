@@ -42,8 +42,5 @@ Here are the latest results (April 2024):
 
 <br>
 
-For additional information regarding Mezzmo and other UPnP/DLNA server capabilities please see the [Mezzmo website comparison](http://www.conceiva.com/products/mezzmo/faqs.asp#Competitors).
-
-
 
 <br> <br> <br>
