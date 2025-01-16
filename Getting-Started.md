@@ -1,4 +1,4 @@
-Last updated January 10, 2025
+Last updated January 16, 2025
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  My experience is that running Mezzmo with Kodi, leveraging the Mezzmo Kodi addon, is actually much simpler than trying to manage Kodi itself with a multitude of addons all trying to manage your library and viewing experience.  This is especially true if you have a large library, different types of content and multiple Kodi clients.  If you also have non-Kodi clients then the other solutions support overhead is even greater, often with far more pieces to cobble together.
 
@@ -26,7 +26,20 @@ Beginning in April 2024 the TMDB folks have required that Mezzmo users each have
 
 **1.** Get patch from Mezzmo by E-mail at: [support@conceiva.com](mailto:support@conceiva.com) for version 6.0.7.23 or higher. <br>
 **2.** Get a TMDB API key [here](https://developer.themoviedb.org/docs/getting-started) <br>
-**3.** The value API_KEY= Your-API-Key should be placed in the General section of the MezzmoMediaServer.ini file with the TMDB API key you were issued.
+**3.** The value API_KEY= Your-API-Key should be placed in the General section of the MezzmoMediaServer.ini file with the TMDB API key you were issued.  The API_Key entry will not be in your MezzmoMediaServer.ini by default.  **You need to add it.** <br>
+**4.** Your MezzmoMediaServer.ini file can typically be found at:  c:\Users\YourWindowsLogin\AppData\Local\Conceiva\Mezzmo .  You can always search for it too.
+
+Here's an example of what it should look like when you make the update:
+
+**[General]** <br>
+mz_language=Language\mz_en.txt <br>
+Version=300 <br>
+PreferAudioEnforced=0 <br>
+PreferAudioLanguage=en <br>
+StartupMode=0 <br>
+RunMode=0 <br>
+API_KEY=Your YMDB API Key
+
 
 <br>
 
