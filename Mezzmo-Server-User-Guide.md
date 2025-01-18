@@ -1,8 +1,10 @@
 <br>
 
-Last Updated January 14, 2025
+Last Updated January 18, 2025
 
-This page is a copy of some common user functions and operations from the original Mezzmo User Guide.
+This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  Thus page is being updated often so please check back regularly for updates.
+
+<br>  
 
 ### Adding Online Channels
 
@@ -59,6 +61,22 @@ Click this checkbox if you want to add this URL to an existing playlist in your 
 
 ***
 
+### Backup and Restore
+
+Mezzmo has a built-in Backup and Restore function.  To backup or restore your Mezzmo database, go to the **Options dialog (General page)**. 
+
+![backup1](https://github.com/user-attachments/assets/eba226cf-4ff5-4265-9ed5-d54ef1be4b60)
+
+
+To backup your Mezzmo database, click the **Backup Mezzmo Database button.**
+
+To restore your Mezzmo database, click the **Restore Mezzmo Database button.**
+
+**Warning!**
+
+Restoring your Mezzmo database from a previous backup will delete your current Mezzmo database files and this deleted information cannot be recovered.
+
+***
 
 ### Options - Streaming
 
@@ -128,6 +146,27 @@ When selected, Mezzmo will make sure that the video only contains the preferred 
 **Default Settings**
 
 By clicking this button, the default values will be applied to this set of options.
+
+***
+
+### Reinstalling your Mezzmo Server
+
+With the [Mezzmo announcement](http://forum.conceiva.com/showthread.php/10582-End-of-Support-Notice-%96-Mezzmo-and-DownloadStudio?p=42696#post42696) of no longer providing support for the Mezzmo sever software, it is vitally important that you save a copy of your Mezzmo Pro license file.  This will be needed if you need to reinstall or move your Mezzmo server.  If you are running the free version of Mezzmo you can ignore this.
+
+Your license file name is **nrasxp.cva**  and is typically found in the **C:\ProgramData\Conceiva\Mezzmo** folder.  You should save this file off to somewhere safe.  
+
+**Note that the C:\ProgramData\Conceiva\Mezzmo folder is normally a hidden folder in Windows so you need to enable viewing hidden folders in the Windows File Explorer if it isn't already (this is off by default in Windows).**
+
+The steps to reinstall or move your Windows server are:
+
+1. Download the [Mezzmo server software](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/mss_6_0_6_0) and install it on your Windows computer. <br>
+1. Apply the [latest patch](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/msp_6_0_7_25) software and follow the installation instructions <br>
+1. Copy your license file back to the  C:\ProgramData\Conceiva\Mezzmo folder (Pro version only) <br>
+1. Start the Mezzmo GUI and verify the license info at **Help->About Mezzmo** <br>
+1. Rebuild your [Mezzmo library](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) <br> 
+
+<br>
+
 
 ***
 
