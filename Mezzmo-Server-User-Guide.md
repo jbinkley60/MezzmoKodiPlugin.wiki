@@ -2,7 +2,7 @@
 
 Last Updated January 18, 2025
 
-This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  Thus page is being updated often so please check back regularly for updates.
+This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  This page is being updated often so please check back regularly for updates.
 
 <br>  
 
