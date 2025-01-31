@@ -1,6 +1,6 @@
 ## Mezzmo Overview
 
-Updated January 29, 2025
+Updated January 31, 2025
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -149,7 +149,10 @@ This will bring up the target selection list so you can choose where to send the
 ![dlna3-1](https://github.com/user-attachments/assets/8ea27e27-7574-4f4d-bfcd-b8b0ea09beca)
 
 
-In addition to the web Interface the DLNA Play-To functionality is available via the [Mezzmo Android](http://www.conceiva.com/products/mezzmo/mezzmo_android.asp) application and the [Mezzmo Management GUI](http://www.conceiva.com/products/mezzmo/images/mezzmo_windows_screenshot_music.png) with additional controls for the volume, FF/RW etc... 
+In addition to the web Interface the DLNA Play-To functionality is available via the [Mezzmo Android](http://www.conceiva.com/products/mezzmo/mezzmo_android.asp) application and the Mezzmo Management GUI below with additional controls for the volume, FF/RW etc... 
+
+![dlna4](https://github.com/user-attachments/assets/54b7d380-0ecd-441d-b85b-5bfd7e41dcad)
+
 
 <br>
  
