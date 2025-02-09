@@ -1,6 +1,6 @@
 <br>
 
-Last Updated January 18, 2025
+Last Updated February 9, 2025
 
 This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  This page is being updated often so please check back regularly for updates.
 
@@ -75,6 +75,22 @@ To restore your Mezzmo database, click the **Restore Mezzmo Database button.**
 **Warning!**
 
 Restoring your Mezzmo database from a previous backup will delete your current Mezzmo database files and this deleted information cannot be recovered.
+
+***
+
+### Changing the location of your Mezzmo database on your computer
+
+If you wish to move your Mezzmo database to another drive or folder on your computer, then go to the **Options dialog (General page)**. 
+
+![move_media1](https://github.com/user-attachments/assets/7179f359-8ddd-4721-b84f-66e0daa9e5ba)
+
+Click the Browse icon in the **Mezzmo database location** edit box and select the drive and folder location on your computer.
+
+Click **OK** to save your changes.
+
+**Note:** If you wish to move the transcoded files to another location, then use the **Transcoding Settings dialog** in Mezzmo.
+
+
 
 ***
 
@@ -167,6 +183,29 @@ The steps to reinstall or move your Windows server are:
 
 <br>
 
+***
+
+### Updating your Mezzmo library after you move your media files
+
+ It is quite common that you move your media files from time-to-time. For example, you may have added a new NAS drive to your home network and want to re-locate your files onto this new NAS drive.
+
+If you have moved your media files from one location to another location, then you change the paths for these media files in your Mezzmo library. This lets you keep all the metadata for those files without having to remove the files from Mezzmo and re-add them back into Mezzmo. 
+
+1. After you have moved your media files to their new location, run Mezzmo.
+2. Go to the** Maintain Library dialog** and click the **Tools tab**. <br>
+
+![move_media1](https://github.com/user-attachments/assets/64aa3eae-cf94-43f4-b606-bb371da4d3c2)
+
+3. Enter the original location of the media files into **Original path**.
+4. Enter the new location of the media files into **New path**.
+5. Click **Change Paths** button and wait until Mezzmo has completed changing all related files in your Mezzmo library.
+6. After it has completed, right-click on a media file in Mezzmo and click **Properties** to display the **Properties dialog**. Check that the location of the file is correct. If not, then go back to the Maintain Library dialog and run Change Paths again with the corrected location.
+
+**Note:** Mezzmo changes the path in your Mezzmo library for all related media files, subtitle files, linked playlists and folders.
+
+**Note:** If you wish to move your Mezzmo database files to another drive/folder, then see this FAQ - [How to change the location of your Mezzmo database on your computer](http://www.mezzmo.com/wiki/doku.php?id=change_mezzmo_database_location)
+
+**Note:** If you wish to move your transcoded files to another drive/folder, then use the **Transcoding Settings** dialog in Mezzmo to set the new transcoded folder location.
 
 ***
 
