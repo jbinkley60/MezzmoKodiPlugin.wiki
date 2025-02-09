@@ -1,6 +1,6 @@
 ## Mezzmo Overview
 
-Updated January 31, 2025
+Updated February 9, 2025
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -180,7 +180,7 @@ f:\video library2\science fiction <br>
 g:\video library3\television <br>
 etc ....
 
-I also suggest placing your Mezzmo database separate from your media libraries, even if in a different folder on the same physical hard drive.  Mezzmo does this by default.  I don't suggest changing this but Mezzmo does offer [a tool](http://www.mezzmo.com/wiki/doku.php?id=change_mezzmo_database_location) if you need to move your Mezzmo database but I don't generally recommend it.  I have a very large library of 18,000 videos and 10,00 music files and my Mezzmo database is 15GB in size, including all artwork.  My suggestion is when you setup Mezzmo just allocation enough space for your Mezzmo database and artwork.  Then don't touch it.  It is your media files which will grow quite a bit.   
+I also suggest placing your Mezzmo database separate from your media libraries, even if in a different folder on the same physical hard drive.  Mezzmo does this by default.  I don't suggest changing this but Mezzmo does offer [a tool](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#changing-the-location-of-your-mezzmo-database-on-your-computer) if you need to move your Mezzmo database but I don't generally recommend it.  I have a very large library of 18,000 videos and 10,00 music files and my Mezzmo database is 15GB in size, including all artwork.  My suggestion is when you setup Mezzmo just allocation enough space for your Mezzmo database and artwork.  Then don't touch it.  It is your media files which will grow quite a bit.   
 
 This logical grouping approach makes it easier if I want to make a change to a subset of my library including things like adding more storage, changing the path etc.  The folders become important when you leverage the Mezzmo Kodi addon in GUI mode because you'll be browsing the logical folder structure you built, as well as the various smart, active and similar playlists you create.  In native mode it is less important because your Mezzmo library is synchronized to your Kodi library.  You also no longer need to manage sources, path tables, SMB shares and similar on your Kodi clients.  You manage your library under Mezzmo and the Mezzmo Kodi addon handles updating your clients. 
 
@@ -199,7 +199,7 @@ Another common thing you might want to do is replace a hard drive for more media
 
 ### Moving Media Locations
 
-Have you ever struggled to move your media in Kodi without having to rescrape your library for the items which moved, as well as deleting the old media files from your library ?  This is partially due to the reliance on sources and not having an internal tool to help you make a bulk path change.  Mezzmo provides [a tool](http://www.mezzmo.com/wiki/doku.php?id=updating_your_mezzmo_library_after_moving_media_files) if you want to move portions of your library.  **As with any of these types of operations, it is highly suggested that you backup your Mezzmo database before starting**.
+Have you ever struggled to move your media in Kodi without having to rescrape your library for the items which moved, as well as deleting the old media files from your library ?  This is partially due to the reliance on sources and not having an internal tool to help you make a bulk path change.  Mezzmo provides [a tool](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#updating-your-mezzmo-library-after-you-move-your-media-files) if you want to move portions of your library.  **As with any of these types of operations, it is highly suggested that you backup your Mezzmo database before starting**.
 
 In this example the media in d:\videos was moved to \\NAS-DRIVE\media\video_files.  The Mezzmo change path tool will update the Mezzmo database for you including any media files and associated artwork (i.e. poster.jpg, folder.jpg etc..) files.  You won't need to do anything in Kodi.
 
