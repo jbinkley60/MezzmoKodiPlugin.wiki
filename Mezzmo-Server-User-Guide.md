@@ -136,6 +136,45 @@ Click **OK** to save your changes.
 **Note:** If you wish to move the transcoded files to another location, then use the **Transcoding Settings dialog** in Mezzmo.
 
 
+***
+
+### Merging folders 
+
+**Mezzmo allows Merging folders from different drives (NAS, USB or internal)**
+
+ Mezzmo supports streaming files from all popular NAS, USB and internal drives - from manufacturers such as WD, Seagate, QNAP, Synology, Netgear, Buffalo, Samsung and many more.
+
+A great feature of Mezzmo is **Merged Folders**. If you have your media files organized across multiple drives (NAS, USB or internal), then you can use Mezzmo to merge them together in your Mezzmo library so that you see one folder structure in Mezzmo and on your devices.
+
+**Example:** You have 3 NAS drives on your home network and you organize your media files on them as follows: 
+
+
+![merge_folders2](https://github.com/user-attachments/assets/687e1806-3fc6-4714-aaf1-c964458371ce)
+
+Rather than having 3 separate folders in your Mezzmo library, you would like to have all 3 folders merged into 1 folder for easier browsing on your devices.
+
+To do this, you simply can create a merged folder in Mezzmo:
+
+1. Click **Add To Library** → **Add Folder**.
+2. Choose your first NAS drive folder to add (e.g. \\QNAP-NAS\Videos) and click **OK**.
+3. The **Folder Properties dialog** will be displayed.
+
+![merge_folders3](https://github.com/user-attachments/assets/87bc991c-ba02-476e-842e-adb13b7ecce1)
+
+4. Choose a name for your merged folder and artwork if you wish.
+5. Click the + **button** next to the first folder edit box you added. This will allow you to add another NAS drive folder. Click the Browse icon next to the folder edit box to choose your NAS drive folder.
+6. Continue to click the + **button** to add more folders until you have selected all the NAS drive folders you wish to merge as one.
+
+![mergedfolders4](https://github.com/user-attachments/assets/88f63fd5-fecf-462a-86f7-1abb28fa23f9)
+
+7. Choose the type of files you wish to display in the folder (all types of files, video files, music files or photos) by choosing the **File filter** setting and the Presets button.
+8. Choose if you want Mezzmo to automatically refresh your merged folder and select the interval (e.g. every 6 hours) when you want your folders scanned for new files.
+9. Choose the way you would like your files to be sorted using the **Sort by** setting.
+10. Click **OK** and you're done! Your merged folder will be created for you. Mezzmo will scan the folders for files and add them into your Mezzmo library if they are not already there.
+
+**Tip**: Your merged folder is fully dynamic - Mezzmo will pick up any new sub-folders or files that have been added into the merged folder whenever you browse into the folder in Mezzmo or using your devices or web browsers. You do not need to maintain your library for new files to be picked up.
+
+
 
 ***
 
