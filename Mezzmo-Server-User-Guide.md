@@ -1,6 +1,6 @@
 <br>
 
-Last Updated February 9, 2025
+Last Updated February 10, 2025
 
 This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  This page is being updated often so please check back regularly for updates.
 
@@ -135,6 +135,108 @@ Click **OK** to save your changes.
 
 **Note:** If you wish to move the transcoded files to another location, then use the **Transcoding Settings dialog** in Mezzmo.
 
+<br>
+
+***
+
+### Folder Properties
+
+Folders are dynamic playlists of folders contained on your computer. By adding a folder into Mezzmo, Mezzmo will dynamically list all the media files in that folder.
+
+Folders are very useful when you already have a well-defined folder structure for all your media files on your computer and you wish to keep it. Rather than re-creating the folder structure in Mezzmo with playlists, you can quickly add a folder and Mezzmo will dynamically list all the files and sub-folders for you in one step.
+
+Another reason for using folders in Mezzmo is when you are regularly updating your media files on your computer. For example, if you are often recording TV shows onto your hard disk, many new files are created over time. Rather than having to remember to import each new video that is saved on your hard disk, a folder in Mezzmo can be used to automatically read the files for you and list them in Mezzmo.
+
+One major benefit of using folders is that there is no maintenance required. Mezzmo dynamically reads the contents of the folders on your computer and makes sure that the files are kept-up-date. 
+
+![folderproperties1](https://github.com/user-attachments/assets/e0de8b8f-1d68-42ff-b2b1-f0135e38e029)
+
+Example: Imagine you have your collection of photos in the following folder structure on your computer: 
+
+![folderproperties2](https://github.com/user-attachments/assets/28c4b0f2-33fc-42c7-880d-83e181aac68c)
+
+If you add a folder into Mezzmo and enter 'C:\Photos' as the folder path, then Mezzmo will list all sub-folders and files under this folder path. You do not need to spend time to re-create all the sub-folders in Mezzmo. Also, any new folders or files that are added to your hard disk at a later date would be dynamically listed for you in Mezzmo.
+
+**Location**
+
+Choose a location in your library where you want the folder located. Click the Browse button to choose a new location.
+
+**Folder name**
+
+Enter a name for the folder playlist that best describes the folder and types of media files contained in the folder. For example, 'Digital camera photos' may be a good name for the folder that contains all the photos you have transferred from your digital camera.
+
+**Description**
+
+Enter a description of the folder that may be helpful for you to understand the contents of the folder.
+
+**Content Rating**
+
+Click the browse button to select a content rating that best describes the files that will be listed in the folder. This content rating will be used by Mezzmo to either list or not list the folder on devices depending on the content rating settings for the device.
+
+**Display Titles**
+
+Click this button to edit the display titles for this folder. Display titles let you set the format for the titles of your files when they are displayed in Mezzmo and on your devices. You can set the display titles for all playlists and folders in the [Options - General tab](http://www.mezzmo.com/wiki/doku.php?id=options_general).
+
+**Change Artwork**
+
+Lets you change the artwork thumbnail for the folder. Mezzmo will display this artwork in its user interface. Mezzmo also streams this folder artwork to DLNA devices. Some DLNA devices will display this artwork - however, it depends on each device's implementation of DLNA.
+
+* Add Picture - Click to use an image from your hard disk.
+* Get Internet Artwork - Click to search for artwork from web sites.
+* Delete Picture - Click to remove the current artwork thumbnail.
+
+For sub-folders, Mezzmo will dynamically search for associated artwork files or metadata files to use as artwork for each sub-folder. Associated artwork files and metadata files used are (in order):
+
+* mymovies.xml
+* movie.nfo
+* tvshow.nfo
+* series.xml
+* metadata\<episode>.xml
+* <file>.xml
+* <file>.nfo
+* folder.png
+* folder.jpg
+* movie.tbn
+* albumart*large.jpg
+* albumart*small.jpg
+* <file>.tbn
+* <file>.tgmd
+
+**Folder**
+
+Enter the full path of the folder you wish to add. Use the **Browse** icon to locate your folder on your computer. 
+
+'+' **Button**
+
+Click this button to add another folder. This lets you merge multiple folders into one. For example, you may have multiple NAS drives with your videos or music organized across them. Adding them together as a merged folder lets you browse them in Mezzmo and on your devices in a unified way. 
+
+'-' **Button**
+
+Click this button to remove one of the folders from your merged folder.
+
+**Include sub-folders**
+
+By clicking this checkbox, your folder will also list all sub-folders underneath the folder.
+
+**File filter**
+
+You can choose what types of files you wish to display in the folder by entering the file extensions into the file filter edit box. For example, to view just MP3 and OGG files, simple enter '*.mp3; *.ogg;' into the file filter edit box. Remember to separate file extensions using a semi-colon.
+
+By clicking the **Presets** button, you have a fast way to filter for all types of media files, or just music files, or just video files or just photo files. 
+
+**Check folder for new files every**
+
+Click this checkbox to get Mezzmo to check the folder for any new changes. You can select the refresh interval using the Refresh interval edit box and combo box. Mezzmo will check the folder at the specified interval and detect any new or deleted files and sub-folders from the folder. Newly detected files will be automatically added into your Mezzmo library with full metadata and artwork.
+
+**Sort by**
+
+Choose the file attribute that you want your files sorted by.
+
+**Tip:** Choose **Random Shuffle** to have the files sorted and listed randomly on your devices.
+
+
+
+<br>
 
 ***
 
@@ -264,6 +366,74 @@ The steps to reinstall or move your Windows server are:
 1. Copy your license file back to the  C:\ProgramData\Conceiva\Mezzmo folder (Pro version only) <br>
 1. Start the Mezzmo GUI and verify the license info at **Help->About Mezzmo** <br>
 1. Rebuild your [Mezzmo library](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) <br> 
+
+<br>
+
+***
+
+### Streaming Outside Your Home
+
+Before you can start streaming outside your home, you have to configure your router and Mezzmo. Follow these steps to get up and running.
+
+**Step 1. Determining your computer's IP address**
+
+You need to know your computer's IP address on your home network. You can do this with the following steps:
+
+1. From your Windows Start menu, type **cmd.exe** and press **Enter** key.
+2. This will display a Command window.
+3. Type **ipconfig** and press **Enter** key.
+
+
+![streaming_outside1](https://github.com/user-attachments/assets/fb53ed85-2af2-4dfe-b239-529e2079af3b)
+
+4. Look at the output from ipconfig and you will see your computer's IP address next to IPv4 Address.
+In the above example, it is 192.168.1.2.
+
+**Step 2. Setting up port forwarding in your modem/router**
+
+You need to access the Setting page of your router/modem. This is done by accessing your router's IP address in a web browser. For example, for D-LINK routers, the common IP address to access the router's Settings page is http://192.168.1.1. Consult your router's documentation to determine the IP address of your router's Settings page. You will also need to know the password to access your router's Settings page.
+
+**Tip:** Click [here](http://www.techspot.com/guides/287-default-router-ip-addresses/) to see a list of common IP addresses for popular router models.
+
+Once you have entered your router's Settings page, then you need to find the section that lets you set up **Port Forwarding** or **Virtual Server**. In this section, you need to create a rule for your Mezzmo server as follows:
+
+* **Application Name**: Mezzmo server (**Tip**: any name here is OK)
+* **Public Port**: a port number that is not being used by your computer or other software apps on your computer (example, 2477). **Important**: Make a note of this public port value. You will need to use it in Step 3.
+* **IP Address**: the IP Address of your computer (as collected in Step 1)
+* **Private Port**: the Media server port defined in the **Media Server Settings** dialog in Mezzmo Windows (by default, 53168)
+
+**Example:** D-LINK router Settings page
+
+![streaming_outside2](https://github.com/user-attachments/assets/2092bbf3-d14d-41f7-a025-8f5d84a4bcb3)
+
+After creating this port forwarding rule, save your changes in your router. It is recommended to reboot your router to make sure your router's firmware is using this new port forwarding rule.
+
+**Step 3. Entering the Remote Port in Mezzmo Windows**
+
+1. In Mezzmo Windows, go to the **Media Server Settings** dialog.
+2. Enter the Public Port value from your port forwarding rule that you just created in your router's Settings page into the **Remote Port** edit box.
+3. Click **OK** to save your changes.
+
+![streaming_outside3](https://github.com/user-attachments/assets/4bbd0215-7e8d-49cf-a9de-2e4164d0d325)
+
+**Step 4. Creating user accounts in Mezzmo**
+
+1. Go to the **Web Access** dialog in Mezzmo Windows.
+
+![streaming_outside4](https://github.com/user-attachments/assets/7154c8fe-e185-4ce6-92ed-2e3bfbee63dc)
+
+2. Edit an existing user account (or create a new user account).
+3. On the **User Settings** dialog, click **the Allow user to access** checkbox so that it is listed as **Allow the user to access (Allow)**
+4. Set the password for the user account. The stronger the password the better.
+5. Click **OK** to save your changes.
+6. Edit the user account again. You should see it displayed like below: 
+
+![streaming_outside5](https://github.com/user-attachments/assets/19de1cac-026a-49f0-a904-827d4b13cb7a)
+
+7. Click on the link under **Web browser link to access your Mezzmo server outside your home**
+8. Your web browser will be displayed and your Mezzmo server's web interface should be displayed.
+9. If that works, then you have successfully completed setting up your Mezzmo server for streaming outside your home! You can use this link on any web browser outside your home to access your Mezzmo library.
+
 
 <br>
 
