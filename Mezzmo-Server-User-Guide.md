@@ -139,6 +139,110 @@ Click **OK** to save your changes.
 
 ***
 
+### Device Settings
+
+The Device Settings dialog lets you configure how your Mezzmo media server communicates with and delivers media files to particular devices.
+
+**General Tab**
+
+Use the General Tab to set the name and device profile for your device. 
+
+![device_settings1](https://github.com/user-attachments/assets/1459d6a9-bead-4e9e-990c-153481541125)
+
+**Device name**
+
+Choose a name that will be displayed in the Media Devices dialog. For example, 'Kids Sony Playstation 4' or 'Bedroom TV'.
+
+If the device is already known to Mezzmo (based on a pre-defined device profile), then the device will be given an appropriate device name. Otherwise it will have a name of 'Unknown Device' and, in this case, you should change the name so it is easy to recognize.
+
+**IP address**
+
+The IP address that the device has connected to Mezzmo server.
+
+**MAC address**
+
+The MAC address (or Media Access Control address) is a unique identifier assigned to your hardware device and is used by Mezzmo to identify it on your home network. You can typically find the MAC address of a hardware device in the firmware settings of your device or printed on a label on the back (or underneath) your device.
+
+**Network adaptor**
+
+Your computer may use multiple network adaptors - for example, a wired network card and a wireless network card. Multiple network adaptors can result in multiple Mezzmo servers listed on your devices. To remove the multiple Mezzmo servers, choose the network adaptor that your media device is connected to your computer. If you are unsure, then select **Automatic**.
+
+**Device profile**
+
+Device profiles contain all the configuration settings that Mezzmo needs to know in order to stream music, videos, photos and subtitles to your device. They have been created by Conceiva software engineers after testing the device with Mezzmo. Each device profile contains the audio, video, and image formats that the device supports. Mezzmo uses these settings to transcode incompatible files to a suitable format so that you can stream practically any type of media file to the device.
+
+**Important:** For best results, always make sure that the device profile matches the device. If a device profile is not listed that matches your device, then choose one of the **Generic Device** profiles. These are baseline DLNA profiles and should work with most DLNA-compatible media devices. If no Generic Profile works well with your device, then contact Conceiva Customer Support and we will assist you to get up and running with streaming to your device.
+
+**Allow the device to connect to Mezzmo media server**
+
+Click this checkbox to allow this device to connect to Mezzmo. Mezzmo will deliver media files to this device if this setting is enabled.
+
+
+**Subtitles Tab**
+
+Use the Subtitles tab to set how subtitles are supported by your device. 
+
+![device_settings2](https://github.com/user-attachments/assets/a8a538e4-e3ba-4bd7-bce3-177801a045d8)
+
+**Stream external subtitles**
+
+By clicking this checkbox, Mezzmo will attempt to stream video files with external subtitle files to your device. External subtitle files are files located in the same folder as your video files. Mezzmo supports all popular external subtitle file formats, including SRT, SMI, TXT, XML, etc.
+
+**Tip:** Go to the [Options - Subtitles](http://www.mezzmo.com/wiki/doku.php?id=options_subtitles) to set the external subtitle setting for all your devices.
+
+**Stream embedded subtitles**
+
+By clicking this checkbox, Mezzmo will attempt to stream video files with embedded subtitle channels to your device. Embedded subtitle channels are contained inside your video files. Mezzmo will stream embedded subtitles to a device when streaming external subtitles is not possible for your device. Mezzmo supports all popular embedded subtitle formats, including SRT, SMI, DVD, Blu-ray, etc.
+
+**Tip**: Go to the [Options - Subtitles](http://www.mezzmo.com/wiki/doku.php?id=options_subtitles) to set the embedded subtitle setting for all your devices.
+
+**Burn subtitles into video files**
+
+By clicking this checkbox, Mezzmo will burn subtitles into video files and stream them to your device. Burning will occur when streaming embedded or external subtitles is not possible for your device.
+
+**Tip:** Go to the [Options - Subtitles](http://www.mezzmo.com/wiki/doku.php?id=options_subtitles) to set the burning setting for all your devices.
+
+**Preferred subtitle languages**
+
+The list of languages that you want to stream to this device. This is useful if you only want certain subtitle languages delivered to this device.
+
+For example, for a particular device in your home, you may want to have German subtitles streamed. In this case, you would set the preferred language for that device to German.
+
+Click the **Edit** button to change the preferred language list.
+
+**Tip:** Go to the [Options - Subtitles](http://www.mezzmo.com/wiki/doku.php?id=options_subtitles) to set the preferred subtitle language for all your devices.
+
+**Burn subtitles for these languages**
+
+The list of languages that you want forced to be burnt into your videos for this device. This is useful if your device is not capable of displaying characters from certain languages. For example, your device may not be able to display Chinese or Korean fonts/characters when streaming embedded or external subtitles, so forcing them to be burnt fixes the problem.
+
+Click the **Edit** button to change the language list.
+
+**Supported video containers**
+
+The list of video containers that support streaming embedded subtitles and the list of video containers that do not support streaming external subtitles for this device. The default list is as specified by the selected device profile for the device.
+
+Click the **Edit** button to change the video container list.
+
+**Supported subtitle formats**
+
+The list of embedded subtitle formats, external subtitle formats and encodings that are supported by this device. The default list is as specified by the selected device profile for the device.
+
+Click the **Edit** button to change the subtitle formats list.
+
+**Content Ratings Tab**
+
+Use the Content Ratings tab to specify what files, folders and playlists are streamed to your device based on their content rating. 
+
+![device_settings3](https://github.com/user-attachments/assets/544cce29-5e48-48ee-8f78-68129099e31a)
+
+
+**This section still under construction**
+
+<br>
+
+***
+
 ### Folder Properties
 
 Folders are dynamic playlists of folders contained on your computer. By adding a folder into Mezzmo, Mezzmo will dynamically list all the media files in that folder.
