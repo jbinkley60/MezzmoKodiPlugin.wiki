@@ -11,7 +11,7 @@ Jeff
 <br>
 
 
-### Mezzmo Auto Skip
+### Mezzmo AutoSkip
 
 Added February 11, 2025 <br>
 Status - Planned for March, 2025 release
