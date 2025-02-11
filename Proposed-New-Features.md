@@ -22,9 +22,11 @@ For the Mezzmo autoskip feature, I am not looking to solve the automatic intro d
 
 ![start_skip1](https://github.com/user-attachments/assets/1f8e1b2b-d840-453f-9e0a-69953b8e2185)
 
-You would be able to enter any value up to 3599 seconds.  It would require manually entering the values but I often find TV episodes have a fixed intro period, as do some movies from a common source.  This feature would work whether playback is initiated from Mezzmo in the GUI or native playback modes.  For TV series you can use the Mezzmo multi-select feature to set the keyword on all episodes in a season or series, depending upon your playlist / folder structure setup.
+You would be able to enter any value up to 3599 seconds.  It would require manually entering the values but I often find TV episodes have a fixed intro period, as do some movies from a common source.  This feature would work whether playback is initiated from Mezzmo in the GUI or native playback modes.  For TV series you can use the [Mezzmo multi-select feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) to set the keyword on all episodes in a season or series, depending upon your playlist / folder structure setup.  I am researching a way to automatically add the keyword value when [autodiscovery is enabled](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery), for things like PVR usage.
 
+An additional feature here could be skipping the ending credits by using another keyword like stopksip:120 which, in this case, would skip the last 120 seconds of the video.  I am open to suggestions here.  I find the ending credits less deterministic that beginning introductions.  
 
+<br>
 
 ### Mezzmo Volume Manager
 
