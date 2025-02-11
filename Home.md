@@ -48,6 +48,8 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
 
+February 11, 2025 new feature proposal was added for [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-autoskip) 
+
 **July 27, 2024 -** new feature proposals were added for [Kodi Additional Artwork](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#enhanced-media-descriptions).  Both are being targeted for the August release.  Please review these new feature proposals, provide feedback and feel free to suggest others.  **Both of these features were delivered with the August 2.2.0.7 release.**
 
 **November 2, 2024 -** A new feature proposal was added for [Mezzmo Volume Manager](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-volume-manager) to allow centrally managing volume adjustments for video items in your Mezzmo library across all Kodi endpoints vs. on a client-by-client basis.  You would not need to rerip your media and it would leverage certain keywords to signal the Mezzmo Kodi addon to adjust the Kodi volume accordingly.   You could leverage Mezzmo's [multi-select / bulk change](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) capability if you wanted to adjust a set of items like an entire TV series. 
