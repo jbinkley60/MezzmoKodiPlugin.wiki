@@ -290,8 +290,135 @@ Use the Performance tab to fine-tune how your device works.
 
 ![device_settings5](https://github.com/user-attachments/assets/f558b04f-8aeb-4b97-8c3e-8dbb981cb2e5)
 
+**Maximum bitrate**
 
-**This section still under construction**
+If you are finding that your videos are stuttering or not playing smoothly on your devices, then you can use the Maximum bitrate setting to reduce the video bitrate when files are transcoded. This reduces the video data transmitted on your home network and also the CPU and memory requirements for transcoding video files.
+
+Use the Presets button to choose common network bandwidth values. Choose the value that matches your home network (or external network if you are streaming externally).
+
+**Tip:** It is recommended to set the maximum bitrate to about 20-30% lower than the maximum bandwidth of your home network. This will help ensure that transcoded videos can be delivered stutter-free on your home network.
+
+**Important:**
+
+* The maximum bitrate value should not exceed the bandwidth of your home network (or your external network if streaming externally). If it does, then Mezzmo may produce transcoded videos that stutter on your devices or web browser since your network is not able to deliver the video data quick enough.
+* Mezzmo uses the maximum bitrate value when transcoding videos. This applies to both transcoding on-the-fly and pre-transcoding.
+
+**Maximum video size**
+
+If your device is connected to a TV, then you can set the resolution of your TV using this setting. Or, if your DLNA media device has a maximum video resolution, then you should set it using this setting. The maximum video size setting assists performance and compatibility. For example, if you have a standard definition TV, then Mezzmo will not deliver high-definition video to this device. Instead, it will transcode high-definition to standard definition. This reduces the CPU and memory requirements when transcoding and reduces the data transmitted on your home network.
+
+Use the **Presets** button to choose popular video resolutions.
+
+**Adjust video aspect ratio with square pixels**
+
+If your videos are playing on your device with the wrong aspect ratio but you know that the video has the correct aspect ratio, then you can click this checkbox to get Mezzmo to correct the aspect ratio before streaming to your device. When checked, Mezzmo will analyze the SAR (Storage Aspect Ratio) for the video file and change non-square pixels to square pixels (1:1). This setting has three modes:
+
+* Unchecked: No aspect ratio correction will occur.
+* Fully checked: Aspect ratio correction will occur for all video files delivered to your device. This means all videos will require transcoding.
+* Part checked: Aspect ratio correction will only occur for incompatible video files that require transcoding. Compatible videos will not be changed.
+
+**Deliver folder artwork**
+
+Click this checkbox if you want folder and playlist artwork delivered to your device. Your device may display this artwork instead of the default folder icons it displays. Artwork for folders and playlists can be set in Mezzmo using the Properties dialog for a folder or playlist. 
+
+**Shared Playlists/Folders Tab**
+
+Use the Shared Playlists/Folders tab to specify the top-level folders and playlist that this device can access. This is a useful feature for controlling what playlists, folders and files are listed and played on your device.
+
+**Example:** Typically AV receivers can only stream music, so you may want to set up a shared playilist or folder just for your music files so that your videos and photos are not listed.
+
+**Example:** For your children's game console (Xbox One, Xbox 360, PS4, PS3), you may want to set the top-level folder to be your collection of kids movies, TV shows and animations. 
+
+**Tip:** To display your full Mezzmo library, then remove all shared playlists and folders. 
+
+![device_settings6](https://github.com/user-attachments/assets/c5ce2e04-13ff-4638-b6cc-fa9464ea0629)
+
+**Shared playlists/folders**
+
+This is the list of top-level playlists and folders that your device will be able to access and list in its user interface.
+
+**Tip:** To display your full Mezzmo library, then remove all shared playlists and folders.
+
+**Add**
+
+Click to add a shared playlist or folder for your device.
+
+**Edit**
+
+Click to edit an existing shared playlist or folder.
+
+**Delete**
+
+Click to remove a shared playlist or folder.
+
+**Move Up**
+
+Click to move a shared playlist or folder up in the list.
+
+**Move Down**
+
+Click to move a shared playlist or folder down in the list.
+
+**Advanced Tab**
+
+Use the Advanced tab to specify what files are delivered to your device. 
+
+![device_settings7](https://github.com/user-attachments/assets/9a3c6637-1011-4ab5-8d4c-7f0969f347b4)
+
+**Important:** These settings are for advanced use only. It is strongly recommended to use the default settings as they provide the best operation and performance.
+
+When a DLNA media player connects to your Mezzmo media server and browses your library of files and playlists, Mezzmo media server delivers the contents of playlists and folders to the device. At this time, Mezzmo media server describes the type of each media file that is being browsed so that the device can decide to play it or not. Information sent to the DLNA media device includes the audio format, video format and image format of your files.
+
+These advanced settings let you fine tune what information is sent to devices about the formats for your media files.
+
+**Deliver media files supported by the device**
+
+These file formats are fully supported by the device, as defined in the selected device profile for the media device. For example, a video file contains a video stream and audio stream that are fully supported by the device.
+
+* **Always Deliver** - always deliver a description for fully supported files.
+* **Never Deliver** - never deliver a description for fully supported files.
+
+**Deliver media files partly supported by the device**
+
+These file formats are partly supported by the device. For example, a video file may have a video stream that is fully supported by the device, but has an audio stream that is not supported. In this case, the file's audio stream will be transcoded by Mezzmo to a supported format (as defined by the device profile).
+
+* **Always Deliver** - always deliver descriptions for these transcoded files.
+* **Never Deliver** - never deliver descriptions for these transcoded files.
+* **Automatic Delivery** - only deliver descriptions for these transcoded files if no fully supported description (above) for the same file has been delivered.
+
+**Deliver media files that are preferred by the device**
+
+These file formats are preferred by the device. For example, it may be known that a particular device plays transcoded MKV video files better than any other format that it supports, so it makes sense to transcode incompatible video formats to the MKV format where possible.
+
+* **Always Deliver** - always deliver descriptions for these transcoded files.
+* **Never Deliver** - never deliver descriptions for these transcoded files.
+* **Automatic Delivery** - only deliver descriptions for these transcoded files if no partly supported format (above) or no fully supported description (above) for the same file has been delivered.
+
+**Deliver all possible formats for media files to the device**
+
+Devices often support many video, audio or image formats. This setting controls whether you want to deliver all possible formats, as defined in the device profile. For example, for a particular video file, this setting will deliver all possible video formats (e.g. MKV, MPEG-1, MPEG-2, MPEG-4) so the device can choose itself what format it wants to play. 
+
+* **Always Deliver** - always deliver all possible formats for a file.
+* **Never Deliver** - never deliver all possible formats for a file.
+* **Automatic Delivery** - only deliver all possible formats for a file if no preferred format (above), or partly supported format (above) or fully supported description (above) for the same file has been delivered.
+
+**Deliver DLNA baseline format to the device**
+
+The DLNA standard specifies certain baseline formats that a DLNA certified device must support. This setting controls whether you want to deliver the DLNA baseline formats to the device.
+
+* **Always Deliver** - always deliver the DLNA baseline formats for a file.
+* **Never Deliver** - never deliver the DLNA baseline formats for a file.
+* **Automatic Delivery** - only deliver the DLNA baseline formats for a file if no all possible formats (above) or preferred format (above) or partly supported format (above) or fully supported description (above) for the same file has been delivered.
+
+**Deliver media files not supported by the device**
+
+The selected device profile specifies the audio, video and image formats that the device supports. If a file is not supported, then this setting controls whether you want to deliver incompatible formats. For example, the device profile may state that your device does not support DivX video, but after a firmware update for your device, it may support it now. In this case, you may want to deliver non-supported formats until you get a new updated device profile from Conceiva.
+
+* **Always Deliver** - always deliver descriptions for non-supported formats for a file.
+* **Never Deliver** - never deliver descriptions for non-supported formats for a file.
+* **Automatic Delivery** - only deliver the non-supported formats for a file if no DLNA baseline formats (above) or all possible formats (above) or preferred format (above) or partly supported format (above) or fully supported description (above) for the same file has been delivered.
+
+
 
 <br>
 
