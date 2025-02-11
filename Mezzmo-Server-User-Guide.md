@@ -460,7 +460,7 @@ Click the browse button to select a content rating that best describes the files
 
 **Display Titles**
 
-Click this button to edit the display titles for this folder. Display titles let you set the format for the titles of your files when they are displayed in Mezzmo and on your devices. You can set the display titles for all playlists and folders in the [Options - General tab](http://www.mezzmo.com/wiki/doku.php?id=options_general).
+Click this button to edit the display titles for this folder. Display titles let you set the format for the titles of your files when they are displayed in Mezzmo and on your devices. You can set the display titles for all playlists and folders in the [Options - General tab](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#options---general).
 
 **Change Artwork**
 
