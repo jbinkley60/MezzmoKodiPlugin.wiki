@@ -1,4 +1,4 @@
-<br>Last updated January14, 2025
+<br>Last updated February 11, 2025
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -12,7 +12,7 @@ If you already have your video, audio or image content laid out on your drives, 
 [Importing Music](http://www.mezzmo.com/wiki/doku.php?id=managing_music) <br>
 [Importing Pictures](http://www.mezzmo.com/wiki/doku.php?id=managing_photos) <br>
 
-A key unique feature of Mezzmo is the ability to have logical folders.  With Kodi and other solutions you are often tied to the underling storage volumes and drives.  With Mezzmo's [logical folders](http://www.mezzmo.com/wiki/doku.php?id=adding_folders) you can easily add multiple underlying storage folders, volumes and drives to extend your logical folder.  This is especially helpful as drives fill up and you need more space.  You are no longer constrained by your storage capacity or Kodi.  Folders can be local to your Mezzmo system or file shares from a NAS or similar.  
+A key unique feature of Mezzmo is the ability to have logical folders.  With Kodi and other solutions you are often tied to the underling storage volumes and drives.  With Mezzmo's [logical folders](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-folders) you can easily add multiple underlying storage folders, volumes and drives to extend your logical folder.  This is especially helpful as drives fill up and you need more space.  You are no longer constrained by your storage capacity or Kodi.  Folders can be local to your Mezzmo system or file shares from a NAS or similar.  
 
 ### Subtitles
 
