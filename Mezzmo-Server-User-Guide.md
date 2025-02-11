@@ -236,6 +236,60 @@ Use the Content Ratings tab to specify what files, folders and playlists are str
 
 ![device_settings3](https://github.com/user-attachments/assets/544cce29-5e48-48ee-8f78-68129099e31a)
 
+**Do not stream files that are not rated**
+
+Click this checkbox to not stream files to this device that have not yet been rated. This lets you ensure that files that you have added to Mezzmo are not streamed to your devices until they have a content rating. This is useful when you add movie or TV show and Mezzmo could not find a content rating for it. In this case, the file has a content rating of **Not rated**.
+
+**Do not stream files with the following content rating or higher**
+
+Click this checkbox to set a content rating that you wish to restrict streaming files to this device.
+
+**Content rating**
+
+Click the browse button to select a content rating that you want this device to be restricted to. The minimum permitted age of the selected content rating will be used to determine what files are streamed to devices or not.
+
+**Limit streaming during this time period**
+
+Select this checkbox to restrict streaming based on content rating to a particular time period - for example, when your children are watching TV or listening to music. Outside this time period, there will be no content rating restrictions applied so you will be free to browse and play any file.
+
+**Example:** Do not list or stream media files to this device with a content rating of 'R' or higher during 6:00AM to 9:00PM. Outside this time period all files will be listed and can be played on the device.
+
+**From**
+
+Enter a time when you want the content rating restriction to start.
+
+**To**
+
+Enter a time when you want to the content rating restriction to finish.
+
+**Transcoding Tab**
+
+Use the Transcoding tab to turn on/off transcoding for your device. 
+
+![device_settings4](https://github.com/user-attachments/assets/f5d8c1b1-61cc-48a3-8159-0368e52d6b26)
+
+**Transcode incompatible media files so they can be played on the device**
+
+Click this setting to instruct Mezzmo media server to transcode media files that are incompatible so that they can be played on your device. For example, if your device only supports MP3 audio, then Mezzmo will transcode all OGG, M4A, etc. music files to MP3 so that they can be played.
+
+**Delete Transcoded Files**
+
+Click this button to delete all the transcoded files that have been created by Mezzmo or Mezzmo media server specifically for this device.
+
+**Reset Preferred Transcoded Files**
+
+Click this button to reset all the preferred transcoded files for this device. When you pre-transcode a file for a device (or when Mezzmo media server auto-transcodes a file for a device), the transcoded file is automatically set to the preferred status. When a transcoded file has a preferred status, it tells Mezzmo media server that only the particular transcoded file is to be presented and streamed to the device - and no other variation of the original file.
+
+**Example:** if you have a video file called 'cars.avi' which is an AVI (MPEG-4, MP3) video file and you have pre-transcoded it for your Sony Bravia TV to the MPEG-TS (H264, AC3) format. When the transcoded file is set to preferred status, then Mezzmo will present only the MPEG-TS (H264, AC3) to your TV via DLNA. When not set to preferred status, then your selected device profile and Device Settings (Advanced) will determine what format is presented to your TV.
+
+**Tip:** You can reset the preferred status for an individual files using the Properties dialog (Transcoding tab).
+
+**Performance Tab**
+
+Use the Performance tab to fine-tune how your device works. 
+
+![device_settings5](https://github.com/user-attachments/assets/f558b04f-8aeb-4b97-8c3e-8dbb981cb2e5)
+
 
 **This section still under construction**
 
