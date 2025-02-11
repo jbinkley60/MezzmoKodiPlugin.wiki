@@ -1,4 +1,4 @@
-Last updated January 15, 2025
+Last updated February 11, 2025
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -9,6 +9,21 @@ Thanks,
 Jeff
 
 <br>
+
+
+### Mezzmo Auto Skip
+
+Added February 11, 2025 <br>
+Status - Planned for March, 2025 release
+
+There's been [a bit of discussion](https://forum.kodi.tv/showthread.php?tid=356919) around Kodi being able to autoskip introductions to movies and TV episodes.  To do this two things are typically involved.  First detecting the introduction period which has been done with some advanced detection of music, blank video periods, volume changes and similar.  This is not an exact science, requires processing the video files and typically doesn't provide the user easy manual controls.  The second piece is a way to tell thye playback device to skip this detected introduction period.  Often EDL files, API calls and similar are used, each with their own challenges. 
+
+For the Mezzmo autoskip feature, I am not looking to solve the automatic intro detection issue.  Instead, using keywords you can use a keyword like: startskip:20 where the number is the amount of seconds to automatically skip when playback starts.  
+
+![start_skip1](https://github.com/user-attachments/assets/1f8e1b2b-d840-453f-9e0a-69953b8e2185)
+
+You would be able to enter any value up to 3599 seconds.  It would require manually entering the values but I often find TV episodes have a fixed intro period, as do some movies from a common source.  This feature would work whether playback is initiated from Mezzmo in the GUI or native playback modes.  For TV series you can use the Mezzmo multi-select feature to set the keyword on all episodes in a season or series, depending upon your playlist / folder structure setup.
+
 
 
 ### Mezzmo Volume Manager
