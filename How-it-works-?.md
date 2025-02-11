@@ -15,7 +15,7 @@ Media scraping, resume point management, trailers, configuring Kodi paths / comp
 
 ### Managing Sharing
 
-Mezzmo provides a rich set of tools via its Media Devices function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of Media Devices sharing and options, please see the [Mezzmo website](http://www.mezzmo.com/wiki/doku.php?id=device_settings). 
+Mezzmo provides a rich set of tools via its Media Devices function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of Media Devices sharing and options, please see the [device settings Wiki page](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#device-settings)
 
 
 ![sharing3](https://github.com/user-attachments/assets/34798640-c98c-4c30-968a-064aadc7a980)
