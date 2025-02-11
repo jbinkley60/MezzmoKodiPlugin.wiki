@@ -565,7 +565,7 @@ To do this, you simply can create a merged folder in Mezzmo:
 
 ***
 
-**Options - General**
+### Options - General
 
 ![optionsgeneral1](https://github.com/user-attachments/assets/044947ee-1ab7-4f22-bb42-847058a8d73e)
 
