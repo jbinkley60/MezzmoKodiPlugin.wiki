@@ -1,4 +1,4 @@
-**Last updated January 13, 2025**
+**Last updated February 18, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -21,13 +21,13 @@ For channels Movie Trailers 2 and TV Show Trailers, when running with the Mezzmo
 
 |    Channel             |   Getting the channel           |                   Channel    Description                                   |
 |------------------------|---------------------------------|----------------------------------------------------------------------------|
-| iHeart Radio           | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | Stream [iHeart radio stations](https://www.iheart.com/).  iHeart podcasts are not currently included.                                  |
-| Twitch                 | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you view gaming videos from [http://www.twitch.com/](http://www.twitch.com/)  |
-| SoundCloud             | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you listen to online radio stations from [www.tunein.com](http://www.tunein.com/) }
-| 500px                  | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you view photos from [www.500px.com](http://www.500px.com/) |
-| TED Talks              | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you watch TED videos from [www.ted.com](http://www.ted.com/) |
-| Movie Trailers         | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you watch the latest [TMDB](https://www.themoviedb.org/movie) movie trailers from [www.youtube.com](http://www.youtube.com/)  |
-| ShoutCAST              | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | a channel to let you listen to online radio stations from [www.shoutcast.com](http://www.shoutcast.com/) |
+| iHeart Radio           | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | Stream [iHeart radio stations](https://www.iheart.com/).  iHeart podcasts are not currently included.                                  |
+| Twitch                 | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you view gaming videos from [http://www.twitch.com/](http://www.twitch.com/)  |
+| SoundCloud             | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you listen to online radio stations from [www.tunein.com](http://www.tunein.com/) }
+| 500px                  | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you view photos from [www.500px.com](http://www.500px.com/) |
+| TED Talks              | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you watch TED videos from [www.ted.com](http://www.ted.com/) |
+| Movie Trailers         | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you watch the latest [TMDB](https://www.themoviedb.org/movie) movie trailers from [www.youtube.com](http://www.youtube.com/)  |
+| ShoutCAST              | [Included with Mezzmo](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels)            | a channel to let you listen to online radio stations from [www.shoutcast.com](http://www.shoutcast.com/) |
 | Movie Trailers 2       | [Available on GitHub](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki)    |  An updated client/server version of the original [TMDB](https://www.themoviedb.org/movie) movie trailers channel  |
 | TV Show Trailers       | [Available on GitHub](https://github.com/jbinkley60/MezzmoTVTrailer/wiki)       | A client/server channel for watching the latest [TMDB](https://www.themoviedb.org/tv) TV Show Trailers |
 
