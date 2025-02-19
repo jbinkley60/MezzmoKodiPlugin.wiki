@@ -1232,6 +1232,45 @@ After creating this port forwarding rule, save your changes in your router. It i
 
 ***
 
+### Supported file name styles
+
+**Movies**
+
+If your movie video files are named in these styles, then Mezzmo will regard them as movies. The Category value for the file will be set to 'Movie'. 
+
+![supported_filenames1](https://github.com/user-attachments/assets/6c154b39-c243-41d7-93f9-eee0d3d488df)
+
+**TV shows**
+
+If your TV show episode video files are named in these styles, then Mezzmo will regard them as TV show episodes. The Category value for the file will be set to 'TV show'. 
+
+![supported_filenames2](https://github.com/user-attachments/assets/efe4fdd7-6e85-452e-99d4-c2b31a099ca9)
+
+**Home movies**
+
+If your home movie video files are named in these styles, then Mezzmo will regard them as home movies. The Category value for the file will be set to 'Home movie'. 
+
+![supported_filenames3](https://github.com/user-attachments/assets/e8ae4355-59d0-4867-affc-0501eddf728a)
+
+
+**Blu-rays**
+
+Mezzmo obtains the Blu-ray title from your Blu-ray folder structures as follows: 
+
+![supported_filenames4](https://github.com/user-attachments/assets/3895ba28-95b8-41c5-a541-7051c8c19653)
+
+
+**DVDs**
+
+Mezzmo obtains the DVD title from your DVD folder structures as follows: 
+
+![supported_filenames5](https://github.com/user-attachments/assets/d7de3de7-9c31-448e-9b4e-e66262aa024d)
+
+
+<br>
+
+***
+
 ### Updating your Mezzmo library after you move your media files
 
  It is quite common that you move your media files from time-to-time. For example, you may have added a new NAS drive to your home network and want to re-locate your files onto this new NAS drive.
@@ -1253,6 +1292,8 @@ If you have moved your media files from one location to another location, then y
 **Note:** If you wish to move your Mezzmo database files to another drive/folder, then see this FAQ - [How to change the location of your Mezzmo database on your computer](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#changing-the-location-of-your-mezzmo-database-on-your-computer)
 
 **Note:** If you wish to move your transcoded files to another drive/folder, then use the **Transcoding Settings** dialog in Mezzmo to set the new transcoded folder location.
+
+<br>
 
 ***
 
