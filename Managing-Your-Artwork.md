@@ -1,4 +1,4 @@
-<br>Last updated January 14, 2025
+<br>Last updated February 19, 2025
 
 
 Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  Like your media, metadata and similar Mezzmo manages artwork centrally and serves it to Kodi via the Mezzmo Kodi addon.  This combination means that you can easily manage your artwork in one location with a powerful set of tools and avoid some of the labor intensive and complexities of managing artwork natively within Kodi.  
@@ -6,7 +6,7 @@ Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage you
 
 ### Basic Setup
 
-The [Managing Your Library](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#options---streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.  You can manage the artwork size for Kodi within its advanced settings tools and the texture cache is cleared every 30 minutes by the Mezzmo Kodi addon to ensure you get current updated artwork.  
+The [Managing Your Library](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#metadata-retrieval-settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#options---streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.  You can manage the artwork size for Kodi within its advanced settings tools and the texture cache is cleared every 30 minutes by the Mezzmo Kodi addon to ensure you get current updated artwork.  
   
 
 ### Artwork locations
@@ -94,7 +94,7 @@ You can match the Movie, Music Video and Episode numbers by exporting the corres
 
 ### Local Artwork Files
 
-Mezzmo supports local artwork files which can be added into the same folders as your media.  Unlike Kodi you don't put them in separate subfolders.  Mezzmo will see them and use them as part of its metadata scraping process as long as you have the scraper enabled for use them under [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings).  You need to enable the Get artwork From External Files option.
+Mezzmo supports local artwork files which can be added into the same folders as your media.  Unlike Kodi you don't put them in separate subfolders.  Mezzmo will see them and use them as part of its metadata scraping process as long as you have the scraper enabled for use them under [Metadata Retrieval Settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#metadata-retrieval-settings).  You need to enable the Get artwork From External Files option.
       
 ![artwork5](https://github.com/user-attachments/assets/1c77a092-3efd-4cac-b36c-26fb9d466931)
 
