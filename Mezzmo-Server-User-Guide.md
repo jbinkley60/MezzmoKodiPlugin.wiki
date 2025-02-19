@@ -575,8 +575,9 @@ This dialog lets you choose where you want Mezzmo to get metadata from for your 
 
 **Get text metadata from file path**
 
-Select this checkbox if you wish to collect text metadata from the video's file path. Metadata that can be parsed includes title, year, series name, season and episode. See [Supported file names](http://www.mezzmo.com/wiki/doku.php?id=supported_filenames) for a list of supported file naming styles.
-Get text metadata embedded in file
+Select this checkbox if you wish to collect text metadata from the video's file path. Metadata that can be parsed includes title, year, series name, season and episode. See [Supported file names](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#supported-file-name-styles) for a list of supported file naming styles.
+
+**Get text metadata embedded in file**
 
 Select this checkbox if you wish to collect text metadata that may be contained in video files. Metadata includes title, artist, year, genre and comment.
 
@@ -598,7 +599,8 @@ Select this checkbox if you wish to collect artwork from associated artwork file
 **Get text metadata and artwork from ThumbGen (.tgmd) files**
 
 Select this checkbox if you wish to collect text metadata and artwork from ThumbGen (.tgmd) metadata files.
-Get text metadata and artwork from XBMC (.nfo/.tbn) files
+
+**Get text metadata and artwork from XBMC (.nfo/.tbn) files**
 
 Select this checkbox if you wish to collect text metadata and artwork from Kodi/XBMC metadata files, including:
 
