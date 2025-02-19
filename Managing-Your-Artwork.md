@@ -13,7 +13,7 @@ The [Managing Your Library](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 Mezzmo stores and serves all artwork centrally.  This means no more fiddling with artwork on each Kodi device or worrying about an Internet site changing its artwork.  You retain full control and no longer need to worry about changing or missing artwork from the scraper artwork sites.  Also with local artwork hosting performance is blazing fast without Internet download delays.  
 
-The Mezzmo Kodi addon will fetch the artwork from the Mezzmo server and insert it into Kodi as needed as part of its background sync process.  Mezzmo stores artwork in 3 central folders on the server based upon the Mezzmo database location under the [Mezzmo General Setings](http://www.mezzmo.com/wiki/doku.php?id=options_general) .  
+The Mezzmo Kodi addon will fetch the artwork from the Mezzmo server and insert it into Kodi as needed as part of its background sync process.  Mezzmo stores artwork in 3 central folders on the server based upon the Mezzmo database location under the [Mezzmo General Setings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#options---general) .  
 
 | Artwork Folder        |                              Artwork types and description                             |
 |-----------------------|----------------------------------------------------------------------------------------|
