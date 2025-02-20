@@ -151,7 +151,7 @@ Playlists are what really set Mezzmo apart from the crowd and gives you total co
 
 There will be times you will want to delete content in your library.  With Mezzmo and the Mezzmo Kodi addon you only need to manage deletions in Mezzmo and since Mezzmo automatically detects when content is deleted from folders, the timing of removing the data from the Mezzmo database is less important.  If you delete a file from a library folder on your hard drive, Mezzmo will detect it as the Mezzmo Kodi client (or any client) browses the folder and will not display the missing file.  However, playlists in Mezzmo will still continue to show the file.  The Mezzmo Kodi addon will catch deletions in the Mezzmo database as part of the daily sync process which totally rebuilds Mezzmo data in the Kodi DB each day.
 
-There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata.
+There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#backup-and-restore) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata.
 
 The second method, my preferred approach, is to leverage the Mezzmo [Smart Playlist](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) capability. 
 
@@ -186,7 +186,7 @@ With the Mezzmo Kodi addon and Mezmo, your Kodi database, across all clients, is
 
 If you find a situation where you want to clear the Kodi database of Mezzmo data and allow the sync process to rebuild the Kodi database use the [Kodi DB clear Mezzmo data on startup](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control)  option in the addon settings.  This will clear the Kodi DB when you start the Mezzmo Kodi addon GUI.  You will get a notification that it was successful.  Note that the Kodi database is rebuilt automatically every day between midnight and 6AM as long as the sync process is enabled.  So manually clearing the data is simply speeding up the process.     
 
-For backing up Mezzmo itself, Mezzmo has a full [backup and restore](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) capability which performs a backup of your entire Mezzmo library and all artwork, in their original formats.  No more compressed artwork backups like with other Kodi solutions.  The Mezzmo backups are date stamped so you can easily keep multiple backup copies.
+For backing up Mezzmo itself, Mezzmo has a full [backup and restore](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#backup-and-restore) capability which performs a backup of your entire Mezzmo library and all artwork, in their original formats.  No more compressed artwork backups like with other Kodi solutions.  The Mezzmo backups are date stamped so you can easily keep multiple backup copies.
 
 
 ### Smart Playlists 
