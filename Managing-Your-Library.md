@@ -1,4 +1,4 @@
-<br>Last updated February 11, 2025
+<br>Last updated February 20, 2025
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -352,6 +352,28 @@ Here is a table of examples and the associated keyword handling:
 | My movies nosync        |  No sync to Kodi tags and visible in Mezzmo Keywords                     |
 | My movies noview        |  Syncs to Kodi tags not visible in Mezzmo Keywords                       |
 | My movies nosync noview |  No sync to Kodi tags not visible in Mezzmo Keywords                     |
+
+
+<br>
+
+### Mezzmo AutoSkip
+
+The Mezzmo Autoskip feature provides a capability to instruct Kodi to automatically skip the introduction to a video whether a TV episode, movie or music video file.  It does not work with audio / music playback.  Mezzmo keywords are used to instruct the Mezzmo Kodi Addon the amount of time, in seconds, to skip when playback starts.  The Mezzmo Auotksip feature works whether you are in GUI or native mode of operation.  There are two ways to enable the Mezzmo Autoskip feature: manually via the Mezzmo Properties or automatically via an NFO / series.xml file.       
+
+The Mezzmo keyword to enable skipping is:  **startskip:30** where 30 is a number between 1-3599 in seconds.  You can add the keyword manually via the Video Properties for a file, including [using multi-select](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#multi-selecting--bulk-changes) to add to a set of files. 
+
+![start_skip1](https://github.com/user-attachments/assets/1f8e1b2b-d840-453f-9e0a-69953b8e2185)
+
+For NFO / series.xml files you need to add the keywords xml tag with the same keyword.  In this example I am using the series.xml file in a TV series folder where the PVR software starts recording 30 seconds early.  
+
+![start_skip2](https://github.com/user-attachments/assets/b858bd25-1ee0-4370-a015-9e1f9dbfdb4f)
+
+When Mezzmo scans the new file into the Mezzmo library, (in this case I have it setup for [automatic scanning](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#automatic-discovery) every 3 minutes), it reads the keywords tag from the series.xml file and adds it to the new video automatically.
+
+
+![start_skip3](https://github.com/user-attachments/assets/967ac0b2-dfa8-458c-84e8-dbbf564430bd)
+
+Currently the Autoskip feature just provides for skipping at the beginning of playback.  If there is enough interest an ending / stopskip feature could be added where you could instruct the Mezzmo Kodi addon to skip the last X number of seconds when a video file is playing.
 
 
 <br>
