@@ -1382,6 +1382,38 @@ Set the **Sort** by setting to match they way you want your files listed. Select
 
 ***
 
+### Using Playlists
+
+This is the simplest type of playlist and is just a list of files that you have manually added into the playlist.
+
+To create a playlist, click **Create Playlist → Playlist**. 
+
+![using_playlists1](https://github.com/user-attachments/assets/d05d2770-7f5c-4eba-a0fb-a93096a949fc)
+
+Typically you would use a playlist to collect several files that you may like - for example, to create a music mixtape, or a photo album, or a collection of home movies.
+
+Give your playlist a meaningful name and description. Optionally, select some poster and backdrop artwork for it - or leave it blank and Mezzmo will automatically assign artwork to it based on the files contained in the playlist.
+
+Once you have created your playlist, then you can drag and drop files from your Mezzmo library into it.
+
+**Editing a Playlist**
+
+Right-click on the playlist and click **Properties** to edit it at any time.
+
+**Restricting Access to your Playlist**
+
+Set the content rating for your playlist on the Playlist Properties dialog and then Mezzmo will not list it on devices or web browsers that have content rating restrictions set.
+
+**Sorting a Playlist**
+
+Set the **Sort by** setting to match they way you want your files listed. For example, select **Random Shuffle** to have them randomly ordered each time you access the playlist.
+
+
+
+<br>
+
+***
+
 ### Using Smart Playlists
 
 Smart playlists let you drill into the metadata of your collection of files and create a list of files with certain attributes.
