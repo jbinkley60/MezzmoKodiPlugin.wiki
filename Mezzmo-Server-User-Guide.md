@@ -1,6 +1,6 @@
 <br>
 
-Last Updated February 19, 2025
+Last Updated February 21, 2025
 
 This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  This page is being updated often so please check back regularly for updates.
 
@@ -1294,6 +1294,89 @@ If you have moved your media files from one location to another location, then y
 **Note:** If you wish to move your Mezzmo database files to another drive/folder, then see this FAQ - [How to change the location of your Mezzmo database on your computer](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#changing-the-location-of-your-mezzmo-database-on-your-computer)
 
 **Note:** If you wish to move your transcoded files to another drive/folder, then use the **Transcoding Settings** dialog in Mezzmo to set the new transcoded folder location.
+
+<br>
+
+***
+
+### Using Active Playlists
+
+Active playlists create a hierarchy of playlists based on the keywords that you choose. Files that match the keywords are listed under each sub-playlist.
+
+They are fully dynamic so the list of sub-playlists and files in the active playlist will change as your Mezzmo library changes.
+
+To create an active playlist, click **Create Playlist → Active Playlist**. 
+
+![using_active_plsylists1](https://github.com/user-attachments/assets/0fa4bcdc-af54-4a87-b2ab-6084f03aacc3)
+
+ You can use active playlists to quickly get your files nicely organized. For example:
+
+- A list of your movies organized by year
+- A list of your TV shows organized by TV show name, season and episode
+- A list of photos organized by year and month
+- A list of music organized by artist and album
+- A list of music organized by composer
+- A list of movies organized by content rating
+
+Give your active playlist a meaningful **name** and **description**. Optionally, select some **poster artwork** and **backdrop artwork** for it - or leave it blank and Mezzmo will automatically assign artwork to it based on the files contained in the playlist.
+
+Set the **content rating** for the active playlist so that certain devices or users will be restricted from seeing it or playing the files within the smart playlist. For example, set the content rating to 'R' if it contains videos that are not suitable for children.
+
+Set the way you want your titles displayed for the files in the active playlist using the **Display Titles** button. For example, you may want your music tracks listed with full information to make them easy to identify such as “Coldplay - X&Y - Speed of Sound”.
+
+Select the **keywords** that you wish to use for organizing your files. The above example uses “Artist” and “Album / Series” so that music files will be organized where the top level playlists will be the artist name and the sub-playlists will be the albums from each artist and the corresponding files will be music tracks each album sub-playlist. For example: 
+
+![using_active_plsylists2](https://github.com/user-attachments/assets/f68a2e9a-0de2-40ad-acf0-2509ed42474a)
+
+To filter your active playlist so that it only certain types of files are included, then click the **Smart Filter** button and add the **rules** that you want to use to drill into your collection of files in your Mezzmo library.
+
+Choose the **types of files** that you want to find - all types of files, just video files, just music files or just photos.
+
+Set the **Sort by** setting to match they way you want your files listed. Select **Random Shuffle** to have them randomly ordered each time you access the playlist.
+
+Right-click on the playlist and click **Properties** to edit it at any time.
+
+**Processing active playlists**
+
+When you add files, delete files, change the attributes of a file or maintain your Mezzmo library, Mezzmo will display a **Processing active playlists** task in the **Status pane**. This tells you that Mezzmo is working through all your active playlists to make sure they are in-sync with your collection of files.
+
+**Tip:** Whilst this task is processing, you can browse and stream your files on your devices or web browsers. You do not need to wait until it has completed.
+
+**Tip:** If you think your active playlist is out-of-sync with your collection of files, then you can instruct Mezzmo to update it. Right-click on the active playlist and click **Properties**. On the **Active Playlist Properties** dialog, click **OK** to close the dialog. Mezzmo will begin updating the active playlist in the background. It may take several minutes depending on number of files in your Mezzmo library.
+
+<br>
+
+***
+
+### Using Linked Playlists
+
+Linked playlists let you reference external playlist files on disk that you have created with other media player tools such as Windows Media Player, WinAmp, etc. or internet-based playlists such as YouTube playlists and channels.
+
+They are fully dynamic so the list of files or URLs in the linked playlist will change as your external playlist changes.
+
+All popular playlist file formats are supported - .M3U, .PLS, .WPL, .ZPL.
+
+To create a linked playlist, click **Create Playlist → Linked Playlist**. 
+
+![using_linked_plsylists1](https://github.com/user-attachments/assets/25e6e9b5-2eec-4363-a869-49fcd0f2f3d7)
+
+Typically you would use a linked playlist when:
+
+- You have a collection of playlists on disk that you use with your favorite media player. This lets you automatically keep in-sync your media player playlists and Mezzmo playlists.
+- You have favorite users, channels or playlists on web sites that you like to follow. For example, you follow a YouTube user or the Youtube user's channel or playlist.
+
+Right-click on the playlist and click **Properties** to edit it at any time.
+
+Give your playlist a meaningful **name** and **description**. Optionally, select some **poster artwork** for it - or leave it blank and Mezzmo will automatically assign artwork to it based on the files contained in the playlist.
+
+Set the **content rating** for the linked playlist so that certain devices or users will be restricted from seeing it or playing the files within the smart playlist. For example, set the content rating to 'R' if it contains files that are not suitable for children.
+
+Set the way you want your titles displayed for the files in the active playlist using the **Display Titles** button. For example, you may want your music tracks listed with full information to make them easy to identify such as “Coldplay - X&Y - Speed of Sound”.
+
+Click the **Check playlist for new files every** checkbox to keep your linked playlist up-to-date. You can select the refresh interval using the Refresh interval edit box and combo box. Mezzmo will check the playlist at the specified interval and detect any new or deleted files from the playlist. Newly detected files will be automatically added into your Mezzmo library with full metadata and artwork.
+
+Set the **Sort** by setting to match they way you want your files listed. Select **No sorting** to have the files listed as they are listed in the external playlist file.
+
 
 <br>
 
