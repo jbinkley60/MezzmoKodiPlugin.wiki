@@ -80,7 +80,7 @@ The Mezzmo Kodi addon, like a number of other synchronization solutions which sy
 
 The Kodi Selective Sync feature provides up to 4 different user selectable, fully customizable, sync profiles for your Kodi instances.  These can be shared across Kodi instances and tied to your Kodi profiles.  
 
-Here's how it works.  First, in Mezzmo you create a smart playlist for each sync profile with a special name tag that the [Mezzmo Kodi Addon](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki) ties to your Kodi profile and/or device.  There are a couple of specific items that need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else leverages the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists).  
+Here's how it works.  First, in Mezzmo you create a smart playlist for each sync profile with a special name tag that the [Mezzmo Kodi Addon](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki) ties to your Kodi profile and/or device.  There are a couple of specific items that need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else leverages the full power of the Mezzmo [smart playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-smart-playlists).  
 
 In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
 
@@ -143,9 +143,9 @@ The value options for the maximum playcount and when action will be taken are 50
 Playlists are what really set Mezzmo apart from the crowd and gives you total control of your library.  Smart playlists allow you define a set of criteria from your library and metadata to create your own custom views.  active playlists take this a step further and create playlists based upon dynamic content with a hierarchy of your choosing.  Playlists are great for creating favorites, special views, last played, recently added and much much more.  Mezzmo also has a keyword feature in the metadata which allows you to add multiple keywords to any content to leverage with playlists.
 
 [Organizing your content](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#using_playlists_to_organize_your_mezzmo_library) <br>
-[Smart Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) <br>
-[Active Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_active_playlists) <br>
-[Linked Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_linked_playlists) <br>
+[Smart Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-smart-playlists) <br>
+[Active Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-active-playlists) <br>
+[Linked Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-linked-playlists) <br>
 
 ### Deleting Content
 
@@ -153,7 +153,7 @@ There will be times you will want to delete content in your library.  With Mezzm
 
 There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#backup-and-restore) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata.
 
-The second method, my preferred approach, is to leverage the Mezzmo [Smart Playlist](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) capability. 
+The second method, my preferred approach, is to leverage the Mezzmo [https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-smart-playlists) capability. 
 
 In this example I create a Smart Playlist where the filepath contains the words in the file I wish to delete.        
 
@@ -191,7 +191,7 @@ For backing up Mezzmo itself, Mezzmo has a full [backup and restore](https://git
 
 ### Smart Playlists 
 
-Smart Playlists are extremely powerful ways to create managed lists of your library.  In this example I created a Smart Playlist in Mezzmo for the Last 100 TV shows watched sorted in descending order of the time they were watched.  The query criteria is the play count and espisode number both greater than 0 indicating the file has been played and is a TV show.  Mezzmo has a complete set of query tools for creating smart Playlists.  See [here](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) for complete details.
+Smart Playlists are extremely powerful ways to create managed lists of your library.  In this example I created a Smart Playlist in Mezzmo for the Last 100 TV shows watched sorted in descending order of the time they were watched.  The query criteria is the play count and espisode number both greater than 0 indicating the file has been played and is a TV show.  Mezzmo has a complete set of query tools for creating smart Playlists.  See [here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-smart-playlists) for complete details.
 
 
 ![smart1](https://github.com/user-attachments/assets/eefdfa31-bd5d-4d07-8d3c-9b63fd34e77d)
@@ -235,7 +235,7 @@ This feature can be enabled via the [addon setting](https://github.com/jbinkley6
 
 
 ### Active Playlists 
-Active playlists are even more powerful than Smart Playlists and are great for collections of dynamic content.  In the examples I've created 2 active playlists.  One for collating my content by year and the second by name.  You can have nested active playlist criteria.  For more details on the power of active playlists see [here](http://www.mezzmo.com/wiki/doku.php?id=using_active_playlists).
+Active playlists are even more powerful than Smart Playlists and are great for collections of dynamic content.  In the examples I've created 2 active playlists.  One for collating my content by year and the second by name.  You can have nested active playlist criteria.  For more details on the power of active playlists see [here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-active-playlists).
 
 ![active1](https://github.com/user-attachments/assets/41866602-14f9-447c-babb-b515c9724282)
 
