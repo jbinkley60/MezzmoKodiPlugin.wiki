@@ -1,4 +1,4 @@
-<br>Last updated February 20, 2025
+<br>Last updated February 21, 2025
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -142,7 +142,7 @@ The value options for the maximum playcount and when action will be taken are 50
 
 Playlists are what really set Mezzmo apart from the crowd and gives you total control of your library.  Smart playlists allow you define a set of criteria from your library and metadata to create your own custom views.  active playlists take this a step further and create playlists based upon dynamic content with a hierarchy of your choosing.  Playlists are great for creating favorites, special views, last played, recently added and much much more.  Mezzmo also has a keyword feature in the metadata which allows you to add multiple keywords to any content to leverage with playlists.
 
-[Organizing your content](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#using_playlists_to_organize_your_mezzmo_library) <br>
+[Using Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-playlists) <br>
 [Smart Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-smart-playlists) <br>
 [Active Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-active-playlists) <br>
 [Linked Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-linked-playlists) <br>
