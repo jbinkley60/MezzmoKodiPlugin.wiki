@@ -199,7 +199,7 @@ Smart Playlists are extremely powerful ways to create managed lists of your libr
 
 ### Display Titles
 
-Have you every wanted to change how your media appears in Kodi when you browse a folder ?  Mezzmo has a capability called Display Titles which allows inserting key words and making other similar changes based upon media type.  In this example I added a counter since I wanted a numbered list of 100 items and I wanted the season, episode and series names to be displayed.  I clicked on Display Titles for the Smart Playlist and to make the changes. Click [here](http://www.mezzmo.com/wiki/doku.php?id=using_display_titles) to see all of the Display Title capabilities.
+Have you every wanted to change how your media appears in Kodi when you browse a folder ?  Mezzmo has a capability called Display Titles which allows inserting key words and making other similar changes based upon media type.  In this example I added a counter since I wanted a numbered list of 100 items and I wanted the season, episode and series names to be displayed.  I clicked on Display Titles for the Smart Playlist and to make the changes. Click [here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#using-display-titles-to-customize-the-titles-of-your-media-files) to see all of the Display Title capabilities.
 
 ![smart2](https://github.com/user-attachments/assets/14cebbe0-a193-4b20-a8ff-efd7101cb806)
 
