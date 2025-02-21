@@ -1348,6 +1348,96 @@ When you add files, delete files, change the attributes of a file or maintain yo
 
 ***
 
+### Using Display Titles to customize the titles of your media files
+
+Mezzmo lets you customize the titles for your media files using Display Titles.
+
+You can set display titles for the files your Mezzmo library using the Display Titles dialog.
+
+Go to the **Options dialog (General page)** and click the **Display Titles** button to display the Display Titles dialog. 
+
+![using_display_titles1](https://github.com/user-attachments/assets/ec6eaef8-ab01-4043-a681-578d1b717aa0)
+
+Each type of media file is listed so you can customize each type of file as you like.
+
+Click the **Add Keyword** button to add a keyword.
+
+Click the **Presets** button for some recommended title styles.
+
+**Display Title Keywords**
+
+Mezzmo uses **Display Title Keywords** to let you define what parts of a file's metadata you want to use in the title. Example display title keywords are %TITLE%, %ALBUM%, %ARTIST%, %TRACK%, %SERIES%, %SEASON% and %EPISODE%. Click the **Add Keyword** button to see the full list of keywords available to you. 
+
+![using_display_titles2](https://github.com/user-attachments/assets/af202bd1-18d1-4c63-a669-3138af95506d)
+
+**Example:** You may have a music file “Coldplay_Yellow.mp3”, where the associated metadata is Title = Yellow, Artist = Coldplay, Album = Parachutes, Track = 5. Using display title keywords, you can create titles like this:
+
+- **%TITLE%** will create a title “Yellow”
+- **Track %TRACK%: %TITLE%** will create a title “Track 05: Yellow”
+- **%ALBUM% - %TRACK%** will create a title “Parachutes - 05”
+- **%ARTIST% -%ALBUM% - %TRACK%** will create a title “Coldplay - Parachutes - 05”
+
+If you want to display the file name as the title, then you simply need to use the %FILENAME% keyword. For example:
+
+**Displaying File Names as Titles**
+
+If you want to display the file name as the title, then you simply need to use the %FILENAME% keyword. For example: 
+
+![using_display_titles3](https://github.com/user-attachments/assets/24f34665-8563-4ad6-8b5a-ae27867df54b)
+
+**Adding an Index / Counter to your Titles**
+
+Some of the devices in your home that you stream to may sort the list of files in a playlist or folder alphabetically and ignore the order of the files that Mezzmo server has delivered to the device.
+
+This can be very annoying since you may want to see your files listed in track order, or episode order, or recently added order, or most played order, etc. Kodi/XBMC media player and certain models of Samsung TVs and BDP Blu-ray players have this sorting problem.
+
+To work around this problem, Mezzmo lets you add the %FILECOUNTER% keyword to your display titles. This lets you add an index counter prefix to your titles to 'trick' the device's firmware sorting.
+
+For example, using %FILECOUNTER% a list of movies may look like:
+
+001 Inception <br>
+002 Hunger Games <br>
+003 Star Trek <br>
+004 A Beautiful Mind <br>
+... <br>
+999 Catch Me If You Can <br>
+
+See this example how to add %FILECOUNTER%: 
+
+![using_display_titles4](https://github.com/user-attachments/assets/7e838158-8553-4749-a6d0-086f6df528c0)
+
+**Setting Different Display Titles For Files In Playlists / Folders**
+
+You can set different display titles for files in particular playlists and folders. This allows you to override your display titles settings in the Options dialog (General page).
+
+Right-click on a playlist or folder and click **Properties** to display the playlist or folder's **Properties dialog**. 
+
+![using_display_titles5](https://github.com/user-attachments/assets/159e4296-a833-412c-b7d3-b2522217b0a1)
+
+ On the Properties dialog, click the **Display Titles** button to set display titles for files contained in the playlist or folder.
+
+**Tip:** Click the **Default Settings** button on the **Display Titles dialog** to revert back to the global display titles that you have set in the **Options dialog (General page)**.
+
+**Changing the titles of your TV shows**
+
+If you want to change the way the titles for your TV shows are displayed, then you can use the **%SERIES%, %SEASON%, %EPISODE%** and **%TITLE%** keywords in the **TV Series** edit box.
+
+For example, you may have a video file “Game Of Thrones S01E05.MKV”, where the associated metadata is Title = The Wolf and the Lion, Series = Game Of Thrones, Season = 1, Episode = 5. Using display title keywords, you can create titles like this:
+
+- **%TITLE%** will create a title “The Wolf and the Lion”
+- **E%EPISODE%: %TITLE%** will create a title “E005: The Wolf and the Lion”
+- **S%SEASON% E%EPISODE%: %TITLE%** will create a title “S001 E005: The Wolf and the Lion”
+- **%SERIES%: S%SEASON% E%EPISODE%: %TITLE%** will create a title “The Game Of Thrones: S001 E005: The Wolf and the Lion”
+
+Click the **Presets** button next to TV series edit box to see popular title styles. 
+
+![using_display_titles6](https://github.com/user-attachments/assets/ba64afac-a3f5-44fe-a7fc-a4ff1a693c72)
+
+
+<br>
+
+***
+
 ### Using Linked Playlists
 
 Linked playlists let you reference external playlist files on disk that you have created with other media player tools such as Windows Media Player, WinAmp, etc. or internet-based playlists such as YouTube playlists and channels.
