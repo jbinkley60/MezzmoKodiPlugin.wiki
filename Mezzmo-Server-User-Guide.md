@@ -171,7 +171,7 @@ Here are the most common reasons that can prevent your device or app from listin
 
 **Your NAS settings**
 
-- Access Permissions. If your folders or playlists are empty when browsing your Mezzmo library on your device, then it may be an access permissions issue. See this FAQ - [Files not listed on device](http://www.mezzmo.com/wiki/doku.php?id=files_not_listed_on_device)
+- Access Permissions. If your folders or playlists are empty when browsing your Mezzmo library on your device, then it may be an access permissions issue. See this FAQ - [Files not listed on device](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#files-not-listed-on-device-or-web-browser)
 
 If none of the above help, please contact our Customer Support team via our Support page at http://www.conceiva.com/support and we will help you to get up and running quickly.
 
