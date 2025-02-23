@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated January 12, 2025
+Updated February 23, 2025
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -49,6 +49,7 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
 
 **February 11, 2025 -** new feature proposal was added for [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-autoskip).  This feature would allow uses to set a keyword value with the number of seconds to automatically skip the introduction of a TV episode of movie.  It will work in both GUI and native playback mode.  It is planed for the March release.  feedback is welcomed. 
+**This feature, Mezzmo Autoskip, was delivered with version 2.2.1.4 of the Mezzmo Koid addon.**
 
 **July 27, 2024 -** new feature proposals were added for [Kodi Additional Artwork](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#enhanced-media-descriptions).  Both are being targeted for the August release.  Please review these new feature proposals, provide feedback and feel free to suggest others.  **Both of these features were delivered with the August 2.2.0.7 release.**
 
@@ -57,6 +58,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 <br>
 
 **Major New Features and Fixes**
+
+**February 23, 2025** - Version 2.2.1.4 adds a cool new feature called [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-autoskip) which allows instructing Kodi to skip X number of seconds when beginning video playback to get around advertisements, splash screens open credits and more. 
 
 **January 10, 2025** - Version 2.2.12 / 2.2.13 versions adds a new feature to monitor the [Kodi Hide Watched](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) status, a bug fix and moving the Mezzmo Kodi addon repository location.
 
@@ -73,10 +76,6 @@ switch to what you watched recently with just 2 remote clicks.
 **September 12, 2004** - Version 2.2.0.8 adds support for Kodi 22 Piers interim development builds and improves actor / actress artwork support between Mezzmo and Kodi.  A new feature provides automatic generation of actor thumb records in the Kodi art table from Mezzmo so now all Kodi actors with Mezzmo artwork will display the actor image in the Kodi actor browse view. Previously the actor images only displayed in the Video Information cast view for Kodi library items.  This feature allows centrally managing all Kodi actor artwork across multiple Kodi instances and / or Kodi versions leveraging Mezzmo flat actor artwork structure (i.e. multiple images not required for the same actor in different movies, episodes etc..).  These are vast improvements over standalone Kodi instances and other Kodi sharing solutions.
 
 **August 4, 2004** - Version 2.2.0.7 adds the [Kodi Additional Artwork](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#enhanced-media-descriptions) features and some other minor enhancements. **Note that Mezzmo version 6.0.7.25 is required to take advantage of the Kodi Additional Artwork feature since it requires PNG file support in the UserPoster folder.**
-
-**June 15, 2024** - Versions 1.2.0.6/2.2.0.6 contain a minor enhancement to stop syncing the Mezzmo Unknown Artist value to the Kodi database and fixes an issue caused by path table behavior change change in Kodi 21 where information panel for TV Episodes was not working in some instances using Kodi native mode.  
-
-**May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and add new feature where you can select folder / playlist backdrops served from your Mezzmo [folder / playlist backdrop](https://github.com/jbinkley60/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) artwork, the [standard addon backdrop](https://github.com/jbinkley60/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or none.  Previously only the standard addon backdrop was available.   
 
 
 <br>
