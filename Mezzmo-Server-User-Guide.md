@@ -480,6 +480,46 @@ The selected device profile specifies the audio, video and image formats that th
 
 ***
 
+### Files not listed on device or web browser
+
+If you have a problem where Mezzmo server does not list or cannot stream files from network computers or NAS drives, then this can be fixed by managing the way that Mezzmo server runs.
+
+**Important:** This solution only applies to when you run Mezzmo server as a Windows service. Go to the Media Server Settings dialog to check how you are running Mezzmo server.
+
+**Background**
+
+By default, when Mezzmo server runs as a Windows service on your computer, it is running user the Windows Local System account and not your Windows user account.
+
+If you have media files on an external NAS drive or another computer, and the NAS drive or other computer has password access, then (Local System) Windows services may not have access these external network resources.
+
+**Fix**
+
+To fix this, you should change your Mezzmo server Windows service to run under your Windows user account instead of the Windows Local System account.
+
+1. Stop your Mezzmo server (if running).
+2. Go to Windows Control Panel and search for “services”. Click on **View Local Services** under Administrative Tools. This will display the Services window.
+
+![files_not_found1](https://github.com/user-attachments/assets/23401edf-3119-4108-b5fc-993f7a412c42)
+
+3. Locate Mezzmo server in the list of services. Right-click on it and click **Properties**.
+4. On the Mezzmo Properties window, go to the **Log On** tab.
+
+![files_not_dound2](https://github.com/user-attachments/assets/84dc0d7b-2548-4931-9a38-4ffd7b7e0be7)
+
+5. Select **This account** radio button and enter your Windows user account name and password that you use to log into Windows on your computer.
+
+![files_not_dound3](https://github.com/user-attachments/assets/95568b0f-6f89-4403-a504-cabc96081470)
+
+6. Click **OK** to save your changes.
+7. Start your Mezzmo server and try browsing folders, playlists and files from your Mezzmo server on your devices, web browsers and apps.
+
+**Tip:** Some users report that the following Windows setting also helps fix accessing files on NAS drives. In Windows, go to Control Panel\All Control Panel Items\Administrative Tools and run 'Local Security Policy'. Under 'Local Policies', you will find 'Security Options' and under this, you should see a setting called 'Accounts: Limit local account use of blank passwords to console logon only'. Turn this setting off. 
+
+
+<br>
+
+*** 
+
 ### Folder Properties
 
 Folders are dynamic playlists of folders contained on your computer. By adding a folder into Mezzmo, Mezzmo will dynamically list all the media files in that folder.
@@ -724,7 +764,7 @@ By clicking the this button, the Windows firewall will be configured so that the
 
 This button will be enabled when the Windows Firewall is running and there are no rules for the Mezzmo server application or the ports that are used to access Mezzmo server.
 
-For other firewall software, you will need to consult its documentation in order to permit the required applications and ports in the firewall. See this [topic](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_server_not_listed_on_device) for a list of applications and ports that must be set in your firewall's rules.
+For other firewall software, you will need to consult its documentation in order to permit the required applications and ports in the firewall. See this [topic](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#cannot-see-mezzmo-server-listed-on-your-device) for a list of applications and ports that must be set in your firewall's rules.
 
 **Windows Firewall Troubleshooting**
 
