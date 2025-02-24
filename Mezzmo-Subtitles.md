@@ -6,7 +6,7 @@ Mezzmo has a rich subtitle support.  This page is a copy of some common user fun
 <br> 
 
 
-### Adding Subtitles for Video Files
+## Adding Subtitles for Video Files
 
 Mezzmo will automatically find external subtitle files for your video files when the video files are added into your Mezzmo library or when you maintain your Mezzmo library. Mezzmo will also scan your video files for embedded subtitles channels.
 
@@ -36,15 +36,16 @@ Click **Remove Subtitle** to remove manually added subtitles.
 
 ***
 
-### Using Subtitles
+## Using Subtitles
 
 Mezzmo includes extensive subtitling features so you can stream, play and watch all your subtitles for your videos on your devices and web browsers.
-Subtitle Types
+
+### Subtitle Types
 
 - **Text based** – means the rendering of subtitles is executed by the device (e.g. TV). It is up to the device to draw the given text in the selected size, colors and font. Subtitle text can be also encoded to allow characters for languages (e.g. Polish, Arabic) to be displayed correctly.
 - **Image based** – where subtitles are specified as an image and the device displays them it as is. Advantage of this system is that devices do not need to process the text with fonts, encoding or formatting.
 
-**Presentation Types**
+### Presentation Types
 
 - **Time based** – each subtitle text item is displayed based on the video’s timeline. Example: 1 minute 43 seconds 12 milliseconds
 - **Frame based** – each subtitle text item is displayed based on the number of the video frame. Example: frame=123
@@ -53,7 +54,7 @@ Subtitle Types
 
 **Tip:** Mezzmo will automatically convert subtitles to match the video’s original FPS frame rate.
 
-**Encoding**
+### Encoding
 
 Text based subtitles may be encoded, where bytes are representing different characters for various spoken languages. The most popular encoding format is UTF-8 (Unicode - 8 bits) and is commonly used for creating websites on the internet. This format covers most written languages. Other encoding formats are designed specifically for computer industry standards - for example, a text file in Polish language may be created using encoding such as 1250 ANSI Central Europe, 28592 ISO 8859-2 Central Europe or UTF-8, where 1250 and 28592 are identifiers of the code page used by Microsoft Windows.
 
@@ -84,7 +85,7 @@ These bytes allow devices to read the content of the text based subtitles withou
 
 **Tip:** Streaming text based subtitles encoded with Unicode (e.g. UTF-8 or UTF-16) allows devices to display the subtitle text automatically - without the need for you to make any extra Code Page or Encoding settings on your device using your device’s remote control.
 
-**How Mezzmo streams subtitles**
+### How Mezzmo streams subtitles
 
 Mezzmo uses 3 techniques for streaming subtitles.
 
@@ -127,7 +128,7 @@ Some devices (e.g. Sony Bravia TVs) cannot display external subtitles or embedde
 
  Tip: Procedure of embedding or burning subtitles will create a temporary file that will be used for streaming. Make sure the transcoded video file is deleted after changing subtitles settings or adding new external subtitle tracks.
 
-**Detecting External Subtitles**
+### Detecting External Subtitles
 
 External subtitles are automatically detected by Mezzmo when you add your video files into your Mezzmo library or when you maintain your Mezzmo library.
 
@@ -187,7 +188,7 @@ Detected subtitles are listed in the Properties dialog (Subtitles tab) for a vid
 2. Click the **Global Settings** button to specify the rules for processing all subtitles.
 3. Click the **Settings** button next to Preferred Languages to specify the rules for processing subtitles prepared in selected languages.
 
-**Detecting Embedded Subtitles**
+### Detecting Embedded Subtitles
 
 Embedded subtitles inside video files are automatically detected by Mezzmo when you add your video files into your Mezzmo library or when you maintain your Mezzmo library.
 
@@ -203,7 +204,7 @@ Subtitle tracks may be disabled using the checkbox in the first column of the Su
 
 **Tip:** Click the **Extract Subtitles** button to extract the selected embedded subtitle track from the video file and save it as an external subtitle file on your computer. Mezzmo can extract popular formats such as SubRip, ASS and VobSub. Extracted subtitles will be used by Mezzmo for streaming as external files or burning into the video.
 
-**Burning Subtitles**
+### Burning Subtitles
 
 Burning subtitles should be selected in Mezzmo when your device is not capable of displaying embedded or external subtitles. Burning subtitles will require full video transcoding even when the original video format can be played natively by your device.
 
@@ -211,7 +212,7 @@ Some subtitle formats such as Karaoke or Advanced Substation Alpha (ASS) may hav
 
 ![using_subtitles9](https://github.com/user-attachments/assets/ae9311db-007d-4539-a2bf-3154bcd3467f)
 
-**Subtitle Settings dialog**
+### Subtitle Settings dialog
 
 The Subtitle Settings dialog can be used for previewing subtitles and for modifying the settings when Mezzmo reads subtitles and burns subtitles.
 
@@ -230,7 +231,7 @@ To display the Subtitle Settings dialog:
 
 ![using_subtitles10](https://github.com/user-attachments/assets/e0efaf73-b9e7-4856-a647-d8a9507be99d)
 
-**Converting Subtitles**
+### Converting Subtitles
 
 The Subtitle Settings dialog can be used for converting or reformatting an existing external subtitle file. In some cases, the original subtitle file may have syntax errors, or be the wrong format, or may be missing important tags, or the subtitle text is not ordered correctly. In these cases, Mezzmo and your devices may reject the subtitles and not display them at all or display them incorrectly.
 
@@ -248,7 +249,7 @@ where ‘L’ indicate the text line, and ‘C’ the columns with the subtitle 
 
 **Tip:** Subtitle files with errors should be manually edited to resolve the errors - otherwise some of the text items may be lost, misinterpreted or ignored by Mezzmo when processing subtitles. 
 
-**Global Subtitle Settings**
+### Global Subtitle Settings
 
 You can configure the global subtitle settings as follows:
 
