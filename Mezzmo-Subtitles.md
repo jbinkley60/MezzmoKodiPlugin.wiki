@@ -2,8 +2,7 @@
 
 Last Updated February 24, 2025
 
-Mezzmo has a rich subtitle support.  This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides focused on supporting subtitiles on your Mezzmo server.  This page is being updated often so please check back regularly for updates.
-
+Mezzmo has a rich subtitle support.  This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides focused on supporting subtitiles on your Mezzmo server.  
 <br> 
 
 
