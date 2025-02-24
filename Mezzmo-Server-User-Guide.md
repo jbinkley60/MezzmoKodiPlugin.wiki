@@ -1,6 +1,6 @@
 <br>
 
-Last Updated February 23, 2025
+Last Updated February 24, 2025
 
 This page is a copy of some common user functions and operations from the original Mezzmo User and Reference Guides.  This page is being updated often so please check back regularly for updates.
 
@@ -619,6 +619,40 @@ Choose the file attribute that you want your files sorted by.
 
 ***
 
+### Keeping your Mezzmo library up-to-date
+
+Mezzmo has several ways to keep your files automatically up-to-date.
+
+**Refreshing your folders automatically**
+
+When you add one of your folders into your Mezzmo library using **Add To Library → Add Folder**, Mezzmo makes a 1:1 representation of the folder, its sub-folders and files. You can customize how the folder works in your Mezzmo library via the Folder **Properties** dialog.
+
+One of the settings in the **Folder Properties dialog** is the **Check for new files every** checkbox and value. This setting lets you tell Mezzmo to scan the folder (and its sub-folders) at regular intervals to find any new files and sub-folders. 
+
+![keeping_library_updated1](https://github.com/user-attachments/assets/9074f66b-6c91-4cac-9425-034228b7f8b7)
+
+In the above screenshot, Mezzmo will scan though the specified folder(s) on the NAS drives every 7 days. If you wish, you can change this refresh interval to minutes, hours or days.
+
+Mezzmo Windows (or Mezzmo server) will scan your folder on disk and check for new files at your preferred refresh interval. When it finds new files, they will be added into your Mezzmo library with full text metadata and artwork. Your active playlists and smart playlists are also updated at the same time. So, your Mezzmo library is ready for streaming all your files when you want it to.
+
+**Tip:** After defining a refresh interval for your folders, you can exit Mezzmo Windows application if do not wish to have it running all the time and simply let Mezzmo server look after the scanning of folders at your refresh intervals.
+
+**Maintaining your Mezzmo library**
+
+The Maintain Library dialog is used for scanning your Mezzmo library and updating various aspects of it. You can select the types of files and what attributes to update. It can also be used to scan your folders for new files.
+
+**Tip:** For adding new files into your Mezzmo library, we recommend using the Refresh Interval in the Folder Properties dialog. 
+
+![keeping_library_updated2](https://github.com/user-attachments/assets/541a1f4f-70db-4721-8956-0565669542fe)
+
+In the above screenshot, maintenance will be run at 2:00AM every night and maintenance will only be done on new files or files with missing (empty) attributes.
+
+**Note:** Maintain Library with a schedule set requires that Mezzmo Windows application is running for maintenance to kick off at the prescribed time each day.
+
+<br>
+
+***
+
 ### Media Devices
 
 All devices that have connected to your Mezzmo media server are listed in the Media Devices dialog. This dialog lets you control what devices you want to be able to connect to your Mezzmo media server and how Mezzmo delivers media files to these devices. 
@@ -1083,6 +1117,18 @@ Click this button if you wish to remove all existing backdrop artwork that has b
 **Default Settings**
 
 By clicking this button, the default values will be applied to the metadata retrieval settings
+
+
+<br>
+
+***
+
+### Supported external metadata files
+
+Mezzmo reads metadata from the following external files that are placed in the same folder as your music, video or photo files. This lets you set the (i) artwork thumbnail, (ii) the associated text such as title, artist, album and genre for a file, (iii) the chapter points for video files, and (iv) the associated movie trailer video file. 
+
+![external_metadata_files1](https://github.com/user-attachments/assets/42bb131f-1311-49fb-8c0f-ffc2bdb2192d)
+
 
 
 <br>
