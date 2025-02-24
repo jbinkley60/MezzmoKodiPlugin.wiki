@@ -249,9 +249,393 @@ where ‘L’ indicate the text line, and ‘C’ the columns with the subtitle 
 
 **Tip:** Subtitle files with errors should be manually edited to resolve the errors - otherwise some of the text items may be lost, misinterpreted or ignored by Mezzmo when processing subtitles. 
 
+**Global Subtitle Settings**
+
+You can configure the global subtitle settings as follows:
+
+1. Go to the Options dialog (Subtitles page).
+2. Click the **Global Settings** button.
+3. Click the **Browse** button and select a subtitle file from your video library.
+4. Select the language for the subtitles.
+5. Select the code page for the subtitles.
+6. Select the font.
+7. If the characters are not displayed correctly, then try a different code page or font.
+8. Choose the burning settings when Mezzmo burns your subtitles.
+9. Click OK to save the settings.
 
 
+![using_subtitles13](https://github.com/user-attachments/assets/4e31d7a0-5253-4985-9231-e86d510ad9b4)
 
+**Code pages used for popular languages**
+
+- 1250 or 28592 for Czech, Hrvatski, Hungarian, Moldavian, Polish, Romanian, Slovak, Turkmen
+- 1251 or 28595 for Belarusian, Bulgarian, Kirghiz, Macedonian, Russian, Serbian, Ukrainian
+- 1252 or 28591 for Danish, German, English, Spanish, Finnish, French, Indonesian, Italian, Nederlands, Portuguese
+- 1253 or 28597 for Greek
+- 1254 or 28599 for Turkish
+- 1255 or 28598 for Hebrew
+- 1256 or 28596 for Arabic, Persian
+- 932 or 20932 for Japanese
+- 936 or 950 for Chinese
+- 949 or 50225 for Korean
+
+**Per-Language Subtitle Settings**
+
+You can specify the subtitle settings for each of your preferred languages that you have specified in the Options dialog (Subtitles page).
+
+1. Go to the Options dialog (Subtitles page).
+2. Click the Add button and add a new language to the “Preferred subtitle language” list.
+3. Order the list of languages using Up and Down buttons.
+4. Click the Settings button and specify subtitle settings for the selected language.
+5. Repeat the settings for each of the preferred languages.
+
+Mezzmo automatically recognizes the language of external subtitles when the external subtitle file contains a special suffix language code. For example:
+
+myvideo.avi - Video file <br>
+myvideo.fr.srt - Subtitle file in French language <br>
+myvideo.ger.srt - Subtitle file in German language <br>
+myvideo.Spanish.srt - Subtitle file in Spanish language <br>
+myvideo-fr-cd1.srt - Subtitle file in French language <br>
+
+**Language identifiers that Mezzmo detects**
+
+- two letters code, as ISO-639-1 standard, commonly used by HTML pages on Internet. Examples: pl, fr, en,
+- three letter code, as ISO-639-2 standard. Examples: pol, fra, eng
+- name of the language. Examples: Polish, French, English
+- two letter country code, as ISO-3166 standard. Examples: pl, fr, uk, us
+
+Some subtitle formats like [B]Sami or VobSub[/B] may have special tags with language specifications. For all these files, Mezzmo will read these special tags and detect the language automatically. These formats may also have many subtitle tracks inside the one external subtitle file. Deleting the external subtitle file may actually remove many subtitle languages from the subtitle list of the video.
+
+**Tip:** Use **Properties dialog (Subtitles tab)** for a video to manually specify the language for each subtitle track if the language has not been detected automatically by Mezzmo.
+
+**Alternative Folder for Subtitles**
+
+Some users prefer to keep all subtitle files in a separate folder rather than alongside their video files. Use the **Options dialog (Subtitles / Advanced page)** to specify the alternative subtitle folder:
+
+1. Go to the Options dialog (Subtitles → Advanced page).
+2. Click the Browse button next to **Additional folder containing external subtitle files** and choose the folder.
+3. Click **OK** to save your changes.
+4. Run **Maintain Library** to update your Mezzmo library.
+
+Subtitle files stored in the alternative folder must follow the same file naming strategy to be “paired” with the video file name. For example:
+
+D:\mymovies\myvideo.avi - Video file <br>
+C:\mysubtitles\myvideo.srt - SubRip subtitle file <br>
+C:\mysubtitles\myvideo.fr.sub - Subtitle file written in French language <br>
+
+**Note:** Make sure the alternative folder with subtitles is always available for reading, especially when the folder exists on a removable hard drive.
+
+**Device Profiles and Device Settings dialog**
+
+Device profiles are assigned to your devices in the Media Devices dialog and they tell Mezzmo what video, music, photo and subtitle formats the device supports.
+
+For subtitles, the device profile may require you to manually override its subtitle settings to better match your particular model. This often occurs when a device’s model has regional differences (e.g. models from North America, Europe, Australia, Asia, Japan). Regional differences include the subtitle languages that are supported, fonts that are supported and encodings / code pages that are supported.
+
+To override the subtitle settings for a device, go to the **Devices Settings dialog (Subtitles tab)** for your device:
+
+1. Go to the Media Devices dialog.
+2. Edit your device to display the Device Settings dialog.
+3. Go to the Subtitles tab to view and change all your device’s subtitle settings.
+
+![using_subtitles14](https://github.com/user-attachments/assets/b55ac957-959c-4e3d-b4d5-f22c10a380fb)
+
+The Device Settings dialog (Subtitles page) lets you override the global subtitle settings from the Options dialog (Subtitles page) for these subtitle attributes:
+
+- Streaming rules: External, Embedded, or Burn.
+- Preferred subtitle languages
+
+**Tip:** With Mezzmo, you can stream your preferred subtitle language of (say) English to all your devices in your home by setting the global subtitle language in the Options dialog (Subtitles page). Additionally, you can also have certain devices in your home stream a different preferred subtitle language of (say) French by setting this preferred language in the Device Settings dialog (Subtitles tab).
+
+To change the language preference for a particular device:
+
+1. Click the **Edit** button next to “Preferred subtitle language” .
+2. Click the **Add** button to add more languages to the list.
+3. Use the **Up** and **Down** buttons to change the language preference order.
+5. Click **OK** to save your changes.
+
+**Determining the Subtitle Support of your Device**
+
+Before modifying the subtitle settings for your device using the Device Settings dialog, you will need to read the your device’s manual or product web site to learn what kind of subtitle support that your device has. Also, try searching for your device model on the internet since there may be owner forums that can help you. Finally, you may just try to stream the movie with your subtitles to confirm that your new settings are working as expected.
+
+Support for displaying subtitles on a device can be different depending on how you play the video. For example, a device may or may not display subtitles when:
+
+- playing the video by SMB direct access or by USB (i.e. not by UPnP or DLNA!)
+- playing the video by streaming it using DLNA/UPnP (like Mezzmo server does)
+
+Example: Western Digital TV Live Hub (WD TV Live Hub) media players display VobSub subtitles (two files: .IDX and .SUB) when playing a video by SMB or USB, but do not when playing the video via DLNA/UPnP.
+
+**Before adjusting the subtitle settings for a particular device in Mezzmo, you need to answer the following questions:**
+
+**1. Does the device support external and/or embedded subtitles?**
+
+Modify the streaming subtitle rules by changing the following checkboxes:
+
+- Stream external subtitles
+- Stream embedded subtitles
+- Burn subtitles
+
+**Note:** These streaming subtitle rules are in the order that Mezzmo chooses to stream subtitles – i.e. stream external subtitles first, then if not possible to try embedding, and finally if none of these options are available, then transcode the video with subtitles burned in.
+
+**2. What video containers support embedded subtitle formats?**
+
+1. Click the Edit button next to “Supported video containers”,
+2. Choose the Embedded subtitle tab.
+3. Add or remove the video containers from the list.
+
+![using_subtitles15](https://github.com/user-attachments/assets/cb8c8a76-56f9-49a6-822f-c81bfeae93f0)
+
+**Note:** The most popular video containers are Matroska, MPEG, AVI or OGG. Others listed in the dialog like “Raw mpeg” or “Vcd” may not support embedded subtitles at all.
+
+**3. What video containers support external subtitle formats?**
+
+1. Choose the External subtitle tab.
+2. Add or remove the video containers on the list.
+3. Click OK to save your changes.
+
+![using_subtitles16](https://github.com/user-attachments/assets/1f30b9bc-6744-42a4-9c85-272cd975f7e6)
+
+**Important:** This is a negative list – i.e. the device does not display the external subtitles with certain video containers. For example, WD TV Live media players do not display external subtitles with Matroska (MKV) files and expect subtitles to be embedded in this video file. All the video formats not listed here are known to work with the external files.
+
+**Tip:** The AVI/DivX video container is supported by many devices and typically can have embedded subtitles using the image based format called XSub. XSub is not yet read or transcoded by the current version of Mezzmo, but AVI/DivX files containing Xsub subtitles will be streamed natively by Mezzmo to your devices. 
+
+**4. What embedded subtitle formats are supported by the device?**
+
+1. Click the Edit button next to “Supported subtitle formats”.
+2. Choose the Embedded subtitles tab.
+3. Add or remove the formats on the list.
+
+
+![using_subtitles17](https://github.com/user-attachments/assets/526a2728-2be8-43f9-ae46-9c099604241b)
+
+The formats marked by “FFmpeg” are identifiers used for embedded subtitle tracks already detected in the video. All others are the names for the subtitle formats used by Mezzmo. When adding new subtitle tracks to a video container, expect some duplications - for example FFmpeg:subrip” and “SubRip” are the same subtitle format.
+
+Adding formats marked by “FFmpeg” also tells Mezzmo to copy the already embedded subtitles into the new video format when transcoding is required. Note that not all combinations are actually supported - for example, AVI container will not accept embedded SubRip (SRT) subtitles and these subtitles will be ignored.
+
+**5. What external subtitle formats are supported by the device?**
+
+1. Choose the External subtitles tab.
+2. Add or remove the formats on the list.
+
+![using_subtitles18](https://github.com/user-attachments/assets/bc440a6b-3643-4c4f-b930-ebc5eef56476)
+
+ Some devices are not able to display external subtitles when playing 3D video. When the Allow with 3D Video checkbox is unchecked, Mezzmo will force subtitles to be burnt into the 3D video.
+
+Most devices support displaying SubRip (SRT) external subtitles. Mezzmo will automatically convert non-supported subtitles to SRT so your device can display subtitles.
+
+There may be duplication for subtitle formats that are similar - for example, SubViewer, SubStation Alpha or TMPlayer. It is up to the device to recognize them properly.
+
+**6. What encoding is supported by the device?**
+
+1. Choose the Encoding tab.
+2. Add or remove Code Page identifiers on the list.
+3. Check BOM for Unicode files checkbox if BOM is supported by device.
+4. Click OK to save your changes.
+
+![using_subtitles19](https://github.com/user-attachments/assets/50207ccb-2df8-48e1-9669-02a9bf02485d)
+
+Most devices support text based subtitles with Unicode (UTF-8) encoding. Also, most devices will also tolerate these files with BOM or without BOM. Proper interpretation of the subtitle encoding may be selected on your device using it’s remote control.
+
+Encoding is not important for English language subtitles as the characters are always represented in the same way regardless of the Code Page. 
+
+**Extracting Embedded Subtitles**
+
+Mezzmo allows you to extract embedded subtitles from the original video file and use them as external files. This is useful particularly for devices where embedded subtitles are not supported but external subtitles are supported or burning is the only option for displaying subtitles.
+
+Extraction of the subtitles from video files can be executed manually, one by one - or you can let Mezzmo automatically extract embedded subtitles into the subtitle cache so all are ready to use to stream as external or used for burning. 
+
+![using_subtitles20](https://github.com/user-attachments/assets/87504ed4-27dc-4ea6-b97b-20b15ef44946)
+
+**Advanced Extraction Features**
+
+Mezzmo includes several third party software tools to extract embedded subtitles.
+
+You can adjust the software tools used by Mezzmo to your needs.
+
+**Important:** Adjusting the tools requires advanced technical knowledge and is only recommended for users with expert knowledge of these tools and video subtitles.
+
+To modify the tools used to extract embedded subtitles: 
+
+To modify the tools used to extract embedded subtitles:
+
+1. Go to the Options dialog (Subtitles → Advanced tab).
+2. Click the Edit Application List button.
+3. The Mezzmo configuration file (called MezzmoMediaServer.INI) will be open in Notepad for editing.
+4. Locate the sections marked by [SubsExtract-XX] tags. Inspect and modify the rules as required.
+5. Save the text file to accept and reload tools used by Mezzmo to extract embedded subtitles.
+
+Testing your changes:
+
+1. Right-click on a video and click Properties to display the Properties dialog.
+2. Go to the Subtitles tab.
+3. Select an embedded subtitle track form the list.
+4. Click the Extract Subtitles button and wait until it has completed.
+5. Any new extracted subtitle files will be loaded automatically by the Subtitle Settings dialog for your your verification.
+6. Adjust the language, code page and font if required.
+7. Click OK to add new external subtitle to your Mezzmo library.
+
+Example Extraction Rules: 
+
+![using_subtitles21](https://github.com/user-attachments/assets/332b794c-0398-4d9b-89b5-0bb2be50f362)
+
+where:
+
+- [SubsExtract-idx] - section for the rule, where “idx” is an ordinary number in order
+- Name - name of the rule
+- Path - full path to the executable file (extraction tool)
+- Argm - arguments for the extraction tool
+- Rule - list of the identifiers of video or subtitles formats, where the rule should be applied
+
+Note:
+
+- Video Container IDs as reported by FFmpeg, separated by commas. Example: matroska,mpeg,mpegts,avi,mov,mp4,m4a,3gp,3g2,mj2
+- Subtitle Format IDs as reported by FFmpeg/Mezzmo, separated by commas. Example: subrip,sami,ass,ssa,microdvd,subviewer,mov_text,dvd_subtitle
+- Video File Name Extension IDs separated by dots. Example: .ogg.ogm.ogv.avi.mpg.divx.mkv
+
+Rules are processed in the order from first to the last until they match the video format identifier. The tool’s command line is executed with the substituted arguments. Output files are saved into default folder for subtitles - typically in the Videos folder under the Windows Documents folder: 
+
+C:\Users\{USER}\Videos\Subtitles
+
+Command line arguments are substituted by Mezzmo with the keywords as following: 
+
+- <SrcFile> - Full path to the video file for processing.
+- <Index> - Natural Index of subtitles on Video Properties list.
+- <TrackNr> - Absolute Track Index as reported by FFMpeg Info
+- <TrackIdx> - Relative Index as FFMpeg order for subtitles class
+- <OutPath> - Destination folder (as recommended by Mezzmo).
+- <OutName> - Output file name (as recommended by Mezzmo)
+- <LangID> - Language identifier, eg: “.pl”
+- <OutExt> - Output file extension (as recommended by Mezzmo) eg: “.srt”
+- <Codec> - Detected subtitles codec (as reported by FFmpeg or Mezzmo)
+
+**Extracting subtitles from a DVD rip**
+
+These instruction are for extracting DVD subtitles from a DVD rip - which is typically organized by the following file structure:
+
+![using_subtitles22](https://github.com/user-attachments/assets/7f17d60f-5bee-459c-8279-293380b6049a)
+
+
+Make sure you have identified the files as above. Use media player, like VLC to verify that first part is actually the movie and is having embedded DVD subtitles.
+
+![using_subtitles23](https://github.com/user-attachments/assets/51056472-e773-4801-9047-dd57ba50b08c)
+
+**Tip:** External VobSub subtitles are generally not supported by DLNA media devices. So there is no other choice but to burn them by full video transcoding.
+
+**Using Mezzmo's diagnostic tools to troubleshoot subtitle issues**
+
+Mezzmo lets you check onscreen how Mezzmo is going to deliver subtitles for your device - even before playing the video:
+
+1. Go to the Options dialog (Logging page).
+2. Select the **Add diagnostic text to titles for troubleshooting** checkbox.
+3. Click OK to save your changes.
+4. Restart your Mezzmo server and browse your videos on your device to see extended information about your videos when listed.
+
+**Determining whether your device supports certain video/audio formats and containers**
+
+1. Go to the Media Devices dialog and edit your device.
+2. On the Device Settings dialog, go to the Transcoding tab.
+3. Turn off the Transcode incompatible media files checkbox.
+4. Click OK to save your changes.
+5. Stream your video to your device.
+
+Adjust the delivery rules for subtitles as described in the **Device Profile and Device Settings section** and then connect to your Mezzmo server using your device and browse your Mezzmo library's videos. 
+
+![using_subtitles24](https://github.com/user-attachments/assets/5f058c1d-6134-4aa4-a04b-23bf84637127)
+
+Mezzmo will add a special suffix to the video title with the following keys:
+
+VideoFormatID+ SubtitlesID= OutputID)
+
+where: 
+
+![using_subtitles25](https://github.com/user-attachments/assets/3ffdf07c-2314-4fa9-a6df-91ddda1861e1)
+
+**Examples:**
+
+- “my video (avi+sx123srt=orig)” - streaming original AVI file with external subtitles converted to SubRip (srt)
+- “our video (mpg+sb345=trns)” - streaming transcoded video with subtitles burned in
+
+**Restoring your original settings**
+
+- Turn on the Transcode incompatible media files checkbox in the Device Settings dialog (Transcoding tab).
+- Turn off the Add diagnostic text to titles for troubleshooting checkbox in the Options dialog (Logging page).
+- Restart your Mezzmo server.
+
+**Troubleshooting Common Subtitle Issues**
+
+**Issue: Subtitle file was not detected by Mezzmo**
+
+Possible reasons your subtitles were not picked up by Mezzmo:
+
+- Verify the subtitle file is following “video paired” naming strategy.
+- Try to add the subtitle file manually. Mezzmo may report some errors that will help you understand the problem.
+- Click the Update Subtitle button on Properties dialog (Subtitles tab) to refresh the subtitles list for the video.
+- Run Maintain Library to to refresh your Mezzmo library.
+
+**Issue: External subtitles are not displayed by my device**
+
+Possible reasons external subtitles are not displayed:
+
+- Make sure the subtitles are listed in Mezzmo. Use the Properties dialog (Subtitles tab) for the video.
+- Make sure subtitles are properly displayed by Subtitles Settings dialog.
+- Try popular software tools like VLC Player to play the video with your subtitles to check they are displaying.
+- Verify your device’s onscreen settings when playing the video. Often subtitles are not displayed by default and you must choose the subtitle track on - your device using your device’s remote control.
+- Verify your device’s settings for encoding (code page). Subtitles may be rejected if the code page does not match the device settings.
+- Use the diagnostic tools in the Options dialog (Logging page) to check what subtitles Mezzmo is delivering to your device.
+- Verify the settings in the Device Settings dialog (Subtitles tab) against device’s manual and other knowledge sources.
+- Check the Mezzmo forum (http://forum.conceiva.com/) for other device owners with the same problem. It is possible that someone was having a similar problem and there is an easy fix for it.
+
+**Issue: Embedded subtitles are not displayed by my media device**
+
+Embedded subtitles must be supported and recognized by your device. Mezzmo is often just streaming the original video to your device. Note that devices often support a limited number of video and embedded subtitle formats.
+
+- Make sure the subtitles are listed in Mezzmo. Use the Properties dialog (Subtitles tab) for the video.
+- Verify your device’s onscreen settings when playing the video. Often subtitles are not displayed by default and you must choose the subtitle track on your device using your device’s remote control.
+- Try popular software tools like VLC Player to play the video with your subtitles.
+- Verify your device is actually supporting embedded subtitles in the video container.
+- Make sure **Stream embedded subtitles** checkbox is checked. Go to the Options dialog (Subtitles page). Go to the Device Settings dialog (Subtitles tab).
+- Turn off transcoding and try to play the movie with embedded already subtitles. It is possible that Mezzmo is transcoding the video file to a format that does not permit embedded subtitles (in this case, you should burn your subtitles).
+
+**Tip:** Video hard disk recorders (DVRs/PVRs) may create video files with embedded subtitles using formats such as EIA-608, DVB Teletext, WebVTT. These embedded subtitle formats are often not supported by devices.
+
+**Issue: I have changed my subtitles settings but TV is not displaying the modifications**
+
+It is possible that the video file was already transcoded and the cached file is still used for streaming by Mezzmo DLNA Server.
+
+To delete transcoded video file:
+
+1. Right-click on the video file and click Properties.
+2. On the Properties dialog, go to the Transcoding tab.
+3. Select transcoded file(s) on the list.
+4. Click Delete button.
+
+![using_subtitles26](https://github.com/user-attachments/assets/fce401c2-712b-428a-9b1a-56076e964153)
+
+ **Tip:** To remove all transcoded files for all your media files:
+
+1. Go to the Transcoding Settings dialog.
+2. Click the Delete Transcoded Files button.
+3. Restart your Mezzmo DLNA Server.
+
+**Issue: How to quickly add new subtitles for a video into your Mezzmo library?**
+
+1. Copy new subtitles to the folder with the video file.
+2. Rename the file to “pair” the file with video file.
+3. In Mezzmo, right-click on the video and click Properties to display the Properties dialog.
+4. Go to the Subtitles tab and click the Update Subtitles button.
+
+**Tip:** The Update Subtitles button will preserve the settings for all your existing subtitles. New subtitle tracks will be added and subtitles that no longer exist will be removed. Make sure all removable drives are connected when using Update Subtitles.
+
+**Tip:** Press [Ctrl] key on your keyboard and click the **Reload Subtitles** button to reload all subtitles for the video with their original settings.
+
+**Issue: Mezzmo is reporting “Out of order” error**
+
+Using a text editor like Notepad, open the subtitle text file. Scroll down the file to the line reported by Mezzmo in the error message, where L:9, C:10 “string” is number of the line (9), number of character in the line (10) and “string” display the text line in question. Edit the presentation time or move the line to the proper location, so that the items are ordered properly. Save the text file and verify the subtitle file again using the Add Subtitle button. 
+
+Using a text editor like Notepad, open the subtitle text file. Scroll down the file to the line reported by Mezzmo in the error message, where L:9, C:10 “string” is number of the line (9), number of character in the line (10) and “string” display the text line in question. Edit the presentation time or move the line to the proper location, so that the items are ordered properly. Save the text file and verify the subtitle file again using the Add Subtitle button.
+
+Typically, subtitle files are rejected when the time for the item has already passed when processing them one by one. For example: 
+
+![using_subtitles27](https://github.com/user-attachments/assets/602ef773-77e5-4a84-9069-2c2cb73a7eca)
 
 
 <br>
