@@ -279,7 +279,7 @@ You can configure the global subtitle settings as follows:
 - 936 or 950 for Chinese
 - 949 or 50225 for Korean
 
-**Per-Language Subtitle Settings**
+### Per-Language Subtitle Settings
 
 You can specify the subtitle settings for each of your preferred languages that you have specified in the Options dialog (Subtitles page).
 
@@ -308,7 +308,7 @@ Some subtitle formats like [B]Sami or VobSub[/B] may have special tags with lang
 
 **Tip:** Use **Properties dialog (Subtitles tab)** for a video to manually specify the language for each subtitle track if the language has not been detected automatically by Mezzmo.
 
-**Alternative Folder for Subtitles**
+### Alternative Folder for Subtitles
 
 Some users prefer to keep all subtitle files in a separate folder rather than alongside their video files. Use the **Options dialog (Subtitles / Advanced page)** to specify the alternative subtitle folder:
 
@@ -325,7 +325,7 @@ C:\mysubtitles\myvideo.fr.sub - Subtitle file written in French language <br>
 
 **Note:** Make sure the alternative folder with subtitles is always available for reading, especially when the folder exists on a removable hard drive.
 
-**Device Profiles and Device Settings dialog**
+### Device Profiles and Device Settings dialog
 
 Device profiles are assigned to your devices in the Media Devices dialog and they tell Mezzmo what video, music, photo and subtitle formats the device supports.
 
@@ -353,7 +353,7 @@ To change the language preference for a particular device:
 3. Use the **Up** and **Down** buttons to change the language preference order.
 5. Click **OK** to save your changes.
 
-**Determining the Subtitle Support of your Device**
+### Determining the Subtitle Support of your Device
 
 Before modifying the subtitle settings for your device using the Device Settings dialog, you will need to read the your device’s manual or product web site to learn what kind of subtitle support that your device has. Also, try searching for your device model on the internet since there may be owner forums that can help you. Finally, you may just try to stream the movie with your subtitles to confirm that your new settings are working as expected.
 
@@ -364,7 +364,7 @@ Support for displaying subtitles on a device can be different depending on how y
 
 Example: Western Digital TV Live Hub (WD TV Live Hub) media players display VobSub subtitles (two files: .IDX and .SUB) when playing a video by SMB or USB, but do not when playing the video via DLNA/UPnP.
 
-**Before adjusting the subtitle settings for a particular device in Mezzmo, you need to answer the following questions:**
+### Before adjusting the subtitle settings for a particular device in Mezzmo, you need to answer the following questions:
 
 **1. Does the device support external and/or embedded subtitles?**
 
@@ -437,7 +437,7 @@ Most devices support text based subtitles with Unicode (UTF-8) encoding. Also, m
 
 Encoding is not important for English language subtitles as the characters are always represented in the same way regardless of the Code Page. 
 
-**Extracting Embedded Subtitles**
+### Extracting Embedded Subtitles
 
 Mezzmo allows you to extract embedded subtitles from the original video file and use them as external files. This is useful particularly for devices where embedded subtitles are not supported but external subtitles are supported or burning is the only option for displaying subtitles.
 
@@ -507,7 +507,7 @@ Command line arguments are substituted by Mezzmo with the keywords as following:
 - <OutExt> - Output file extension (as recommended by Mezzmo) eg: “.srt”
 - <Codec> - Detected subtitles codec (as reported by FFmpeg or Mezzmo)
 
-**Extracting subtitles from a DVD rip**
+### Extracting subtitles from a DVD rip
 
 These instruction are for extracting DVD subtitles from a DVD rip - which is typically organized by the following file structure:
 
@@ -520,7 +520,7 @@ Make sure you have identified the files as above. Use media player, like VLC to 
 
 **Tip:** External VobSub subtitles are generally not supported by DLNA media devices. So there is no other choice but to burn them by full video transcoding.
 
-**Using Mezzmo's diagnostic tools to troubleshoot subtitle issues**
+### Using Mezzmo's diagnostic tools to troubleshoot subtitle issues
 
 Mezzmo lets you check onscreen how Mezzmo is going to deliver subtitles for your device - even before playing the video:
 
@@ -560,7 +560,7 @@ where:
 - Turn off the Add diagnostic text to titles for troubleshooting checkbox in the Options dialog (Logging page).
 - Restart your Mezzmo server.
 
-**Troubleshooting Common Subtitle Issues**
+### Troubleshooting Common Subtitle Issues
 
 **Issue: Subtitle file was not detected by Mezzmo**
 
