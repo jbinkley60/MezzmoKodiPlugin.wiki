@@ -32,7 +32,7 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ### Kodi DVD & Blu-Ray ISO views
 
-When browsing your Mezzmo library using the Mezzmo Kodi addon, DVD & Blu-ray ISos will show like a folder with a .iso extension.
+When browsing your Mezzmo library using the Mezzmo Kodi addon, DVD & Blu-ray ISOs will show like a folder with a .iso extension.
 
 ![iso1](https://github.com/user-attachments/assets/245476f9-0653-4a62-a215-0a0bca62a027)
 
