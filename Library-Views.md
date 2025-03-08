@@ -1,4 +1,4 @@
-Last updated January 13, 2025
+Last updated March 8, 2025
 
 Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) and [Active Playlists](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
@@ -28,6 +28,21 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 ![kodi_properties3](https://github.com/user-attachments/assets/bf853119-644d-438e-b778-de70128c4017)
 
 ![library9](https://github.com/user-attachments/assets/64b2e186-b56c-4b98-a119-d8d939b99eb8)
+
+
+### Kodi DVD & Blu-Ray ISO views
+
+When browsing your Mezzmo library using the Mezzmo Kodi addon, DVD & Blu-ray ISos will show like a folder with a .iso extension.
+
+![iso1](https://github.com/user-attachments/assets/245476f9-0653-4a62-a215-0a0bca62a027)
+
+Clicking on the .iso folder will show all video streams > 15 minutes.
+
+![iso2](https://github.com/user-attachments/assets/b27253be-6fef-4733-ac17-a2bdf71b58d1)
+
+By default each video stream has the same metadata and artwork.  With the Mezzmo properties editor you can change the properties for each video stream including it's title.
+
+![iso3](https://github.com/user-attachments/assets/de871ccc-5cee-4ae0-bb65-a50708faced8)
 
 
 
