@@ -1,9 +1,30 @@
-**Last updated February 18, 2025**
+**Last updated March 10, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
+
+### What's new ?
+
+I would recommend bookmarking this section of the Wiki page.  It is the one place now where all Mezzmo updates across the ecosystem will be published.  You can visit here to see what is new with any Mezzmo tool, channel or the Mezzmo Kodi addon itself over the past 3-6 months.
+
+
+|      Ecosystem software    |         Date       |             Update                       |
+|----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 10, 2025      | v1.0.20 released-  adds a major new feature which now allows selecting 3 sizes of actor artwork [via the configuration file](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File): 300x450, 500x750 or 780x1170 . It also improves the logging and adds automatic trimming of the logfile at 10,000 lines. |
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | February 25, 2025 | Version 2.2.1.5 is a bug fix release to address issue introduced in version 2.2.1.4 which could cause the sync process to end prematurely due to a metadata change in a recent video file. This had to do with attempting to parse keywords for the startskip feature when there were no keywords. My apologies for missing this in testing for version 2.2.1.4. |
+| [Mezzmo Kodi addon ](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)         | February 23, 2025 | Version 2.2.1.4 adds a cool new feature called [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-autoskip) which allows instructing Kodi to skip X number of seconds when beginning video playback to get around advertisements, splash screens open credits and more. |
+| [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     | February 3, 2025  | Version 0.0.27 released which added checking to ensure HW acceleration was successful during reformatting of trailers.  If not, Trailer Checker will drop back to software only. It also improves status displaying of missing entries. |  
+| [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     | January 23, 2025  | Version 0.0.26 released which has a minor bugfix, increases the maximum numbrs of trailers to fetch per movie to 50, improves yt-dlp.exe update checking, automatically trims the logfile to 10,000 lines and more.  
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | January 10, 2025  | Versions 2.2.12 / 2.2.13 released adds a new feature to monitor the [Kodi Hide Watched](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) status, a bug fix and moving the Mezzmo Kodi addon repository location.|
+| [Movie Trailers 2 Channel](https://github.com/jbinkley60/MezzmoMovieTrailer/releases)   | November 11, 2024 | Version 2.0.7 released which fixed a bug with TMDB nonprintable title characters that would cause an exception error and improves diagnostic logging to aid with troubleshooting issues. |
+| [TV Trailers Channel](https://github.com/jbinkley60/MezzmoTVTrailer/releases)        | October 22, 2024  | Version 1.0.6 released which fixed a bug with the fetch counter and adds a Windows 64 .exe format |  
+ 
+ 
+
+
+<br>
 
 ### Mezzmo Channels
 
