@@ -1,4 +1,4 @@
-**Last updated March 10, 2025**
+**Last updated March 19, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -12,6 +12,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 19, 2025      | v1.0.21 released-  aFixed obscure bug where an actor with a Unicode character in their name that had an image in the IMDB folder that hadn't yet been moved to the userposter folder would cause TMDB fetching failures caused by logfile writing of the Unicode character. |
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 10, 2025      | v1.0.20 released-  adds a major new feature which now allows selecting 3 sizes of actor artwork [via the configuration file](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File): 300x450, 500x750 or 780x1170 . It also improves the logging and adds automatic trimming of the logfile at 10,000 lines. |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | February 25, 2025 | Version 2.2.1.5 is a bug fix release to address issue introduced in version 2.2.1.4 which could cause the sync process to end prematurely due to a metadata change in a recent video file. This had to do with attempting to parse keywords for the startskip feature when there were no keywords. My apologies for missing this in testing for version 2.2.1.4. |
 | [Mezzmo Kodi addon ](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)         | February 23, 2025 | Version 2.2.1.4 adds a cool new feature called [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-autoskip) which allows instructing Kodi to skip X number of seconds when beginning video playback to get around advertisements, splash screens open credits and more. |
