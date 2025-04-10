@@ -1,4 +1,4 @@
-**Last updated April 1, 2025**
+**Last updated April 10, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -12,6 +12,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | April 10, 2025 | Version 2.2.1.6 adds support for managing the textures database freshness for Kodi 22.  Previous versions only supported up to Kodi 21. |
 | [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     | April 1, 2025  | Version 0.0.28 has a fix for handling bad data fror IMDb trailers and improves diagnostic logging.| |  
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 19, 2025      | v1.0.21 released-  aFixed obscure bug where an actor with a Unicode character in their name that had an image in the IMDB folder that hadn't yet been moved to the userposter folder would cause TMDB fetching failures caused by logfile writing of the Unicode character. |
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 10, 2025      | v1.0.20 released-  adds a major new feature which now allows selecting 3 sizes of actor artwork [via the configuration file](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Configuration-File): 300x450, 500x750 or 780x1170 . It also improves the logging and adds automatic trimming of the logfile at 10,000 lines. |
