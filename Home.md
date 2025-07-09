@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated July 5, 2025
+Updated July 9, 2025
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -60,6 +60,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**July 9, 2025** - Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds. 
+
 **July 5, 2025** - Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.  
 
 **April 10, 2025** - Version 2.2.1.6 adds support for managing the textures database freshness for Kodi 22.  Previous versions only supported up to Kodi 21.
@@ -79,10 +81,6 @@ switch to what you watched recently with just 2 remote clicks.
 **November 15, 2024** - Version 2.2.1.0 version is heavily focused on improving the look and feel of the Mezzmo search capabilities. It has 2 new addon options to allow setting a default search sort order and content type, since (depending upon your search criteria) Mezzmo can return movies, TV episodes, music videos, songs and more. This release also adds a new feature to help better manage automatically discovered PVR recordings playcount values that you may be watching as they are being added to your Mezzmo / Kodi library. 
 
 **October 1, 2024** - Version 2.2.0.9 updates the global search context menus to they provide the same functionality as when browsing your Mezzmo library within Kodi.  Additionally you can now mark music files watched and unwatched when browsing search results. Previously this was only available when browsing via GUI.  This will also clear the music bookmarks when marking unwatched.  Music bookmarks and the ability to resume music tracks is generally not available with native Kodi.  It is fully supported with the Mezzmo Kodi addon, regardless of the music track length.  An additional bug fix is included to improve context menu behavior and avoid dropping out of GUI mode when performing some search item context menu actions.
-
-**September 12, 2004** - Version 2.2.0.8 adds support for Kodi 22 Piers interim development builds and improves actor / actress artwork support between Mezzmo and Kodi.  A new feature provides automatic generation of actor thumb records in the Kodi art table from Mezzmo so now all Kodi actors with Mezzmo artwork will display the actor image in the Kodi actor browse view. Previously the actor images only displayed in the Video Information cast view for Kodi library items.  This feature allows centrally managing all Kodi actor artwork across multiple Kodi instances and / or Kodi versions leveraging Mezzmo flat actor artwork structure (i.e. multiple images not required for the same actor in different movies, episodes etc..).  These are vast improvements over standalone Kodi instances and other Kodi sharing solutions.
-
-**August 4, 2004** - Version 2.2.0.7 adds the [Kodi Additional Artwork](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#enhanced-media-descriptions) features and some other minor enhancements. **Note that Mezzmo version 6.0.7.25 is required to take advantage of the Kodi Additional Artwork feature since it requires PNG file support in the UserPoster folder.**
 
 
 <br>
