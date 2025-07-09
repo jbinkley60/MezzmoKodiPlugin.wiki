@@ -1,4 +1,4 @@
-**Last updated Jul 5, 2025**
+**Last updated Jul 9, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -12,6 +12,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 9, 2025 | Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds.    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 5, 2025 | Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.   |
 | [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     | May 19, 2025  | Version 0.0.29 Increased the config setting for number of trailers per movie to 100.  See [wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) for updated setting recommendations.| |  
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | April 10, 2025 | Version 2.2.1.6 adds support for managing the textures database freshness for Kodi 22.  Previous versions only supported up to Kodi 21. |
