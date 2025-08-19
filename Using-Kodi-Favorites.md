@@ -17,4 +17,5 @@ Here is what it looks in Kodi.  Clicking on either icon will launch the addon st
 <br>
 <br>
 
-![art_table](https://github.com/user-attachments/assets/b48a2a7f-db20-48dc-8a1a-c0d8085c0aac)
+![art_table](https://github.com/user-attachments/assets/5253cee3-e249-4436-a6bd-bbf3847a6763)
+
