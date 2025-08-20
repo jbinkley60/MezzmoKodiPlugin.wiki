@@ -18,3 +18,5 @@ Here is what it looks in Kodi.  Clicking on either icon will launch the addon st
 <br>
 
 
+![art_table](https://github.com/user-attachments/assets/b5c95ce4-81ee-4a68-844f-5bbf912b0bd6)
+
