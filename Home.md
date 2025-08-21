@@ -60,6 +60,9 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**August 21, 2025** - Version 2.2.1.9 improves compatibility with Kodi 22 Piers movie version feature which was causing movies synchronized 
+from Mezzmo to not properly display in Kodi native mode.
+
 **July 9, 2025** - Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds. 
 
 **July 5, 2025** - Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.  
@@ -77,10 +80,6 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 **December 10, 2024** - Version 2.2.1.1 version a major feature enhancement called 
 [Last Played Media](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Last-Played-Media) which allows quickly switching between recently viewed video media without leveraging smart playlists and similar. Now you can quickly see or
 switch to what you watched recently with just 2 remote clicks.
-
-**November 15, 2024** - Version 2.2.1.0 version is heavily focused on improving the look and feel of the Mezzmo search capabilities. It has 2 new addon options to allow setting a default search sort order and content type, since (depending upon your search criteria) Mezzmo can return movies, TV episodes, music videos, songs and more. This release also adds a new feature to help better manage automatically discovered PVR recordings playcount values that you may be watching as they are being added to your Mezzmo / Kodi library. 
-
-**October 1, 2024** - Version 2.2.0.9 updates the global search context menus to they provide the same functionality as when browsing your Mezzmo library within Kodi.  Additionally you can now mark music files watched and unwatched when browsing search results. Previously this was only available when browsing via GUI.  This will also clear the music bookmarks when marking unwatched.  Music bookmarks and the ability to resume music tracks is generally not available with native Kodi.  It is fully supported with the Mezzmo Kodi addon, regardless of the music track length.  An additional bug fix is included to improve context menu behavior and avoid dropping out of GUI mode when performing some search item context menu actions.
 
 
 <br>
