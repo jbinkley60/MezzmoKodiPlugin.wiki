@@ -1,7 +1,5 @@
 **Last updated September 2, 2025**
 
-**Note - This page is still under construction.  Please check back often for the latest updates**
-
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
 
