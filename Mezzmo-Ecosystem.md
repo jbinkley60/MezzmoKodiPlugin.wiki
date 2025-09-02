@@ -1,4 +1,4 @@
-**Last updated August 21, 2025**
+**Last updated September 2, 2025**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -12,6 +12,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Sep 2, 2025 | Version 2.2.2.0 continues improving compatibility with Kodi 22 Piers .    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Aug 21, 2025 | Version 2.2.1.9 Improves compatibility with Kodi 22 Piers movie version feature .    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 9, 2025 | Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds.    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 5, 2025 | Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.   |
