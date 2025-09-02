@@ -60,6 +60,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**September 2, 2025** - Version 2.2.2.0 continues improving compatibility with Kodi 22 Piers.
+
 **August 21, 2025** - Version 2.2.1.9 improves compatibility with Kodi 22 Piers movie version feature which was causing movies synchronized 
 from Mezzmo to not properly display in Kodi native mode.
 
