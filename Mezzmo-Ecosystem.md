@@ -1,4 +1,4 @@
-**Last updated September 2, 2025**
+**Last updated October 5, 2025**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -10,6 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Oct 5, 2025 | Version 2.2.2.1 adds new feature to disable empty folder checking and a couple of other minor tweaks. |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Sep 2, 2025 | Version 2.2.2.0 continues improving compatibility with Kodi 22 Piers .    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Aug 21, 2025 | Version 2.2.1.9 Improves compatibility with Kodi 22 Piers movie version feature .    |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 9, 2025 | Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds.    |
