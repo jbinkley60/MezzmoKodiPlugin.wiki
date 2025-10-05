@@ -60,7 +60,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
-**October 5, 2025** - version 2.2.2.1 adds a new feature to disable empty folder checking and a couple of other minor enhancements.
+**October 5, 2025** - version 2.2.2.1 adds a new feature to [disable empty folder checking](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) and a couple of other minor enhancements.
 
 **September 2, 2025** - Version 2.2.2.0 continues improving compatibility with Kodi 22 Piers.
 
