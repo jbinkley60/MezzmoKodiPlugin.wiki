@@ -60,6 +60,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**October 5, 2025** - version 2.2.2.1 adds a new feature to disable empty folder checking and a couple of other minor enhancements.
+
 **September 2, 2025** - Version 2.2.2.0 continues improving compatibility with Kodi 22 Piers.
 
 **August 21, 2025** - Version 2.2.1.9 improves compatibility with Kodi 22 Piers movie version feature which was causing movies synchronized 
@@ -78,10 +80,6 @@ from Mezzmo to not properly display in Kodi native mode.
 **January 10, 2025** - Version 2.2.12 / 2.2.13 versions adds a new feature to monitor the [Kodi Hide Watched](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) status, a bug fix and moving the Mezzmo Kodi addon repository location.
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
-
-**December 10, 2024** - Version 2.2.1.1 version a major feature enhancement called 
-[Last Played Media](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Last-Played-Media) which allows quickly switching between recently viewed video media without leveraging smart playlists and similar. Now you can quickly see or
-switch to what you watched recently with just 2 remote clicks.
 
 
 <br>
