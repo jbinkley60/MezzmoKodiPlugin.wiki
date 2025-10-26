@@ -59,7 +59,7 @@ This Mezzmo context submenu will populate based upon certain conditions of the s
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 **Clear Kodi Cache** - Clears Kodi cache for Mezzmo Thumbnails.  Needs to be enabled in the addon [Content Control settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). <br> 
-**Playlist Bookmarks & Playcounts** -             <br>
+**Playlist Bookmarks & Playcounts** - Setting / clearing bookmarks and playcounts for [an entire video playlist or folder](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts). Needs to be enabled in the addon [Bookmark & Playcounts settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#bookmark--playcounts)            <br>
 
 
 **Episodes**
