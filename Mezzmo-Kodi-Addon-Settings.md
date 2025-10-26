@@ -138,7 +138,7 @@ The Mezzmo Kodi addon offers a rcih set of tools to manage your Mezzmo and Kodi 
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. This is an automatic rewind function to keep from missing the last few seconds of something which you have paused.Default is 0 seconds. <br>
 **End of Video Playcount Increment** - When enabled the playcoount of a video file will be incremented by the Mezzmo Kodi addon when the end of file is reached.  Normally this function is handled by the Mezzmo server.  Default is Off. <br>
-**Enable Playlist Bookmarks and Playcounts** - For GUI mode use only.  When enabled this setting will add a context menu option for setting / clearing bookmarks and playcounts for an entire video playlist or folder.  Default is Off. <br>
+**Enable Playlist Bookmarks and Playcounts** - For GUI mode use only.  When enabled this setting will add a context menu option for setting / clearing bookmarks and playcounts [for an entire video playlist or folder](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts).  Default is Off. <br>
 **Autoclear Kodi Bookmarks** - For GUI mode use only.  When enabled this setting will automatically clear all Mezzmo bookmarks in Kodi when video playback is stopped or ended.  Default is Off. <br>
 **Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
 
