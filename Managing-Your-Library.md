@@ -1,4 +1,4 @@
-<br>Last updated February 21, 2025
+<br>Last updated October, 2025
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -112,13 +112,31 @@ This will select all items you want to change.  Then, while they are all selecte
 ![bulk_update2](https://github.com/user-attachments/assets/c50ae3b7-c01d-4060-9432-470fbb369221)
 
 
+### Bookmarks and Playcounts
 
+The Mezzmo Kodi addon offers a rich set of tools to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.  Beginning with version 2.2.2.2 you can view all of the settings (except Native Bookmark Syncing to Kodi, which is the [Native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings section) in a new settings tab called [Bookmarks & Playcounts](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#bookmark--playcounts) .
+
+These settings allow you to customize how the Mezzmo Kodi addong sets / clears and increments bookmarks & playcounters.  The section below describes in detail how to manage the maximum playcount in Mezzmo and automatically reset it under certain circumstances.  In addition, beginning with version 2.2.2.2, you have the ability to manage bookmarks and certain playcount features for an entire playlist from the Mezzmo Kodi addon.  This feature is only available in the GUI mode and not [Native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) of operation.  Previously you would have used the [multi-select feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) from the Mezzmo console GUI to do similar functions.  
+
+When you enable the [Playlist Bookmarks and Playcounts feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#bookmark--playcounts) from the addon settings you will see another [context menu item ](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions)called **Playlist Bookmarks and Playcounts** when you are in a playlist of movies, episodes or even searches.  clicking on this will bring up a menu of functions which will be applied to the entire playlist you are viewing.  Any changes made on one Kodi clients will be instantly seen by all Kodi and non-Kodi clients if you have [bookmark sharing enabled](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) on your Mezzmo server.  
+
+![playlist-bookmarks3](https://github.com/user-attachments/assets/f22d9928-af8f-4867-8f89-bb9fb6d31e47)
+
+When you click on a function it may take a second or two depending upon how large the playlist is.  Thee is a limit of 1,000 items in a playlist.  When complete you will see the results on the screen.
+
+![playlist-bookmarks4](https://github.com/user-attachments/assets/a794bc86-2ee2-4e12-ba94-d26e3a530740)
+
+You can also use the [Mezzmo Addon General Logs](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Logs-&-Statistics) viewer to see exactly what was done and how long it took to complete.
+
+![playlist-bookmarks1](https://github.com/user-attachments/assets/0ad233a5-88d1-4b31-ab0d-9d62b3aa3f07)
+
+<br>
 
 ### Mezzmo Maximum Playcount
 
 If you have Mezzmo playlists which are based upon the playcount for a specific video you may notice that it is possible for things to go askew where a Mezzmo playcount can go negative or very high.  I have found that this is rare but when it occurs the cause is often playing back live OTA DVR streams while they are still recording while also stopping pausing, rewinding and similar.  The bottom line is that things can go wrong with playcounts and Kodi (nor most clients) provide a real way to manage this.  
 
-Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mezzmo Maximum Playcount was introduced as a settings option [under the Diagnostics tab](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics).  This option has settings which allow for handling negative playcounts or excessively high playcounts with an option on how to handle them.  The default setting is **OFF** which disables the feature.  Then there are 3 main actions, which correspond with what to do and a value which corresponds when to take the action.  
+Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mezzmo Maximum Playcount was introduced as a settings option under the [Bookmarks & Playcounts](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#bookmark--playcounts).  This option has settings which allow for handling negative playcounts or excessively high playcounts with an option on how to handle them.  The default setting is **OFF** which disables the feature.  Then there are 3 main actions, which correspond with what to do and a value which corresponds when to take the action.  
 
 |    **Option**   |                        **Action Taken**                                                                        |
 |-----------------|----------------------------------------------------------------------------------------------------------------|
