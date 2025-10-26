@@ -132,7 +132,7 @@ Searches can be initiated from the [context menu](https://github.com/jbinkley60/
 
 ### Bookmark & Playcounts
 
-The Mezzmo Kodi addon offers a rcih set of tols to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.
+The Mezzmo Kodi addon offers a rcih set of tools to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.
 
 ![addon_settings45](https://github.com/user-attachments/assets/09305aa5-afe4-4c9f-9063-e59562479799)
 
