@@ -1,4 +1,4 @@
-Last updated January 14, 2024
+Last updated October 26, 2025
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -38,9 +38,13 @@ After clicking on Mezzmo Set Autostart you will be given a confirmation dialog b
 **Go Up** - Goes back / up one level in your Mezzmo library <br>
 **Mezzmo** - Bring up a context submenu to choose additional actions <br>
 
-All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
+All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.
 
-![item_context14](https://github.com/user-attachments/assets/cc72b646-121d-491b-82c6-ccd5e03472e5)
+**Movies and Videos** 
+
+
+![item_context16](https://github.com/user-attachments/assets/9d73b0cd-ee0c-4a13-99d7-82c2bf1d10f2)
+
 
 
 This Mezzmo context submenu will populate based upon certain conditions of the selected movie.  The watched status will be detected, along with trailers, moviesets and bookmarks. Depending on whether these exist will determine if the associated menu option is displayed.
@@ -54,7 +58,23 @@ This Mezzmo context submenu will populate based upon certain conditions of the s
 **Mezzmo Keywords** - Allows quick access to library [content with keywords](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) without the need for smart playlists. <br> 
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
-**Clear Kodi cache** - Clears Kodi cache for Mezzmo Thumbnails.  Needs to be enabled in the addon [Content Control settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). <br> 
+**Clear Kodi Cache** - Clears Kodi cache for Mezzmo Thumbnails.  Needs to be enabled in the addon [Content Control settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). <br> 
+**Playlist Bookmarks & Playcounts** -             <br>
+
+
+**Episodes**
+
+![item_context15](https://github.com/user-attachments/assets/a53e3497-9c9c-4d4e-9ead-84bcd438bd2b)
+
+
+
+In addition to the standard Movies & Videos contact menu items, TV episodes add an additional item to allow quickly viewing all episodes in a TV series.
+
+**Mezzmo Show TV Episodes** - Performs a quick search on the Mezzmo server for all episodes in a TV series.  <br>
+
+![tv_series1](https://github.com/user-attachments/assets/b3daa1e8-3b52-4b6f-8442-0008a30f812c)
+
+<br>
 
 
 ### Music Item Context Menu Additions
