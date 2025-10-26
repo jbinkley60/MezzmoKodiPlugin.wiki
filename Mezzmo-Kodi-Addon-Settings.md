@@ -1,16 +1,16 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated October 5, 2025
+Last updated October 26, 2025
 
 
 
 ### Timers & Servers
 
-![addon_settings34](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/de660dcb-5512-487d-8052-075bdae6f7fc)
+![addon_settings46](https://github.com/user-attachments/assets/858f5a81-1485-4b99-9f21-a6b4d5a10d53)
+
 
 <br>
 
-**Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
 **Picture Slideshow Pause** - Adjust slideshow pause between photos / images 2-20 secs.  Default is 3 seconds.<br>
 **Mezzmo Server Timeout** - Mezzmo server response timeout value.  Default is 60 seconds. <br>
 **Other UPnP Server Timeout** - non-Mezzmo UPnP server response timeout value.  Default is 60 seconds. <br>
@@ -130,11 +130,25 @@ The remaining settings allow selecting which media types and metadata elements w
 Searches can be initiated from the [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) in  any folder or playlist in GUI mode and from the [native mode context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) on any Kodi library item. 
 <br> <br> 
 
+### Bookmark & Playcounts
+
+The Mezzmo Kodi addon offers a rcih set of tols to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.
+
+![addon_settings45](https://github.com/user-attachments/assets/09305aa5-afe4-4c9f-9063-e59562479799)
+
+**Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. This is an automatic rewind function to keep from missing the last few seconds of something which you have paused.Default is 0 seconds. <br>
+**End of Video Playcount Increment** - When enabled the playcoount of a video file will be incremented by the Mezzmo Kodi addon when the end of file is reached.  Normally this function is handled by the Mezzmo server.  Default is Off. <br>
+**Enable Playlist Bookmarks and Playcounts** - For GUI mode use only.  When enabled this setting will add a context menu option for setting / clearing bookmarks and playcounts for an entire video playlist or folder.  Default is Off. <br>
+**Autoclear Kodi Bookmarks** - For GUI mode use only.  When enabled this setting will automatically clear all Mezzmo bookmarks in Kodi when video playback is stopped or ended.  Default is Off. <br>
+**Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
+
+<br>
+
 ### Diagnostics
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings44](https://github.com/user-attachments/assets/61720b79-4e3c-4d96-b15d-32a9981e24d9)
+![addon_settings44](https://github.com/user-attachments/assets/544bec69-fd0d-41ee-a7d0-d9dfa5613884)
 
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
@@ -144,7 +158,6 @@ Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Mezzmo XML Response Parse Logging** - Enables additional logging for troubleshooting Mezzmo server response XML parsing issues. Default is Off. <br>
 **Disable Empty Folder Checking** - When enabled no checking for emtpy folders from Mezzmo will occur.  Instead emtpy folders will be displayed vs. the popup message. Enabling can help troubleshoot empty folders.  Default is Off. <br>
-**Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
 **Hide Watched Monitoring** - Monitors Hide Watched setting druing hourly background sync process.  Options are log to general logs or log and notify via GUI.  Default is Off. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br> 
 
