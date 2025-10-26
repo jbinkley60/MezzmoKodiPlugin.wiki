@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated July 9, 2025
+Updated October26, 2025
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -48,6 +48,7 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
 
+**October 26, 2025 -**  the long awaited proposed feature to allow [updating an entire playlist](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts) watched status and bookmarks is being released with v2.2.2.2.  This is a much requested feature that hopefully was worth the wait.
 
 **February 11, 2025 -** new feature proposal was added for [Mezzmo Autoskip](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-autoskip).  This feature would allow uses to set a keyword value with the number of seconds to automatically skip the introduction of a TV episode of movie.  It will work in both GUI and native playback mode.  It is planed for the March release.  feedback is welcomed. 
 **This feature, Mezzmo Autoskip, was delivered with version 2.2.1.4 of the Mezzmo Koid addon.**
