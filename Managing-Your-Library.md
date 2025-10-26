@@ -122,7 +122,7 @@ When you enable the [Playlist Bookmarks and Playcounts feature](https://github.c
 
 ![playlist-bookmarks3](https://github.com/user-attachments/assets/f22d9928-af8f-4867-8f89-bb9fb6d31e47)
 
-When you click on a function it may take a second or two depending upon how large the playlist is.  Thee is a limit of 1,000 items in a playlist.  When complete you will see the results on the screen.
+When you click on a function it may take a second or two depending upon how large the playlist is.  There is a limit of 1,000 items in a playlist.  When the requested action is complete you will see the results on the screen.
 
 ![playlist-bookmarks4](https://github.com/user-attachments/assets/a794bc86-2ee2-4e12-ba94-d26e3a530740)
 
