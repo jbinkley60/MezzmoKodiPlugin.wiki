@@ -1,4 +1,4 @@
-Last updated February 20, 2025
+Last updated October 26,2025
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -161,9 +161,11 @@ The Mezzmo Kodi Addon has a built-in picture / image slide show viewer with [set
 ### Full Season Bookmark and Playcount setting
 
 Added September 9, 2023 <br>
-Status: Being researched
+Updated October 26, 2025 - **New feature Added to v2.2.2.2.  Not added to Kodi 18 addon version, GUI mode only**
 
-Current [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) controls exist to set / clear the play count indicator and to clear bookmarks.  It works on the item you are positioned on or have selected.  This proposal would add the ability, when positioned on a TV series episode, to perform the selected action for the individual item or the entire season it is a part of.  This could be expanded to the entire TV series too.  Another option is to add this at the folder level [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) and perform the action on the selected folder.  This could be risky and have unwanted side effects depending upon your library folder structure.
+**Proposal:**  Current [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) controls exist to set / clear the play count indicator and to clear bookmarks.  It works on the item you are positioned on or have selected.  This proposal would add the ability, when positioned on a TV series episode, to perform the selected action for the individual item or the entire season it is a part of.  This could be expanded to the entire TV series too.  Another option is to add this at the folder level [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) and perform the action on the selected folder.  This could be risky and have unwanted side effects depending upon your library folder structure.
+
+**Implemented:** - The feature adds a new context menu item, which needs to be enabled with a new addon setting, which allows setting an entire playlist to watched, unwatched and clear all bookmarks.  [See here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts) for full details. 
 
 <br>
 
