@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated October 26, 2025
+Last updated December 16, 2025
 
 
 
@@ -23,7 +23,7 @@ Last updated October 26, 2025
 <br>
 ### Content Control
 
-![addon_settings28](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e3a80e0c-6fd7-42f3-864e-3bf0479dd452)
+![addon_settings48](https://github.com/user-attachments/assets/0526fd6a-c09c-4f6c-9bdc-90d03bb9a992)
 
 <br> 
 
@@ -40,7 +40,6 @@ Last updated October 26, 2025
 
 **Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is enabled. Disable for more manual control. <br>
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
-**Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
 **UPnP Dynamic Music Playlists** - When enabled will create dynamic music playlists for UPnP servers and add a context menu item to play them.  Default is disabled. <br>
 **Enhanced Descriptions** - Prepends additional information such as Last Played Date / Time and Play Count to media item description. Default is Off. <br>
 **Kodi Additional Artwork** - Adds additional Kodi artwork entries such as Clearlogo, Clearart, Banner and more which can leverage the UserPoster feature for additional artwork.  Default is disabled. <br> 
@@ -134,11 +133,13 @@ Searches can be initiated from the [context menu](https://github.com/jbinkley60/
 
 The Mezzmo Kodi addon offers a rcih set of tools to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.
 
-![addon_settings45](https://github.com/user-attachments/assets/09305aa5-afe4-4c9f-9063-e59562479799)
+![addon_settings47](https://github.com/user-attachments/assets/9dab95ab-0268-4992-b583-60b577ecaedc)
+
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. This is an automatic rewind function to keep from missing the last few seconds of something which you have paused.Default is 0 seconds. <br>
 **End of Video Playcount Increment** - When enabled the playcoount of a video file will be incremented by the Mezzmo Kodi addon when the end of file is reached.  Normally this function is handled by the Mezzmo server.  Default is Off. <br>
 **Enable Playlist Bookmarks and Playcounts** - For GUI mode use only.  When enabled this setting will add a context menu option for setting / clearing bookmarks and playcounts [for an entire video playlist or folder](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts).  Default is Off. <br>
+**Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
 **Autoclear Kodi Bookmarks** - For GUI mode use only.  When enabled this setting will automatically clear all Mezzmo bookmarks in Kodi when video playback is stopped or ended.  Default is Off. <br>
 **Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
 
