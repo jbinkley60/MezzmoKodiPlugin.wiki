@@ -53,7 +53,7 @@ It is recommended to [lock your metadata](https://github.com/jbinkley60/MezzmoKo
 
 ### Local Custom Trailers
 
-Beginning with version 2.2.2.4 you can now add your own custom trailers, clips, featurettes or any other video clip you want for something in your Mezzmo library.  This includes home movies, personal recordings and things not in IMDB, TMDB and similar.  To use this feature you simply need to have "cust_" at the beginning of the file name in your Mezzmo library.
+Beginning with version 2.2.2.4 you can now add your own custom trailers, clips, featurettes or any other video clip you want for something in your Mezzmo library.  This includes home movies, personal recordings and things not in IMDB, TMDB etc.  To use this feature you simply need to have "cust_" at the beginning of the file name in your Mezzmo library.
 
 ![trailers6](https://github.com/user-attachments/assets/49eb54bd-cbb1-4201-8044-cf2a94de0b3a)
 
