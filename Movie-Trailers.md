@@ -1,4 +1,4 @@
-Last updated January 14, 2025
+Last updated March 25, 2026
 
 Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.  Note that no other You Tube addons or similar are required for Mezzmo movie trailers.  This continues with the theme of no other dependencies.
 
@@ -44,12 +44,23 @@ Adding movie trailers is automatic with Mezzmo.  It will add the You Tube URLs t
 To add your own trailers, simply download the trailers and save them where you'd like.  They can local files or URLs, if you run a web server.  In this example I have added 3 local trailers and left the You Tube trailers for the Mezzmo [web interface](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views), which will play them.  Note that the Mezzmo web interface cannot play and will not display local trailers from local files but will display and play local trailers if they are URLs hosted on a local web server. 
 
 **Note** If you are using local trailers with Kodi 18.x and your trailer file name contains certain special characters like an "!" or similar you might see a message on those trailers when you export the trailer table using the [export utility](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export).  The message will say **"Mezzmo error decoding local trailer: "**  This is due to Python 2.x used in Kodi 18 not being able to properly decode the Mezzmo trailer URL.  The trailers will still play because Mezzmo is capable of decoding the URL properly, you will just need to look at the Mezzmo properties to see the trailer underlying file name. The error should not occur in Kodi 19 and higher.
-  
 
 ![trailers3](https://github.com/user-attachments/assets/61e4f8f3-650f-464a-8ed5-df272337ae98)
 
 
 It is recommended to [lock your metadata](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#metadata-locking) on movies where you have added local trailers.  This will avoid the potential of accidentally having Mezzmo rescrape the metadata and overwrite your trailers.
+
+
+### Local Custom Trailers
+
+Beginning with version 2.2.2.4 you can now add your own custom trailers, clips, featurettes or any other video clip you want for something in your Mezzmo library.  This includes home movies, personal recordings and things not in IMDB, TMDB and similar.  To use this feature you simply need to have "cust_" at the beginning of the file name in your Mezzmo library.
+
+![trailers6](https://github.com/user-attachments/assets/49eb54bd-cbb1-4201-8044-cf2a94de0b3a)
+
+Custom trailers can be in any position in your trailer list but being first is recommended.  Since custom trailers are unique in that you can control the actual file name, the actual trailer name is displayed when viewing with multiple trailers.  This allows you to add your own descriptive naming.  The color is controlled with the addon trailer settings.
+
+![trailers7](https://github.com/user-attachments/assets/3d21a3f4-55ff-43e4-bd53-eea860d9d876)
+
 
 ### Prefer Local Trailers
 
