@@ -10,7 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
-| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | March 25, 2026 | Version 2.2.2.4 fixes a view / sort setting bug   and adds support for local custom trailers. |
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | March 25, 2026 | Version 2.2.2.4 fixes a view / sort setting bug   and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers). |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Dec 16, 2025 | Version 2.2.2.3 fixes an obscure bug introduced in v2.2.2.2, adds additional context menu confirmations and a minor improvement in the addon setting menus. |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Oct 27, 2025 | Version 2.2.2.2 adds new features to [improve Bookmark & Playcount management](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts) and a few other minor logging, sync and cosmetic tweaks. |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | Oct 5, 2025 | Version 2.2.2.1 adds new feature to [disable empty folder checking](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) and a couple of other minor tweaks. |
