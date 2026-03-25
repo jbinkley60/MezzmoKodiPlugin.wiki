@@ -94,8 +94,10 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with [Mezzmo Movie Previews](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  
 
-![addon_settings32](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f596bee4-2051-421a-8bed-9bd77c9272c5)
+![addon_settings50](https://github.com/user-attachments/assets/52ddae64-e8a1-4deb-ab9d-f9acd02bc3b7)
 
+
+![addon_settings49](https://github.com/user-attachments/assets/450789e9-f03e-4921-b891-d78364298c5e)
 
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
 **Mezzmo Movie Preview Count** - [Mezzmo Movie Previews](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers) feature number of trailers to play before the main movie 0-6. 0 = disabled. Default is 3. <br>
