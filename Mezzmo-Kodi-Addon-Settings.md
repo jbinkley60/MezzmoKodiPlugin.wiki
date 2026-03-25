@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated December 16, 2025
+Last updated March 25, 2026
 
 
 
@@ -106,6 +106,7 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 **Refresh Screen After Preview Playback** - When enabled will refresh the Kodi screen after playback of the main movie completes.  Not all Kodi skins (such as Confluence) refresh properly after playing a playlist.  Enabling this resolves the issue.  Default is disabled. <br>
 **Enhanced Trailer Information** - Provide additional local trailer information regarding trailer type and enables color settings by type.  Default is disabled. <br>
 **Player Trailer Color** - Selects trailer information color for trailers which have been played. <br>
+**Local Custom Trailer Color** - Selects trailer information color for local custom trailers, clips, featurettes etc. <br>
 **Local IMDB Trailer Color** - Selects trailer information color for local IMDB trailers. <br>
 **Local YouTube Trailer Color** - Selects trailer information color for local YouTube trailers. <br>
 
