@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated December 16, 2025
+Updated March 25, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -55,11 +55,12 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **July 27, 2024 -** new feature proposals were added for [Kodi Additional Artwork](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#enhanced-media-descriptions).  Both are being targeted for the August release.  Please review these new feature proposals, provide feedback and feel free to suggest others.  **Both of these features were delivered with the August 2.2.0.7 release.**
 
-**November 2, 2024 -** A new feature proposal was added for [Mezzmo Volume Manager](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-volume-manager) to allow centrally managing volume adjustments for video items in your Mezzmo library across all Kodi endpoints vs. on a client-by-client basis.  You would not need to rerip your media and it would leverage certain keywords to signal the Mezzmo Kodi addon to adjust the Kodi volume accordingly.   You could leverage Mezzmo's [multi-select / bulk change](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) capability if you wanted to adjust a set of items like an entire TV series. 
 
 <br>
 
 **Major New Features and Fixes**
+
+**March 25, 2026** - version 2.2.2.4 fixes a view / sort setting bug and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers) which allows you to provide your own video clips, featurettes and similar for anything in your Mezzmo library, including personal videos, recordings and other things not in IMDB or TMDB.
 
 **December 16, 2025** - version 2.2.2.3 fixes an obscure bug introduced in v2.2.2.2, adds additional context menu confirmations and a minor improvement in the addon setting menus.
 
