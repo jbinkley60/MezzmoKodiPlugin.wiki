@@ -57,7 +57,7 @@ Beginning with version 2.2.2.4 you can now add your own custom trailers, clips, 
 
 ![trailers6](https://github.com/user-attachments/assets/49eb54bd-cbb1-4201-8044-cf2a94de0b3a)
 
-Custom trailers can be in any position in your trailer list but being first is recommended.  Since custom trailers are unique in that you can control the actual file name, the actual trailer name is displayed when viewing with multiple trailers.  This allows you to add your own descriptive naming.  The color is controlled with the addon trailer settings.
+Custom trailers can be in any position in your trailer list but being first is recommended.  Since custom trailers are unique in that you can control the actual file name, the actual trailer name is displayed when viewing with multiple trailers.  This allows you to add your own descriptive naming.  The color is controlled with the [addon trailer settings](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers).
 
 ![trailers7](https://github.com/user-attachments/assets/3d21a3f4-55ff-43e4-bd53-eea860d9d876)
 
