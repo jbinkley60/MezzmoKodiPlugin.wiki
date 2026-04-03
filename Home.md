@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated March 25, 2026
+Updated April 3, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -60,6 +60,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**April 3, 2026** - version 2.2.2.5 fixes another minor view / sort setting display issue, improves some search behavioral logic and adds support for the Kodi 22 Piers alpha 3 release.
+
 **March 25, 2026** - version 2.2.2.4 fixes a view / sort setting bug and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers) which allows you to provide your own video clips, featurettes and similar for anything in your Mezzmo library, including personal videos, recordings and other things not in IMDB or TMDB.
 
 **December 16, 2025** - version 2.2.2.3 fixes an obscure bug introduced in v2.2.2.2, adds additional context menu confirmations and a minor improvement in the addon setting menus.
@@ -77,9 +79,6 @@ from Mezzmo to not properly display in Kodi native mode.
 
 **July 5, 2025** - Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.  
 
-**April 10, 2025** - Version 2.2.1.6 adds support for managing the textures database freshness for Kodi 22.  Previous versions only supported up to Kodi 21.
-
-**February 25, 2025** - Version 2.2.1.5 is a bug fix release to address issue introduced in version 2.2.1.4 which could cause the sync process to end prematurely due to a metadata change in a recent video file.  This had to do with attempting to parse keywords for the startskip feature when there were no keywords. My apologies for missing this in testing for version 2.2.1.4.
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
 
