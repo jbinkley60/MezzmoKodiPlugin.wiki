@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated March 25, 2026
+Last updated April 24, 2026
 
 
 
@@ -136,10 +136,11 @@ Searches can be initiated from the [context menu](https://github.com/jbinkley60/
 
 The Mezzmo Kodi addon offers a rcih set of tools to manage your Mezzmo and Kodi bookmarks / resume pointers and play counters for your library.
 
-![addon_settings47](https://github.com/user-attachments/assets/9dab95ab-0268-4992-b583-60b577ecaedc)
+![addon_settings51](https://github.com/user-attachments/assets/5f7b69f2-015a-4c8f-9e5b-ac113b07e3c1)
 
 
-**Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. This is an automatic rewind function to keep from missing the last few seconds of something which you have paused.Default is 0 seconds. <br>
+**Stop Playback Rewind** - Set bookmark delay 0-60 secs behind current playback position when stopping playback before the end of a video. This is an automatic rewind function to keep from missing the last few seconds of something which you have stopped playback.  Default is 0 seconds. <br>
+**Resume Playback Rewind** - Automatically rewind playback 0-60 secs behind the current paused playback position when resuming playback.  This can be handy when you get interrupted and want playback to backup a specific amount of time when resuming playback to ensure you didn't miss anything. Default is 0 seconds. <br>
 **End of Video Playcount Increment** - When enabled the playcoount of a video file will be incremented by the Mezzmo Kodi addon when the end of file is reached.  Normally this function is handled by the Mezzmo server.  Default is Off. <br>
 **Enable Playlist Bookmarks and Playcounts** - For GUI mode use only.  When enabled this setting will add a context menu option for setting / clearing bookmarks and playcounts [for an entire video playlist or folder](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts).  Default is Off. <br>
 **Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
