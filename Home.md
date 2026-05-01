@@ -60,7 +60,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
-**may 1, 2026** - version 2.2.2.6 fixes some minor bugs with the pause rewind functionality and creates separate addon settings for stopped and paused playback rewind timers.
+**May 1, 2026** - version 2.2.2.6 fixes some minor bugs with the pause rewind functionality and creates separate addon settings for stopped and paused playback rewind timers.
 
 **April 3, 2026** - version 2.2.2.5 fixes another minor view / sort setting display issue, improves some search behavioral logic and adds support for the Kodi 22 Piers alpha 3 release.
 
