@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated April 3, 2026
+Updated May 1, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -60,6 +60,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
+**may 1, 2026** - version 2.2.2.6 fixes some minor bugs with the pause rewind functionality and creates separate addon settings for stopped and paused playback rewind timers.
+
 **April 3, 2026** - version 2.2.2.5 fixes another minor view / sort setting display issue, improves some search behavioral logic and adds support for the Kodi 22 Piers alpha 3 release.
 
 **March 25, 2026** - version 2.2.2.4 fixes a view / sort setting bug and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers) which allows you to provide your own video clips, featurettes and similar for anything in your Mezzmo library, including personal videos, recordings and other things not in IMDB or TMDB.
@@ -75,9 +77,6 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 **August 21, 2025** - Version 2.2.1.9 improves compatibility with Kodi 22 Piers movie version feature which was causing movies synchronized 
 from Mezzmo to not properly display in Kodi native mode.
 
-**July 9, 2025** - Version 2.2.1.8 is a bug fix release to fix a bug introduced in v2.2.1.7, fix a long standing actor parsing bug and adds support for the latest Kodi 22 Piers nightly builds. 
-
-**July 5, 2025** - Version 2.2.1.7 is a bug fix release to improve stability, reduce potential addon database contention issues and additional logging and settings for diagnostic troubleshooting.  
 
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
