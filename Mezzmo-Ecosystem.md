@@ -1,4 +1,4 @@
-**Last updated May 1, 2026**
+**Last updated May 21, 2026**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -10,6 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | Mach 21, 2026      | v1.0.23 released-  Moved from Python urllib to Requests library to address TMDB bug and simplify future coding. Added NFO and series.xml generation [for TV Shows](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#nfo-tv-show-creator), as well as fetching series artwork.  |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | May 1, 2026 | Version 2.2.2.6 fixes some minor bugs with the pause rewind functionality and creates separate addon settings for stopped and paused playback rewind timers.|
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | April 3, 2026 | Version 2.2.2.5 fixes another minor view / sort setting display issue, improves some search behavioral logic and adds support for the Kodi 22 alpha 3 release.|
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | March 25, 2026 | Version 2.2.2.4 fixes a view / sort setting bug   and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers). |
