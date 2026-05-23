@@ -264,11 +264,19 @@ Sorted standard playlists are typically much faster. <br>
 
 
 <br>
+
+
+### My Ultimate Mezzmo HTPC
+
+Here's what I consider to be my ultimate HTPC, an Intel 8i7BEH NUC in an Akasa fanless case.  See [this link](http://www.thebinks.com/jeff/computer/fanless_htpc.html) for full details.
+
+<img width="1024" height="768" alt="20260522_141144_1024" src="https://github.com/user-attachments/assets/9159ae42-4574-4609-b2ba-7e0b461f365a" />
+
+
+<img width="1024" height="724" alt="20260522_153306_1024" src="https://github.com/user-attachments/assets/0f7ed4b7-46bf-4dd6-a808-a10c6bca8c6d" />
+  
+
 <br>
-
-
-
-
-
+<br>
 
 
