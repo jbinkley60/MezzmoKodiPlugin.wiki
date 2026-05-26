@@ -1,6 +1,6 @@
 ## Mezzmo Overview
 
-Updated February 11, 2025
+Updated May 26, 2026
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#streaming-outside-your-home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -244,7 +244,7 @@ Check back for updates.
 |     Device        |       Processor      |     OS       |         HW Decode         |  Display 150 items |   Full sync  |
 |-------------------|----------------------|--------------|---------------------------|--------------------|--------------|
 | Intel NUC 8i7BEH  | i7-8559U  4C/8T      | LibreElec    | MPEG2/4, h264, h265,      |  108 items/sec     |  **4m 50s**  |
-|                   |                      |              | AV1, VP8/9                |                    |              |
+|                   |                      |              | VP8/9                     |                    |              |
 | Desktop Computer  | i7-4790k 4C/8T       | Windows 10   | N/A                       |  100 items/sec     |  **8m 39s**  |
 | Desktop Computer  | AMD AI-9 HX 370      | Windows 11   | N/A                       |   96 items/sec     |  **6m 12s**  |
 | Raspberry Pi 4    | BCM2711 ARM 4C/4T    | LibreElec    | MPEG2/4, h264, VC-1       |   52 items/sec     | 18m 43s      |
