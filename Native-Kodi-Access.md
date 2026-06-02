@@ -1,4 +1,4 @@
-Last updated October 26, 2025 
+Last updated June 2, 2026 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other UPnP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other UPnP](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/UPnP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -37,6 +37,19 @@ You can right click on your video items to see an additional set of Mezzmo funct
 
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (handled by Mezzmo Clear Bookmark). 
+
+### Kodi Video Database number
+
+Beginning with version 2.2.2.7 of the Mezzmo Kodi addon an additional setting was added to allow manually setting the Kodi video database number, which can be especially helpful during Alpha and Beta testing where these number often change and are not standardized yet.  The normal setting is Default which will align the database number to the Kodi [standard database](https://kodi.wiki/view/Databases) numbering.   
+
+In this example I set the number to 144 which aligns to the Kodi 22 Alpha 3 testing I was performing.
+
+<img width="862" height="480" alt="addon_settings53" src="https://github.com/user-attachments/assets/a37d6034-6e01-40b9-a686-c3432e0dc3cf" />
+
+If you enter a database number which is incorrect and restart Kodi the Mezzzmo Kodi addon will detect that the database does not exist and will display this type of message.  It will also reset the Kodi Video Database setting back to Default.
+
+<img width="869" height="480" alt="native_kodi10" src="https://github.com/user-attachments/assets/e4ff5e1b-a33a-4b28-8bcd-e8a9ed7f62ea" />
+
 
 ### Mezzmo Selective Sync
 
