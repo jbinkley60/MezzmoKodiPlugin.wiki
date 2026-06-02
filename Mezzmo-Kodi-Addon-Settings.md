@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated April 24, 2026
+Last updated June 2, 2026
 
 
 
@@ -50,10 +50,11 @@ Last updated April 24, 2026
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-![addon_settings20](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1c4a5177-48f9-4cae-b072-512dde9d43fa)
+<img width="872" height="480" alt="addon_settings52" src="https://github.com/user-attachments/assets/fae5a7ff-5d2b-4975-a8dc-44eefcbb735c" />
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
+**Kodi Video Database number** - This option provides the ability to override the standard Kodi Video Database numbers.  This can be useful for Kodi Alpha and Beta code testing.  An error will occur if the database selected does not exist and this setting will revert to default.  Default is the normal setting. <br>
 **Mezzmo Selective Sync Tag** -  Allows [selectively synchronizing](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) all or part of your Mezzmo library with Kodi. Default is All.<br>
 **Mezzmo Fast Sync Time** - [Fast Sync](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) speeds up sync time between Mezzmo and Kodi when opperting in native mode.  )-5 minutes.  Default is 0, which is disabled <br>
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
