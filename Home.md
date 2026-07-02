@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated June 2, 2026
+Updated July 2, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -59,6 +59,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 <br>
 
 **Major New Features and Fixes**
+
+**July 2, 2026** = Version 2.2.2.8 Added new setting / feature to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an ampersand in the name.
 
 **June 2, 2026** = Version 2.2.2.7 Adds [setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to [manually override](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-numberl) Kodi Video database number to nonstandard value during Kodi alpha and beta code testing.
 
