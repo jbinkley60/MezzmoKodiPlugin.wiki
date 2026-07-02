@@ -60,7 +60,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
-**July 2, 2026** = Version 2.2.2.8 Added new setting / feature to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an ampersand in the name.
+**July 2, 2026** = Version 2.2.2.8 Added [new setting / feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an ampersand in the name.
 
 **June 2, 2026** = Version 2.2.2.7 Adds [setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to [manually override](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-numberl) Kodi Video database number to nonstandard value during Kodi alpha and beta code testing.
 
