@@ -1,4 +1,4 @@
-**Last updated July 2, 2026**
+**Last updated August 23, 2026**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -10,6 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | August 23, 2026      | v1.0.24 released-  Added major new features via the ["meta"](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#tv-show-episode-nfo-and-mezzmo-direct-updates) command to support creation of NFO files for TV Show episodes and directly updating the Mezzmo server database.  |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | July 2, 2026 | Version 2.2.2.8 Adds [new setting / feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an & in the name. |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | June 2, 2026 | Version 2.2.2.7 Adds [setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to [manually override](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-numberl) Kodi Video database number to nonstandard value during Kodi alpha and beta code testing.|
 | [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     | May 28, 2026  | Version 0.0.30 Fixed an issue with You Tube trailer downloads, added support for [Deno Javascript](https://deno.com/) parsing of You Tube format information and added [configuration option](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) to support Trailer Checker grabbing browser session cookies for [IMDB trailer fetching](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File#imdb-local-trailers).| 
