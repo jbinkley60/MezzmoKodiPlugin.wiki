@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated July 2, 2026
+Last updated September 8, 2026
 
 
 
@@ -50,11 +50,15 @@ Last updated July 2, 2026
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-<img width="872" height="480" alt="addon_settings52" src="https://github.com/user-attachments/assets/fae5a7ff-5d2b-4975-a8dc-44eefcbb735c" />
+<img width="859" height="480" alt="addon_settings55" src="https://github.com/user-attachments/assets/4869f4b1-851c-4e3f-afa0-da008d983a8c" />
 
+
+<img width="855" height="480" alt="addon_settings56" src="https://github.com/user-attachments/assets/e16746e6-27a0-47ef-9e23-054e1f9cbee7" />
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
-**Kodi Video Database number** - This option provides the ability to override the standard Kodi Video Database numbers.  This can be useful for Kodi Alpha and Beta code testing.  An error will occur if the database selected does not exist and this setting will revert to default.  [See here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-number) for more details on manually setting the Kodi Video Database number.  Default is the normal setting. <br>
+**Kodi Database Selection Mode** - Selects how the Kodi video, music and textures databases are discovered.  **Auto** uses Kodi API calls available in Kodi 22 and higher.  **Default** uses the Mezzmo Kodi addon internal settings.  **Manual** allows user enter database numbers.  Default is Auto. <br>
+**Kodi Video Database number** - When the Kodi Database Selection Mode is set to Manual this option becomes available.  This option provides the ability to override the standard Kodi Video Database number.  This can be useful for Kodi Alpha and Beta code testing.  An error will occur if the database selected does not exist and this setting will revert to default.  [See here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-number) for more details on manually setting the Kodi Video Database number.  Default is 0. <br>
+**Kodi Music Database number** - When the Kodi Database Selection Mode is set to Manual this option becomes available.  This option provides the ability to override the standard Kodi Music Database number.  This can be useful for Kodi Alpha and Beta code testing.  An error will occur if the database selected does not exist and this setting will revert to default.  [See here](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-number) for more details on manually setting the Kodi Video Database number.  Default is 0. **Note that the Mezzmo Kodi addon currently does not access the Kodi music database.  This is more for future use.**<br>
 **Mezzmo Selective Sync Tag** -  Allows [selectively synchronizing](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) all or part of your Mezzmo library with Kodi. Default is All.<br>
 **Mezzmo Fast Sync Time** - [Fast Sync](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) speeds up sync time between Mezzmo and Kodi when opperting in native mode.  )-5 minutes.  Default is 0, which is disabled <br>
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
