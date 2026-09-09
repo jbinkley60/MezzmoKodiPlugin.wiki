@@ -86,6 +86,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/jbinkley60/MezzmoKodiPlugin), [19, 20, 21 and 22](https://github.com/jbinkley60/MezzmoKodiPlugin/tree/Kodi-19+) versions with almost 100% major feature parity and [seamless upgrades / downgrades](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
+- Automatic database version detection with Kodi 22 and higher
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20, 21 and 22, while still sharing all features like play counters, resume pointers. artwork and other metadata 
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - [Last Played Media feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Last-Played-Media) for quick access to recently played media
