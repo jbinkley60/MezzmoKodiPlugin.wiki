@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated July 2, 2026
+Updated September 9, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -60,7 +60,9 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **Major New Features and Fixes**
 
-**July 2, 2026** = Version 2.2.2.8 Added [new setting / feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an ampersand in the name.
+**September 9, 2026** - Version 2.2.2.9 Provides new feature to separately [view daily sync stats](https://github.com/user-attachments/assets/67a014fa-b232-4166-ae78-0439f8d2b6bf).  It updated the Kodi database to support Kodi 22 beta 2 and adds a feature to automatically discover the Kodi database numbers. 
+
+**July 2, 2026** - Version 2.2.2.8 Added [new setting / feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) to automatically position on last played item in Moviesets and TV Episodes.  This will persist across Kodi restarts and is skin independent.  This will make it easier to pickup where you left off watching moviesets and TV series episodes.  Fixed a bug displaying moviesets and TV episodes that had an ampersand in the name.
 
 **June 2, 2026** = Version 2.2.2.7 Adds [setting](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to [manually override](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access#kodi-video-database-numberl) Kodi Video database number to nonstandard value during Kodi alpha and beta code testing.
 
@@ -72,10 +74,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **December 16, 2025** - version 2.2.2.3 fixes an obscure bug introduced in v2.2.2.2, adds additional context menu confirmations and a minor improvement in the addon setting menus.
 
-**October 27, 2025** - version 2.2.2.2 adds new features to [improve Bookmark & Playcount management](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Managing-Your-Library#bookmarks-and-playcounts) and a few other minor logging, sync and cosmetic tweaks. 
-
-**October 5, 2025** - version 2.2.2.1 adds a new feature to [disable empty folder checking](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) and a couple of other minor enhancements.
-
+<br>
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
 
@@ -86,7 +85,7 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/jbinkley60/MezzmoKodiPlugin), [19, 20, 21 and 22](https://github.com/jbinkley60/MezzmoKodiPlugin/tree/Kodi-19+) versions with almost 100% major feature parity and [seamless upgrades / downgrades](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
-- Automatic database version detection with Kodi 22 and higher
+- Automatic database version detection with Kodi 22 and higher  **(New)**
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20, 21 and 22, while still sharing all features like play counters, resume pointers. artwork and other metadata 
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - [Last Played Media feature](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Last-Played-Media) for quick access to recently played media
