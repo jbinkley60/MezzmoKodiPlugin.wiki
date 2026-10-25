@@ -35,7 +35,7 @@ Over the next week or so I'll be moving the remaining repos, updating some links
 
 ### What's New ?
 
-Updated September 9, 2026
+Updated October 25, 2026
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/jbinkley60/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -59,6 +59,8 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 <br>
 
 **Major New Features and Fixes**
+
+**October 25, 2026** - Version 2.2.3.0 Removes some error messages in Kodi logfile introduced by Kodi 22 Piers and some stricter variable checking coming in the near future.  It also fixes a few  minor bugs and improves some metadata parsing from various UPnP servers.
 
 **September 9, 2026** - Version 2.2.2.9 Provides new feature to separately [view daily sync stats](https://github.com/user-attachments/assets/67a014fa-b232-4166-ae78-0439f8d2b6bf).  It updated the Kodi database to support Kodi 22 beta 2 and adds a feature to automatically discover the Kodi database numbers. 
 
