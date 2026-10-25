@@ -1,4 +1,4 @@
-**Last updated October 21, 2026**
+**Last updated October 25, 2026**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -10,6 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | October 25, 2026 | Version 2.2.3.0 Removes some error messages in Kodi logfile introduced by Kodi 22 Piers and some stricter variable checking coming in the near future.  It also fixes a few  minor bugs and improves some metadata parsing from various UPnP servers.   |
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | October 20, 2026      | v1.0.25 released-  A significant number of improvements for the recent direct updating of Mezzmo for TV Shows, introduced in v1.0.24. Added a [Maintenance Menu](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools/_edit#mezzmo-database-maintenance-utilities) feature menu to allow better control and support of your Mezzmo database. This includes reindexing, backups, table exports and more.  |
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | September 9, 2026 | Version 2.2.2.9 Provides new feature to separately [view daily sync stats](https://github.com/user-attachments/assets/67a014fa-b232-4166-ae78-0439f8d2b6bf).  It updated the Kodi database to support Kodi 22 beta 2 and adds a feature to automatically discover the Kodi database numbers.   |
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | August 23, 2026      | v1.0.24 released-  Added major new features via the ["meta"](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools#tv-show-episode-nfo-and-mezzmo-direct-updates) command to support creation of NFO files for TV Show episodes and directly updating the Mezzmo server database.  |
