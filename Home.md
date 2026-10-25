@@ -72,9 +72,6 @@ The [Proposed New Features](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/
 
 **April 3, 2026** - version 2.2.2.5 fixes another minor view / sort setting display issue, improves some search behavioral logic and adds support for the Kodi 22 Piers alpha 3 release.
 
-**March 25, 2026** - version 2.2.2.4 fixes a view / sort setting bug and adds support for [Local Custom Trailers](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Movie-Trailers#local-custom-trailers) which allows you to provide your own video clips, featurettes and similar for anything in your Mezzmo library, including personal videos, recordings and other things not in IMDB or TMDB.
-
-**December 16, 2025** - version 2.2.2.3 fixes an obscure bug introduced in v2.2.2.2, adds additional context menu confirmations and a minor improvement in the addon setting menus.
 
 <br>
 
