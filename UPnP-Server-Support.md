@@ -45,4 +45,3 @@ Here are the latest results (April 2024):
 
 <br> <br> <br>
 
-<img width="2048" height="1536" alt="basement_audio" src="https://github.com/user-attachments/assets/09ee7085-652c-460e-8dd0-15c8e1cfa8f8" />
