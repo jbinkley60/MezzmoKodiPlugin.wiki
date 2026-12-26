@@ -1,4 +1,4 @@
-**Last updated November 3, 2026**
+**Last updated December 28, 2026**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -10,6 +10,7 @@ I would recommend bookmarking this section of the Wiki page.  It is the one plac
 
 |      Ecosystem software    |         Date       |             Update                       |
 |----------------------------|--------------------|------------------------------------------|
+| [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     |December 26, 2026  | Version 0.0.32 updates the version of FFMPEG which provides additional hardware encoding support for AMD and Intel GPUs to the previous Nvidia GPU encoding capabilitiy| 
 | [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/releases)     |November 3, 2026  | Version 0.0.31 contains a significant rewrite of the You Tube formats parser to handle additional trailer formats including different languages.  Without this update some trailers would not be downloaded even though they were available.   | 
 | [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/releases)          | October 25, 2026 | Version 2.2.3.0 Removes some error messages in Kodi logfile introduced by Kodi 22 Piers and some stricter variable checking coming in the near future.  It also fixes a few  minor bugs and improves some metadata parsing from various UPnP servers.   |
 | [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/releases)     | October 20, 2026      | v1.0.25 released-  A significant number of improvements for the recent direct updating of Mezzmo for TV Shows, introduced in v1.0.24. Added a [Maintenance Menu](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki/Metadata-Tools/_edit#mezzmo-database-maintenance-utilities) feature menu to allow better control and support of your Mezzmo database. This includes reindexing, backups, table exports and more.  |
